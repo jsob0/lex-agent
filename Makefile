@@ -1,4 +1,4 @@
-.PHONY: up down fetch smoke test lint models
+.PHONY: up down fetch extract parse smoke test lint models
 
 up:
 	docker compose up -d --wait db
@@ -13,6 +13,12 @@ models:
 
 fetch:
 	uv run lex-agent fetch
+
+extract:
+	uv run lex-agent extract
+
+parse:
+	uv run lex-agent parse
 
 smoke:
 	uv run lex-agent smoke

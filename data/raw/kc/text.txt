@@ -37,13 +37,7 @@ Art. 11. Pełną zdolność do czynności prawnych nabywa się z chwilą uzyskan
 pełnoletności.
 Art. 12. Nie mają zdolności do czynności prawnych osoby, które nie ukończyły
 lat trzynastu, oraz osoby ubezwłasnowolnione całkowicie.
-Art. 13. § 1. Osoba,
-która
-ukończyła
-lat
-trzynaście,
-może
-być
+Art. 13. § 1. Osoba, która ukończyła lat trzynaście, może być
 ubezwłasnowolniona całkowicie, jeżeli wskutek choroby psychicznej, niedorozwoju
 umysłowego albo innego rodzaju zaburzeń psychicznych, w szczególności pijaństwa
 lub narkomanii, nie jest w stanie kierować swym postępowaniem.
@@ -95,12 +89,7 @@ czynności prawnej niezwiązanej bezpośrednio z jej działalnością gospodarcz
 zawodową.
 Art. 23. Dobra osobiste człowieka, jak w szczególności zdrowie, wolność, cześć,
 swoboda sumienia, nazwisko lub pseudonim, wizerunek, tajemnica korespondencji,
-nietykalność
-mieszkania,
-twórczość
-naukowa,
-artystyczna,
-wynalazcza
+nietykalność mieszkania, twórczość naukowa, artystyczna, wynalazcza
 i racjonalizatorska, pozostają pod ochroną prawa cywilnego niezależnie od ochrony
 przewidzianej w innych przepisach.
 Art. 24. § 1. Ten, czyje dobro osobiste zostaje zagrożone cudzym działaniem,
@@ -225,12 +214,10 @@ uzupełnienia składu organu osoby prawnej uprawnionego do jej reprezentowania, 
 razie potrzeby do jej likwidacji.
 § 4. Pod rygorem nieważności kurator jest obowiązany uzyskać zezwolenie sądu
 rejestrowego na:
-1)
-nabycie i zbycie przedsiębiorstwa lub jego zorganizowanej części oraz na
+1) nabycie i zbycie przedsiębiorstwa lub jego zorganizowanej części oraz na
 dokonanie czynności prawnej, na podstawie której następuje oddanie
 przedsiębiorstwa lub jego zorganizowanej części do czasowego korzystania;
-2)
-nabycie i zbycie oraz obciążanie nieruchomości, użytkowania wieczystego lub
+2) nabycie i zbycie oraz obciążanie nieruchomości, użytkowania wieczystego lub
 udziału w nieruchomości.
 Art. 42[1]. § 1. Kuratora ustanawia się na okres nieprzekraczający roku. W
 szczególnie uzasadnionych przypadkach można przedłużać ustanowienie kuratora na
@@ -271,12 +258,7 @@ wymaga pisemnej zgody tej osoby, a w razie jej śmierci – zgody jej małżonka
 § 2 stosuje się odpowiednio.
 Art. 43[6]. Firma oddziału osoby prawnej zawiera pełną nazwę tej osoby oraz
 określenie „oddział” ze wskazaniem miejscowości, w której oddział ma siedzibę.
-Art. 43[7]. Zmiana
-firmy
-wymaga
-ujawnienia
-w rejestrze.
-W razie
+Art. 43[7]. Zmiana firmy wymaga ujawnienia w rejestrze. W razie
 przekształcenia osoby prawnej można zachować jej dotychczasową firmę z wyjątkiem
 określenia wskazującego formę prawną osoby prawnej, jeżeli uległa ona zmianie. To
 samo dotyczy przekształcenia spółki osobowej.
@@ -361,36 +343,23 @@ a pożytki cywilne – w stosunku do czasu trwania tego uprawnienia.
 § 2. Jeżeli uprawniony do pobierania pożytków poczynił nakłady w celu
 uzyskania pożytków, które przypadły innej osobie, należy mu się od niej
 wynagrodzenie za te nakłady. Wynagrodzenie nie może przenosić wartości pożytków.
-Art. 55[1]. Przedsiębiorstwo
-jest
-zorganizowanym
-zespołem
-składników
+Art. 55[1]. Przedsiębiorstwo jest zorganizowanym zespołem składników
 niematerialnych i materialnych przeznaczonym do prowadzenia działalności
 gospodarczej.
 Obejmuje ono w szczególności:
-1)
-oznaczenie indywidualizujące przedsiębiorstwo lub jego wyodrębnione części
+1) oznaczenie indywidualizujące przedsiębiorstwo lub jego wyodrębnione części
 (nazwa przedsiębiorstwa);
-2)
-własność nieruchomości lub ruchomości, w tym urządzeń, materiałów, towarów
+2) własność nieruchomości lub ruchomości, w tym urządzeń, materiałów, towarów
 i wyrobów, oraz inne prawa rzeczowe do nieruchomości lub ruchomości;
-3)
-prawa wynikające z umów najmu i dzierżawy nieruchomości lub ruchomości
+3) prawa wynikające z umów najmu i dzierżawy nieruchomości lub ruchomości
 oraz prawa do korzystania z nieruchomości lub ruchomości wynikające z innych
 stosunków prawnych;
-4)
-wierzytelności, prawa z papierów wartościowych i środki pieniężne;
-5)
-koncesje, licencje i zezwolenia;
-6)
-patenty i inne prawa własności przemysłowej;
-7)
-majątkowe prawa autorskie i majątkowe prawa pokrewne;
-8)
-tajemnice przedsiębiorstwa;
-9)
-księgi i dokumenty związane z prowadzeniem działalności gospodarczej.
+4) wierzytelności, prawa z papierów wartościowych i środki pieniężne;
+5) koncesje, licencje i zezwolenia;
+6) patenty i inne prawa własności przemysłowej;
+7) majątkowe prawa autorskie i majątkowe prawa pokrewne;
+8) tajemnice przedsiębiorstwa;
+9) księgi i dokumenty związane z prowadzeniem działalności gospodarczej.
 Art. 55[2]. Czynność prawna mająca za przedmiot przedsiębiorstwo obejmuje
 wszystko, co wchodzi w skład przedsiębiorstwa, chyba że co innego wynika z treści
 czynności prawnej albo z przepisów szczególnych.
@@ -398,12 +367,7 @@ Art. 55[3]. Za gospodarstwo rolne uważa się grunty rolne wraz z gruntami
 leśnymi, budynkami lub ich częściami, urządzeniami i inwentarzem, jeżeli stanowią
 lub mogą stanowić zorganizowaną całość gospodarczą, oraz prawami związanymi
 z prowadzeniem gospodarstwa rolnego.
-Art. 55[4]. Nabywca
-przedsiębiorstwa
-lub
-gospodarstwa
-rolnego
-jest
+Art. 55[4]. Nabywca przedsiębiorstwa lub gospodarstwa rolnego jest
 odpowiedzialny solidarnie ze zbywcą za jego zobowiązania związane z prowadzeniem
 przedsiębiorstwa lub gospodarstwa, chyba że w chwili nabycia nie wiedział o tych
 zobowiązaniach, mimo zachowania należytej staranności. Odpowiedzialność
@@ -482,20 +446,14 @@ jeżeli druga strona niezwłocznie potwierdzi jej otrzymanie.
 § 2. Przedsiębiorca składający ofertę w postaci elektronicznej jest obowiązany
 przed zawarciem umowy poinformować drugą stronę w sposób jednoznaczny
 i zrozumiały o:
-1)
-czynnościach technicznych składających się na procedurę zawarcia umowy;
-2)
-skutkach prawnych potwierdzenia przez drugą stronę otrzymania oferty;
-3)
-zasadach i sposobach utrwalania, zabezpieczania i udostępniania przez
+1) czynnościach technicznych składających się na procedurę zawarcia umowy;
+2) skutkach prawnych potwierdzenia przez drugą stronę otrzymania oferty;
+3) zasadach i sposobach utrwalania, zabezpieczania i udostępniania przez
 przedsiębiorcę drugiej stronie treści zawieranej umowy;
-4)
-metodach i środkach technicznych służących wykrywaniu i korygowaniu błędów
+4) metodach i środkach technicznych służących wykrywaniu i korygowaniu błędów
 we wprowadzanych danych, które jest obowiązany udostępnić drugiej stronie;
-5)
-językach, w których umowa może być zawarta;
-6)
-kodeksach etycznych, które stosuje, oraz o ich dostępności w postaci
+5) językach, w których umowa może być zawarta;
+6) kodeksach etycznych, które stosuje, oraz o ich dostępności w postaci
 elektronicznej.
 § 3. Przepis § 2 stosuje się odpowiednio, jeżeli przedsiębiorca zaprasza drugą
 stronę do rozpoczęcia negocjacji, składania ofert albo do zawarcia umowy w inny
@@ -597,12 +555,7 @@ jej postanowień, które były przedmiotem negocjacji.
 obyczajów, w szczególności bez zamiaru zawarcia umowy, jest obowiązana do
 naprawienia szkody, jaką druga strona poniosła przez to, że liczyła na zawarcie
 umowy.
-Art. 72[1]. § 1. Jeżeli
-w toku
-negocjacji
-strona
-udostępniła
-informacje
+Art. 72[1]. § 1. Jeżeli w toku negocjacji strona udostępniła informacje
 z zastrzeżeniem poufności, druga strona jest obowiązana do nieujawniania
 i nieprzekazywania ich innym osobom oraz do niewykorzystywania tych informacji
 dla własnych celów, chyba że strony uzgodniły inaczej.
@@ -642,12 +595,7 @@ na nim użytkowania powinno być dokonane w formie pisemnej z podpisami
 notarialnie poświadczonymi.
 § 2. Zbycie przedsiębiorstwa należącego do osoby wpisanej do rejestru powinno
 być wpisane do rejestru.
-§ 3. Przepis
-§ 2 stosuje
-się
-odpowiednio
-w wypadku
-wydzierżawienia
+§ 3. Przepis § 2 stosuje się odpowiednio w wypadku wydzierżawienia
 przedsiębiorstwa lub ustanowienia na nim użytkowania.
 § 4. Przepisy powyższe nie uchybiają przepisom o formie czynności prawnych
 dotyczących nieruchomości.
@@ -673,13 +621,7 @@ skierowanym do drugiej strony, a pismo to zawiera zmiany lub uzupełnienia umowy
 niezmieniające istotnie jej treści, strony wiąże umowa o treści określonej w piśmie
 potwierdzającym, chyba że druga strona niezwłocznie się temu sprzeciwiła na piśmie.
 § 2. W przypadku gdy umowę zawartą pomiędzy przedsiębiorcami bez
-zachowania
-formy
-dokumentowej
-jedna
-strona
-niezwłocznie
-potwierdzi
+zachowania formy dokumentowej jedna strona niezwłocznie potwierdzi
 w dokumencie skierowanym do drugiej strony, a dokument ten zawiera zmiany lub
 uzupełnienia umowy, niezmieniające istotnie jej treści, strony wiąże umowa o treści
 określonej w dokumencie potwierdzającym, chyba że druga strona niezwłocznie się
@@ -713,15 +655,12 @@ Art. 81. § 1. Jeżeli ustawa uzależnia ważność albo określone skutki czynn
 prawnej od urzędowego poświadczenia daty, poświadczenie takie jest skuteczne także
 względem osób nieuczestniczących w dokonaniu tej czynności prawnej (data pewna).
 § 2. Czynność prawna ma datę pewną także w wypadkach następujących:
-1)
-w razie stwierdzenia dokonania czynności w jakimkolwiek dokumencie
+1) w razie stwierdzenia dokonania czynności w jakimkolwiek dokumencie
 urzędowym – od daty dokumentu urzędowego;
-2)
-w razie umieszczenia na obejmującym czynność dokumencie jakiejkolwiek
+2) w razie umieszczenia na obejmującym czynność dokumencie jakiejkolwiek
 wzmianki przez organ państwowy, organ jednostki samorządu terytorialnego
 albo przez notariusza – od daty wzmianki;
-3)
-w razie opatrzenia kwalifikowanym elektronicznym znacznikiem czasu
+3) w razie opatrzenia kwalifikowanym elektronicznym znacznikiem czasu
 dokumentu w postaci elektronicznej – od daty opatrzenia kwalifikowanym
 elektronicznym znacznikiem czasu.
 § 3. W razie śmierci jednej z osób podpisanych na dokumencie datę złożenia
@@ -731,13 +670,7 @@ Wady oświadczenia woli
 Art. 82. Nieważne jest oświadczenie woli złożone przez osobę, która
 z jakichkolwiek powodów znajdowała się w stanie wyłączającym świadome albo
 swobodne powzięcie decyzji i wyrażenie woli. Dotyczy to w szczególności choroby
-psychicznej,
-niedorozwoju
-umysłowego
-albo
-innego,
-chociażby
-nawet
+psychicznej, niedorozwoju umysłowego albo innego, chociażby nawet
 przemijającego, zaburzenia czynności psychicznych.
 Art. 83. § 1. Nieważne jest oświadczenie woli złożone drugiej stronie za jej
 zgodą dla pozoru. Jeżeli oświadczenie takie zostało złożone dla ukrycia innej
@@ -776,11 +709,7 @@ oświadczenie złożone tej osobie na piśmie.
 jego wykrycia, a w razie groźby – z upływem roku od chwili, kiedy stan obawy ustał.
 DZIAŁ V
 Warunek
-Art. 89. Z zastrzeżeniem
-wyjątków
-w ustawie
-przewidzianych
-albo
+Art. 89. Z zastrzeżeniem wyjątków w ustawie przewidzianych albo
 wynikających z właściwości czynności prawnej, powstanie lub ustanie skutków
 czynności prawnej można uzależnić od zdarzenia przyszłego i niepewnego (warunek).
 Art. 90. Ziszczenie się warunku nie ma mocy wstecznej, chyba że inaczej
@@ -816,12 +745,7 @@ pociąga za sobą skutki bezpośrednio dla reprezentowanego.
 Art. 96. Umocowanie do działania w cudzym imieniu może opierać się na
 ustawie (przedstawicielstwo ustawowe) albo na oświadczeniu reprezentowanego
 (pełnomocnictwo).
-Art. 97. Osobę
-czynną
-w lokalu
-przedsiębiorstwa
-przeznaczonym
-do
+Art. 97. Osobę czynną w lokalu przedsiębiorstwa przeznaczonym do
 obsługiwania publiczności poczytuje się w razie wątpliwości za umocowaną do
 dokonywania czynności prawnych, które zazwyczaj bywają dokonywane z osobami
 korzystającymi z usług tego przedsiębiorstwa.
@@ -969,13 +893,10 @@ interesów stron, nie uwzględnić upływu terminu przedawnienia roszczenia
 przysługującego przeciwko konsumentowi, jeżeli wymagają tego względy słuszności.
 § 2. Korzystając z uprawnienia, o którym mowa w § 1, sąd powinien rozważyć
 w szczególności:
-1)
-długość terminu przedawnienia;
-2)
-długość okresu od upływu terminu przedawnienia do chwili dochodzenia
+1) długość terminu przedawnienia;
+2) długość okresu od upływu terminu przedawnienia do chwili dochodzenia
 roszczenia;
-3)
-charakter okoliczności, które spowodowały niedochodzenie roszczenia przez
+3) charakter okoliczności, które spowodowały niedochodzenie roszczenia przez
 uprawnionego, w tym wpływ zachowania zobowiązanego na opóźnienie
 uprawnionego w dochodzeniu roszczenia.
 Art. 118. Jeżeli przepis szczególny nie stanowi inaczej, termin przedawnienia
@@ -995,24 +916,18 @@ w którym ten, przeciwko komu roszczenie przysługuje, nie zastosował się do t
 roszczenia.
 Art. 121. Bieg przedawnienia nie rozpoczyna się, a rozpoczęty ulega
 zawieszeniu:
-1)
-co do roszczeń, które przysługują dzieciom przeciwko rodzicom – przez czas
+1) co do roszczeń, które przysługują dzieciom przeciwko rodzicom – przez czas
 trwania władzy rodzicielskiej;
-2)
-co do roszczeń, które przysługują osobom niemającym pełnej zdolności do
+2) co do roszczeń, które przysługują osobom niemającym pełnej zdolności do
 czynności prawnych przeciwko osobom sprawującym opiekę lub kuratelę – przez
 czas sprawowania przez te osoby opieki lub kurateli;
-3)
-co do roszczeń, które przysługują jednemu z małżonków przeciwko drugiemu –
+3) co do roszczeń, które przysługują jednemu z małżonków przeciwko drugiemu –
 przez czas trwania małżeństwa;
-4)
-co do wszelkich roszczeń, gdy z powodu siły wyższej uprawniony nie może ich
+4) co do wszelkich roszczeń, gdy z powodu siły wyższej uprawniony nie może ich
 dochodzić przed sądem lub innym organem powołanym do rozpoznawania spraw
 danego rodzaju – przez czas trwania przeszkody;
-5)
-co do roszczeń objętych umową o mediację – przez czas trwania mediacji;
-6)
-co do roszczeń objętych wnioskiem o zawezwanie do próby ugodowej – przez
+5) co do roszczeń objętych umową o mediację – przez czas trwania mediacji;
+6) co do roszczeń objętych wnioskiem o zawezwanie do próby ugodowej – przez
 czas trwania postępowania pojednawczego.
 Art. 122. § 1. Przedawnienie względem osoby, która nie ma pełnej zdolności do
 czynności prawnych, nie może skończyć się wcześniej niż z upływem lat dwóch od
@@ -1025,15 +940,12 @@ przyczyna jego ustanowienia.
 przeciwko osobie, co do której istnieje podstawa do jej całkowitego
 ubezwłasnowolnienia.
 Art. 123. § 1. Bieg przedawnienia przerywa się:
-1)
-przez każdą czynność przed sądem lub innym organem powołanym do
+1) przez każdą czynność przed sądem lub innym organem powołanym do
 rozpoznawania spraw lub egzekwowania roszczeń danego rodzaju albo przed
 sądem polubownym, przedsięwziętą bezpośrednio w celu dochodzenia lub
 ustalenia albo zaspokojenia lub zabezpieczenia roszczenia;
-2)
-przez uznanie roszczenia przez osobę, przeciwko której roszczenie przysługuje;
-3)
-(uchylony)
+2) przez uznanie roszczenia przez osobę, przeciwko której roszczenie przysługuje;
+3) (uchylony)
 § 2. (uchylony)
 Art. 124. § 1. Po każdym przerwaniu przedawnienia biegnie ono na nowo.
 § 2. W razie przerwania przedawnienia przez czynność w postępowaniu przed
@@ -1070,12 +982,7 @@ Art. 138. (uchylony)
 Art. 139. (uchylony)
 DZIAŁ II
 Treść i wykonywanie własności
-Art. 140. W granicach
-określonych
-przez
-ustawy
-i zasady
-współżycia
+Art. 140. W granicach określonych przez ustawy i zasady współżycia
 społecznego właściciel może, z wyłączeniem innych osób, korzystać z rzeczy zgodnie
 ze społeczno-gospodarczym przeznaczeniem swego prawa, w szczególności może
 pobierać pożytki i inne dochody z rzeczy. W tych samych granicach może
@@ -1149,12 +1056,7 @@ DZIAŁ III
 Nabycie i utrata własności
 Rozdział I
 Przeniesienie własności
-Art. 155. § 1.
-Umowa
-sprzedaży,
-zamiany,
-darowizny,
-przekazania
+Art. 155. § 1. Umowa sprzedaży, zamiany, darowizny, przekazania
 nieruchomości lub inna umowa zobowiązująca do przeniesienia własności rzeczy co
 do tożsamości oznaczonej przenosi własność na nabywcę, chyba że przepis szczególny
 stanowi inaczej albo że strony inaczej postanowiły.
@@ -1225,8 +1127,7 @@ posiadacz samoistny, chyba że uzyskał posiadanie w złej wierze (zasiedzenie).
 § 2. Po upływie lat trzydziestu posiadacz nieruchomości nabywa jej własność,
 choćby uzyskał posiadanie w złej wierze.
 § 3. (uchylony)
-Art. 173. Jeżeli właściciel nieruchomości,
-przeciwko któremu biegnie
+Art. 173. Jeżeli właściciel nieruchomości, przeciwko któremu biegnie
 zasiedzenie, jest małoletni, zasiedzenie nie może skończyć się wcześniej niż
 z upływem dwóch lat od uzyskania pełnoletności przez właściciela.
 Art. 174. § 1. Posiadacz rzeczy ruchomej niebędący jej właścicielem nabywa
@@ -1311,12 +1212,7 @@ DZIAŁ IV
 Współwłasność
 Art. 195. Własność tej samej rzeczy może przysługiwać niepodzielnie kilku
 osobom (współwłasność).
-Art. 196. § 1.
-Współwłasność
-jest
-albo
-współwłasnością
-w częściach
+Art. 196. § 1. Współwłasność jest albo współwłasnością w częściach
 ułamkowych, albo współwłasnością łączną.
 § 2. Współwłasność łączną regulują przepisy dotyczące stosunków, z których
 ona wynika. Do współwłasności w częściach ułamkowych stosuje się przepisy
@@ -1348,12 +1244,7 @@ nakładowi jego pracy.
 Art. 206. Każdy ze współwłaścicieli jest uprawniony do współposiadania rzeczy
 wspólnej oraz do korzystania z niej w takim zakresie, jaki daje się pogodzić ze
 współposiadaniem i korzystaniem z rzeczy przez pozostałych współwłaścicieli.
-Art. 207. Pożytki
-i inne
-przychody
-z rzeczy
-wspólnej
-przypadają
+Art. 207. Pożytki i inne przychody z rzeczy wspólnej przypadają
 współwłaścicielom w stosunku do wielkości udziałów; w takim samym stosunku
 współwłaściciele ponoszą wydatki i ciężary związane z rzeczą wspólną.
 Art. 208. Każdy ze współwłaścicieli niesprawujących zarządu rzeczą wspólną
@@ -1367,13 +1258,7 @@ dopuszczalne jest jego przedłużenie na dalsze lat pięć; przedłużenie możn
 § 2. Zniesienie współwłasności nieruchomości rolnej oraz gospodarstwa rolnego
 w rozumieniu przepisów ustawy, o której mowa w art. 166 § 3, następuje
 z uwzględnieniem przepisów tej ustawy.
-Art. 211. Każdy
-ze
-współwłaścicieli
-może
-żądać,
-ażeby
-zniesienie
+Art. 211. Każdy ze współwłaścicieli może żądać, ażeby zniesienie
 współwłasności nastąpiło przez podział rzeczy wspólnej, chyba że podział byłby
 sprzeczny z przepisami ustawy lub ze społeczno-gospodarczym przeznaczeniem
 rzeczy albo że pociągałby za sobą istotną zmianę rzeczy lub znaczne zmniejszenie jej
@@ -1405,13 +1290,7 @@ interes społeczno-gospodarczy przemawia za wyborem innego współwłaściciela.
 współwłaścicieli albo jeżeli nie spełnia ich żaden ze współwłaścicieli, sąd przyzna
 gospodarstwo rolne temu z nich, który daje najlepszą gwarancję jego należytego
 prowadzenia.
-§ 3. Na
-wniosek
-wszystkich
-współwłaścicieli
-sąd
-zarządzi
-sprzedaż
+§ 3. Na wniosek wszystkich współwłaścicieli sąd zarządzi sprzedaż
 gospodarstwa rolnego stosownie do przepisów Kodeksu postępowania cywilnego,
 a w przypadku gospodarstwa rolnego w rozumieniu przepisów ustawy, o której mowa
 w art. 166 § 3, z uwzględnieniem przepisów tej ustawy.
@@ -1421,25 +1300,14 @@ gospodarstwa.
 Art. 215. Przepisy dwóch artykułów poprzedzających stosuje się odpowiednio
 w wypadku, gdy gospodarstwo rolne może być podzielone, lecz liczba wydzielonych
 części jest mniejsza od liczby współwłaścicieli.
-Art. 216. § 1.
-Wysokość
-przysługujących
-współwłaścicielom
-spłat
+Art. 216. § 1. Wysokość przysługujących współwłaścicielom spłat
 z gospodarstwa rolnego ustala się stosownie do ich zgodnego porozumienia.
-§ 2. W razie
-braku
-takiego
-porozumienia
-spłaty
-przysługujące
+§ 2. W razie braku takiego porozumienia spłaty przysługujące
 współwłaścicielom mogą być obniżone. Przy określaniu stopnia ich obniżenia bierze
 się pod uwagę:
-1)
-typ, wielkość i stan gospodarstwa rolnego będącego przedmiotem zniesienia
+1) typ, wielkość i stan gospodarstwa rolnego będącego przedmiotem zniesienia
 współwłasności;
-2)
-sytuację osobistą i majątkową współwłaściciela zobowiązanego do spłat
+2) sytuację osobistą i majątkową współwłaściciela zobowiązanego do spłat
 i współwłaściciela uprawnionego do ich otrzymania.
 § 3. Obniżenie spłat, stosownie do przepisu paragrafu poprzedzającego, nie
 wyklucza możliwości rozłożenia ich na raty lub odroczenia terminu ich zapłaty,
@@ -1596,16 +1464,12 @@ należącego do jednostek samorządu terytorialnego bądź ich związków przez
 wieczystego użytkownika powinien być określony w umowie.
 § 2. Jeżeli oddanie gruntu w użytkowanie wieczyste następuje w celu
 wzniesienia na gruncie budynków lub innych urządzeń, umowa powinna określać:
-1)
-termin rozpoczęcia i zakończenia robót;
-2)
-rodzaj budynków lub urządzeń oraz obowiązek ich utrzymywania w należytym
+1) termin rozpoczęcia i zakończenia robót;
+2) rodzaj budynków lub urządzeń oraz obowiązek ich utrzymywania w należytym
 stanie;
-3)
-warunki i termin odbudowy w razie zniszczenia albo rozbiórki budynków lub
+3) warunki i termin odbudowy w razie zniszczenia albo rozbiórki budynków lub
 urządzeń w czasie trwania użytkowania wieczystego;
-4)
-wynagrodzenie należne wieczystemu użytkownikowi za budynki lub urządzenia
+4) wynagrodzenie należne wieczystemu użytkownikowi za budynki lub urządzenia
 istniejące na gruncie w dniu wygaśnięcia użytkowania wieczystego.
 Art. 240. Umowa o oddanie gruntu Skarbu Państwa lub gruntu należącego do
 jednostek samorządu terytorialnego bądź ich związków w użytkowanie wieczyste
@@ -1613,11 +1477,7 @@ może ulec rozwiązaniu przed upływem określonego w niej terminu, jeżeli wiec
 użytkownik korzysta z gruntu w sposób oczywiście sprzeczny z jego przeznaczeniem
 określonym w umowie, w szczególności jeżeli wbrew umowie użytkownik nie
 wzniósł określonych w niej budynków lub urządzeń.
-Art. 241. Wraz
-z wygaśnięciem
-użytkowania
-wieczystego
-wygasają
+Art. 241. Wraz z wygaśnięciem użytkowania wieczystego wygasają
 ustanowione na nim obciążenia.
 Art. 242. (uchylony)
 Art. 243. Roszczenie przeciwko wieczystemu użytkownikowi o naprawienie
@@ -1630,33 +1490,18 @@ TYTUŁ III
 Prawa rzeczowe ograniczone
 DZIAŁ I
 Przepisy ogólne
-Art. 244. § 1. Ograniczonymi
-prawami
-rzeczowymi
-są:
-użytkowanie,
+Art. 244. § 1. Ograniczonymi prawami rzeczowymi są: użytkowanie,
 służebność, zastaw, spółdzielcze własnościowe prawo do lokalu oraz hipoteka.
 § 2. Spółdzielcze własnościowe prawo do lokalu oraz hipotekę regulują odrębne
 przepisy.
 Art. 245. § 1. Z zastrzeżeniem wyjątków w ustawie przewidzianych, do
 ustanowienia ograniczonego prawa rzeczowego stosuje się odpowiednio przepisy
 o przeniesieniu własności.
-§ 2. Jednakże
-do
-ustanowienia
-ograniczonego
-prawa
-rzeczowego
-na
+§ 2. Jednakże do ustanowienia ograniczonego prawa rzeczowego na
 nieruchomości nie stosuje się przepisów o niedopuszczalności warunku lub terminu.
 Forma aktu notarialnego jest potrzebna tylko dla oświadczenia właściciela, który
 prawo ustanawia.
-Art. 245[1]. Do
-przeniesienia
-ograniczonego
-prawa
-rzeczowego
-na
+Art. 245[1]. Do przeniesienia ograniczonego prawa rzeczowego na
 nieruchomości potrzebna jest umowa między uprawnionym a nabywcą oraz – jeżeli
 prawo jest ujawnione w księdze wieczystej – wpis do tej księgi, chyba że przepis
 szczególny stanowi inaczej.
@@ -1702,12 +1547,7 @@ oznaczonych pożytków rzeczy.
 oznaczonej części.
 Art. 254. Użytkowanie jest niezbywalne.
 Art. 255. Użytkowanie wygasa wskutek niewykonywania przez lat dziesięć.
-Art. 256. Użytkownik
-powinien
-wykonywać
-swoje
-prawo
-zgodnie
+Art. 256. Użytkownik powinien wykonywać swoje prawo zgodnie
 z wymaganiami prawidłowej gospodarki.
 Art. 257. § 1. Jeżeli użytkowanie obejmuje określony zespół środków produkcji,
 użytkownik może w granicach prawidłowej gospodarki zastępować poszczególne
@@ -1771,12 +1611,7 @@ upływie wyznaczonego terminu właściciel może wystąpić do sądu o wyznaczen
 zarządcy.
 § 2. Użytkownik może żądać uchylenia zarządu, jeżeli daje odpowiednie
 zabezpieczenie.
-Art. 270. Właściciel
-może
-odmówić
-wydania
-przedmiotów
-objętych
+Art. 270. Właściciel może odmówić wydania przedmiotów objętych
 użytkowaniem nieprawidłowym, dopóki nie otrzyma odpowiedniego zabezpieczenia.
 Art. 270[1]. (uchylony)
 Rozdział III
@@ -1792,12 +1627,7 @@ urządzeń może nastąpić albo do użytkowania, albo na własność.
 produkcyjną na użytkowanym przez nią gruncie Skarbu Państwa stanowią własność
 spółdzielni, chyba że w decyzji o przekazaniu gruntu zostało zastrzeżone, iż mają się
 stać własnością Skarbu Państwa.
-§ 3. Odrębna
-własność
-budynków
-i innych
-urządzeń,
-przewidziana
+§ 3. Odrębna własność budynków i innych urządzeń, przewidziana
 w paragrafach poprzedzających, jest prawem związanym z użytkowaniem gruntu.
 Art. 273. Jeżeli użytkowanie gruntu Skarbu Państwa przez rolniczą spółdzielnię
 produkcyjną wygasło, budynki i inne urządzenia trwale z gruntem związane
@@ -1861,13 +1691,7 @@ zwyczajów miejscowych.
 Art. 288. Służebność gruntowa powinna być wykonywana w taki sposób, żeby
 jak najmniej utrudniała korzystanie z nieruchomości obciążonej.
 Art. 289. § 1. W braku odmiennej umowy obowiązek utrzymywania urządzeń
-potrzebnych
-do
-wykonywania
-służebności
-gruntowej
-obciąża
-właściciela
+potrzebnych do wykonywania służebności gruntowej obciąża właściciela
 nieruchomości władnącej.
 § 2. Jeżeli obowiązek utrzymywania takich urządzeń został włożony na
 właściciela nieruchomości obciążonej, właściciel odpowiedzialny jest także osobiście
@@ -1897,10 +1721,7 @@ dziesięć.
 § 2. Jeżeli treść służebności gruntowej polega na obowiązku nieczynienia,
 przepis powyższy stosuje się tylko wtedy, gdy na nieruchomości obciążonej istnieje
 od lat dziesięciu stan rzeczy sprzeczny z treścią służebności.
-Art. 294. Właściciel
-nieruchomości
-obciążonej
-może żądać zniesienia
+Art. 294. Właściciel nieruchomości obciążonej może żądać zniesienia
 służebności gruntowej za wynagrodzeniem, jeżeli wskutek zmiany stosunków
 służebność stała się dla niego szczególnie uciążliwa, a nie jest konieczna do
 prawidłowego korzystania z nieruchomości władnącej.
@@ -1976,13 +1797,7 @@ którym z mocy ustawy przysługuje pierwszeństwo szczególne.
 § 2. Zastaw można ustanowić także w celu zabezpieczenia wierzytelności
 przyszłej lub warunkowej.
 Art. 307. § 1. Do ustanowienia zastawu potrzebna jest umowa między
-właścicielem
-a wierzycielem
-oraz,
-z
-zastrzeżeniem
-wyjątków
-w ustawie
+właścicielem a wierzycielem oraz, z zastrzeżeniem wyjątków w ustawie
 przewidzianych, wydanie rzeczy wierzycielowi albo osobie trzeciej, na którą strony
 się zgodziły.
 § 2. Jeżeli rzecz znajduje się w dzierżeniu wierzyciela, do ustanowienia zastawu
@@ -1991,13 +1806,7 @@ wystarcza sama umowa.
 o ustanowienie zastawu została zawarta na piśmie z datą pewną.
 Art. 308. Wierzytelność można także zabezpieczyć zastawem rejestrowym,
 który regulują odrębne przepisy.
-Art. 309. Przepisy
-o nabyciu
-własności
-rzeczy
-ruchomej
-od
-osoby
+Art. 309. Przepisy o nabyciu własności rzeczy ruchomej od osoby
 nieuprawnionej do rozporządzania rzeczą stosuje się odpowiednio do ustanowienia
 zastawu.
 Art. 310. Jeżeli w chwili ustanowienia zastawu rzecz jest już obciążona innym
@@ -2091,12 +1900,7 @@ na przedmiot świadczenia.
 Art. 333. Do odbioru świadczenia uprawnieni są zastawca wierzytelności
 i zastawnik łącznie. Każdy z nich może żądać spełnienia świadczenia do rąk ich obu
 łącznie albo złożenia przedmiotu świadczenia do depozytu sądowego.
-Art. 334. Jeżeli
-dłużnik
-wierzytelności
-obciążonej
-zastawem
-spełnia
+Art. 334. Jeżeli dłużnik wierzytelności obciążonej zastawem spełnia
 świadczenie, zanim wierzytelność zabezpieczona stała się wymagalna, zarówno
 zastawca, jak i zastawnik mogą żądać złożenia przedmiotu świadczenia do depozytu
 sądowego.
@@ -2147,11 +1951,7 @@ Art. 345. Posiadanie przywrócone poczytuje się za nieprzerwane.
 Art. 346. Roszczenie o ochronę posiadania nie przysługuje w stosunkach
 pomiędzy współposiadaczami tej samej rzeczy, jeżeli nie da się ustalić zakresu
 współposiadania.
-Art. 347. § 1.
-Posiadaczowi
-nieruchomości
-przysługuje
-roszczenie
+Art. 347. § 1. Posiadaczowi nieruchomości przysługuje roszczenie
 o wstrzymanie budowy, jeżeli budowa mogłaby naruszyć jego posiadanie albo grozić
 wyrządzeniem mu szkody.
 § 2. Roszczenie może być dochodzone przed rozpoczęciem budowy; wygasa
@@ -2266,33 +2066,17 @@ poniósł, oraz korzyści, które mógłby osiągnąć, gdyby mu szkody nie wyrz
 Art. 362. Jeżeli poszkodowany przyczynił się do powstania lub zwiększenia
 szkody, obowiązek jej naprawienia ulega odpowiedniemu zmniejszeniu stosownie do
 okoliczności, a zwłaszcza do stopnia winy obu stron.
-Art. 363. § 1. Naprawienie
-szkody
-powinno
-nastąpić,
-według
-wyboru
+Art. 363. § 1. Naprawienie szkody powinno nastąpić, według wyboru
 poszkodowanego, bądź przez przywrócenie stanu poprzedniego, bądź przez zapłatę
 odpowiedniej sumy pieniężnej. Jednakże gdyby przywrócenie stanu poprzedniego
 było niemożliwe albo gdyby pociągało za sobą dla zobowiązanego nadmierne
 trudności lub koszty, roszczenie poszkodowanego ogranicza się do świadczenia
 w pieniądzu.
-§ 2. Jeżeli
-naprawienie
-szkody
-ma
-nastąpić
-w pieniądzu,
-wysokość
+§ 2. Jeżeli naprawienie szkody ma nastąpić w pieniądzu, wysokość
 odszkodowania powinna być ustalona według cen z daty ustalenia odszkodowania,
 chyba że szczególne okoliczności wymagają przyjęcia za podstawę cen istniejących
 w innej chwili.
-Art. 364. § 1.
-Ilekroć
-ustawa
-przewiduje
-obowiązek
-zabezpieczenia,
+Art. 364. § 1. Ilekroć ustawa przewiduje obowiązek zabezpieczenia,
 zabezpieczenie powinno nastąpić przez złożenie pieniędzy do depozytu sądowego.
 § 2. Jednakże z ważnych powodów zabezpieczenie może nastąpić w inny
 sposób.
@@ -2341,21 +2125,9 @@ szkodzić współdłużnikom.
 Art. 372. Przerwanie lub zawieszenie biegu przedawnienia w stosunku do
 jednego z dłużników solidarnych nie ma skutku względem współdłużników.
 Art. 373. Zwolnienie z długu lub zrzeczenie się solidarności przez wierzyciela
-względem
-jednego
-z dłużników
-solidarnych
-nie
-ma
-skutku
-względem
+względem jednego z dłużników solidarnych nie ma skutku względem
 współdłużników.
-Art. 374. § 1.
-Odnowienie
-dokonane
-między
-wierzycielem
-a jednym
+Art. 374. § 1. Odnowienie dokonane między wierzycielem a jednym
 z dłużników solidarnych zwalnia współdłużników, chyba że wierzyciel zastrzegł, iż
 zachowuje przeciwko nim swe prawa.
 § 2. Zwłoka wierzyciela względem jednego z dłużników solidarnych ma skutek
@@ -2407,12 +2179,7 @@ wierzycieli.
 § 2. Zwłoka dłużnika, jak również przerwanie lub zawieszenie biegu
 przedawnienia względem jednego z wierzycieli uprawnionych do świadczenia
 niepodzielnego ma skutek względem pozostałych wierzycieli.
-Art. 383. Jeżeli
-jeden
-z wierzycieli
-uprawnionych
-do
-świadczenia
+Art. 383. Jeżeli jeden z wierzycieli uprawnionych do świadczenia
 niepodzielnego przyjął świadczenie, jest on odpowiedzialny względem pozostałych
 wierzycieli według tych samych zasad co wierzyciel solidarny.
 TYTUŁ III
@@ -2434,12 +2201,7 @@ elektronicznej, powinna udostępnić go drugiej stronie przed zawarciem umowy w 
 sposób, aby mogła ona wzorzec ten przechowywać i odtwarzać w zwykłym toku
 czynności.
 § 5. (uchylony)
-Art. 384[1]. Wzorzec
-wydany
-w czasie
-trwania
-stosunku
-umownego
+Art. 384[1]. Wzorzec wydany w czasie trwania stosunku umownego
 o charakterze ciągłym wiąże drugą stronę, jeżeli zostały zachowane wymagania
 określone w art. 384, a strona nie wypowiedziała umowy w najbliższym terminie
 wypowiedzenia.
@@ -2449,11 +2211,7 @@ związane umową.
 zrozumiały. Postanowienia niejednoznaczne tłumaczy się na korzyść konsumenta.
 Zasady wyrażonej w zdaniu poprzedzającym nie stosuje się w postępowaniu
 w sprawach o uznanie postanowień wzorca umowy za niedozwolone.
-Art. 385[1]. § 1.
-Postanowienia
-umowy
-zawieranej
-z konsumentem
+Art. 385[1]. § 1. Postanowienia umowy zawieranej z konsumentem
 nieuzgodnione indywidualnie nie wiążą go, jeżeli kształtują jego prawa i obowiązki
 w sposób sprzeczny z dobrymi obyczajami, rażąco naruszając jego interesy
 (niedozwolone postanowienia umowne). Nie dotyczy to postanowień określających
@@ -2471,45 +2229,26 @@ Art. 385[2]. Oceny zgodności postanowienia umowy z dobrymi obyczajami
 dokonuje się według stanu z chwili zawarcia umowy, biorąc pod uwagę jej treść,
 okoliczności zawarcia oraz uwzględniając umowy pozostające w związku z umową
 obejmującą postanowienie będące przedmiotem oceny.
-Art. 385[3]. W razie
-wątpliwości
-uważa
-się,
-że
-niedozwolonymi
+Art. 385[3]. W razie wątpliwości uważa się, że niedozwolonymi
 postanowieniami umownymi są te, które w szczególności:
-1)
-wyłączają lub ograniczają odpowiedzialność względem konsumenta za szkody
+1) wyłączają lub ograniczają odpowiedzialność względem konsumenta za szkody
 na osobie;
-2)
-wyłączają lub istotnie ograniczają odpowiedzialność względem konsumenta za
+2) wyłączają lub istotnie ograniczają odpowiedzialność względem konsumenta za
 niewykonanie lub nienależyte wykonanie zobowiązania;
-3)
-wyłączają lub istotnie ograniczają potrącenie wierzytelności konsumenta
+3) wyłączają lub istotnie ograniczają potrącenie wierzytelności konsumenta
 z wierzytelnością drugiej strony;
-4)
-przewidują postanowienia, z którymi konsument nie miał możliwości zapoznać
+4) przewidują postanowienia, z którymi konsument nie miał możliwości zapoznać
 się przed zawarciem umowy;
-5)
-zezwalają kontrahentowi konsumenta na przeniesienie praw i przekazanie
+5) zezwalają kontrahentowi konsumenta na przeniesienie praw i przekazanie
 obowiązków wynikających z umowy bez zgody konsumenta;
-6)
-uzależniają zawarcie umowy od przyrzeczenia przez konsumenta zawierania
+6) uzależniają zawarcie umowy od przyrzeczenia przez konsumenta zawierania
 w przyszłości dalszych umów podobnego rodzaju;
-7)
-uzależniają zawarcie, treść lub wykonanie umowy od zawarcia innej umowy,
-niemającej
-bezpośredniego
-związku
-z umową
-zawierającą
-oceniane
+7) uzależniają zawarcie, treść lub wykonanie umowy od zawarcia innej umowy,
+niemającej bezpośredniego związku z umową zawierającą oceniane
 postanowienie;
-8)
-uzależniają spełnienie świadczenia od okoliczności zależnych tylko od woli
+8) uzależniają spełnienie świadczenia od okoliczności zależnych tylko od woli
 kontrahenta konsumenta;
-9)
-przyznają kontrahentowi konsumenta uprawnienia do dokonywania wiążącej
+9) przyznają kontrahentowi konsumenta uprawnienia do dokonywania wiążącej
 interpretacji umowy;
 10) uprawniają kontrahenta konsumenta do jednostronnej zmiany umowy bez ważnej
 przyczyny wskazanej w tej umowie;
@@ -2535,21 +2274,10 @@ konsument, dla którego zastrzeżono rażąco krótki termin, nie złoży przeci
 oświadczenia;
 19) przewidują wyłącznie dla kontrahenta konsumenta jednostronne uprawnienie do
 zmiany, bez ważnych przyczyn, istotnych cech świadczenia;
-20) przewidują
-uprawnienie
-kontrahenta
-konsumenta
-do
-określenia
-lub
+20) przewidują uprawnienie kontrahenta konsumenta do określenia lub
 podwyższenia ceny lub wynagrodzenia po zawarciu umowy bez przyznania
 konsumentowi prawa odstąpienia od umowy;
-21) uzależniają
-odpowiedzialność
-kontrahenta
-konsumenta
-od
-wykonania
+21) uzależniają odpowiedzialność kontrahenta konsumenta od wykonania
 zobowiązań przez osoby, za pośrednictwem których kontrahent konsumenta
 zawiera umowę lub przy których pomocy wykonuje swoje zobowiązanie, albo
 uzależniają tę odpowiedzialność od spełnienia przez konsumenta nadmiernie
@@ -2584,25 +2312,16 @@ Art. 387. § 1. Umowa o świadczenie niemożliwe jest nieważna.
 naprawienia szkody, którą druga strona poniosła przez to, że zawarła umowę nie
 wiedząc o niemożliwości świadczenia.
 Art. 387[1]. Nieważna jest umowa, w której osoba fizyczna zobowiązuje się do
-przeniesienia
-własności
-nieruchomości
-służącej
-zaspokojeniu
-jej
-potrzeb
+przeniesienia własności nieruchomości służącej zaspokojeniu jej potrzeb
 mieszkaniowych w celu zabezpieczenia roszczeń wynikających z tej lub innej umowy
 niezwiązanej bezpośrednio z działalnością gospodarczą lub zawodową tej osoby,
 w przypadku gdy:
-1)
-wartość nieruchomości jest wyższa niż wartość zabezpieczanych tą
+1) wartość nieruchomości jest wyższa niż wartość zabezpieczanych tą
 nieruchomością roszczeń pieniężnych powiększonych o wysokość odsetek
 maksymalnych za opóźnienie od tej wartości za okres 24 miesięcy lub
-2)
-wartość zabezpieczanych tą nieruchomością roszczeń pieniężnych nie jest
+2) wartość zabezpieczanych tą nieruchomością roszczeń pieniężnych nie jest
 oznaczona, lub
-3)
-zawarcie tej umowy nie zostało poprzedzone dokonaniem wyceny wartości
+3) zawarcie tej umowy nie zostało poprzedzone dokonaniem wyceny wartości
 rynkowej nieruchomości przez biegłego rzeczoznawcę.
 Art. 388. § 1. Jeżeli jedna ze stron, wyzyskując przymusowe położenie,
 niedołęstwo, niedoświadczenie lub brak dostatecznego rozeznania drugiej strony co
@@ -2709,17 +2428,13 @@ podstawa świadczenia odpadła lub zamierzony cel świadczenia nie został osią
 albo jeżeli czynność prawna zobowiązująca do świadczenia była nieważna i nie stała
 się ważna po spełnieniu świadczenia.
 Art. 411. Nie można żądać zwrotu świadczenia:
-1)
-jeżeli spełniający świadczenie wiedział, że nie był do świadczenia zobowiązany,
+1) jeżeli spełniający świadczenie wiedział, że nie był do świadczenia zobowiązany,
 chyba że spełnienie świadczenia nastąpiło z zastrzeżeniem zwrotu albo w celu
 uniknięcia przymusu lub w wykonaniu nieważnej czynności prawnej;
-2)
-jeżeli spełnienie świadczenia czyni zadość zasadom współżycia społecznego;
-3)
-jeżeli świadczenie zostało spełnione w celu zadośćuczynienia przedawnionemu
+2) jeżeli spełnienie świadczenia czyni zadość zasadom współżycia społecznego;
+3) jeżeli świadczenie zostało spełnione w celu zadośćuczynienia przedawnionemu
 roszczeniu;
-4)
-jeżeli świadczenie zostało spełnione, zanim wierzytelność stała się wymagalna.
+4) jeżeli świadczenie zostało spełnione, zanim wierzytelność stała się wymagalna.
 Art. 412. Sąd może orzec przepadek świadczenia na rzecz Skarbu Państwa,
 jeżeli świadczenie to zostało świadomie spełnione w zamian za dokonanie czynu
 zabronionego przez ustawę lub w celu niegodziwym. Jeżeli przedmiot świadczenia
@@ -2792,14 +2507,7 @@ odpowiedzialna za szkodę w tym stanie wyrządzoną.
 § 2. Jednakże kto uległ zakłóceniu czynności psychicznych wskutek użycia
 napojów odurzających albo innych podobnych środków, ten obowiązany jest do
 naprawienia szkody, chyba że stan zakłócenia został wywołany bez jego winy.
-Art. 426. Małoletni,
-który
-nie
-ukończył
-lat
-trzynastu,
-nie
-ponosi
+Art. 426. Małoletni, który nie ukończył lat trzynastu, nie ponosi
 odpowiedzialności za wyrządzoną szkodę.
 Art. 427. Kto z mocy ustawy lub umowy jest zobowiązany do nadzoru nad
 osobą, której z powodu wieku albo stanu psychicznego lub cielesnego winy poczytać
@@ -3030,12 +2738,7 @@ poszkodowany dowiedział się lub przy zachowaniu należytej staranności mógł
 dowiedzieć o szkodzie i osobie obowiązanej do jej naprawienia. Jednak w każdym
 wypadku roszczenie przedawnia się z upływem lat dziesięciu od wprowadzenia
 produktu do obrotu.
-Art. 449[9]. Odpowiedzialności
-za
-szkodę
-wyrządzoną
-przez
-produkt
+Art. 449[9]. Odpowiedzialności za szkodę wyrządzoną przez produkt
 niebezpieczny nie można wyłączyć ani ograniczyć.
 Art. 449[10]. Przepisy o odpowiedzialności za szkodę wyrządzoną przez produkt
 niebezpieczny nie wyłączają odpowiedzialności za szkody na zasadach ogólnych, za
@@ -3115,14 +2818,7 @@ chwili zaspokojenia lub zabezpieczenia przysługujących mu roszczeń o zwrot
 nakładów na rzecz oraz roszczeń o naprawienie szkody przez rzecz wyrządzonej
 (prawo zatrzymania).
 § 2. Przepisu powyższego nie stosuje się, gdy obowiązek wydania rzeczy wynika
-z czynu
-niedozwolonego
-albo
-gdy
-chodzi
-o zwrot
-rzeczy
-wynajętych,
+z czynu niedozwolonego albo gdy chodzi o zwrot rzeczy wynajętych,
 wydzierżawionych lub użyczonych.
 § 3. (uchylony)
 Art. 462. § 1. Dłużnik, spełniając świadczenie, może żądać od wierzyciela
@@ -3148,27 +2844,17 @@ odpowiedniej wzmianki albo pisemnego oświadczenia o utracie dokumentu, dłużni
 może powstrzymać się ze spełnieniem świadczenia albo złożyć jego przedmiot do
 depozytu sądowego.
 Art. 466. Z pokwitowania zapłaty dłużnej sumy wynika domniemanie zapłaty
-należności
-ubocznych.
-Z
-pokwitowania
-świadczenia
-okresowego
-wynika
+należności ubocznych. Z pokwitowania świadczenia okresowego wynika
 domniemanie, że spełnione zostały również świadczenia okresowe wymagalne wcześ-
 niej.
 Art. 467. Poza wypadkami przewidzianymi w innych przepisach dłużnik może
 złożyć przedmiot świadczenia do depozytu sądowego:
-1)
-jeżeli wskutek okoliczności, za które nie ponosi odpowiedzialności, nie wie, kto
+1) jeżeli wskutek okoliczności, za które nie ponosi odpowiedzialności, nie wie, kto
 jest wierzycielem, albo nie zna miejsca zamieszkania lub siedziby wierzyciela;
-2)
-jeżeli wierzyciel nie ma pełnej zdolności do czynności prawnych ani
+2) jeżeli wierzyciel nie ma pełnej zdolności do czynności prawnych ani
 przedstawiciela uprawnionego do przyjęcia świadczenia;
-3)
-jeżeli powstał spór, kto jest wierzycielem;
-4)
-jeżeli z powodu innych okoliczności dotyczących osoby wierzyciela świadczenie
+3) jeżeli powstał spór, kto jest wierzycielem;
+4) jeżeli z powodu innych okoliczności dotyczących osoby wierzyciela świadczenie
 nie może być spełnione.
 Art. 468. § 1. O złożeniu przedmiotu świadczenia do depozytu sądowego
 dłużnik powinien niezwłocznie zawiadomić wierzyciela, chyba że zawiadomienie
@@ -3185,13 +2871,7 @@ spełnienie świadczenia i zobowiązuje wierzyciela do zwrotu dłużnikowi koszt
 złożenia.
 DZIAŁ II
 Skutki niewykonania zobowiązań
-Art. 471. Dłużnik
-obowiązany
-jest
-do
-naprawienia
-szkody
-wynikłej
+Art. 471. Dłużnik obowiązany jest do naprawienia szkody wynikłej
 z niewykonania lub nienależytego wykonania zobowiązania, chyba że niewykonanie
 lub nienależyte wykonanie jest następstwem okoliczności, za które dłużnik odpowie-
 dzialności nie ponosi.
@@ -3238,12 +2918,7 @@ przez sąd do wykonania czynności na koszt dłużnika.
 § 2. Jeżeli świadczenie polega na zaniechaniu, wierzyciel może, zachowując
 roszczenie o naprawienie szkody, żądać upoważnienia przez sąd do usunięcia na koszt
 dłużnika wszystkiego, co dłużnik wbrew zobowiązaniu uczynił.
-§ 3. W wypadkach
-nagłych
-wierzyciel
-może,
-zachowując
-roszczenie
+§ 3. W wypadkach nagłych wierzyciel może, zachowując roszczenie
 o naprawienie szkody, wykonać bez upoważnienia sądu czynność na koszt dłużnika
 lub usunąć na jego koszt to, co dłużnik wbrew zobowiązaniu uczynił.
 § 4. Przepisów § 1 i 3 nie stosuje się do roszczeń o złożenie oświadczenia
@@ -3301,21 +2976,12 @@ czynności, bez której świadczenie nie może być spełnione, bądź oświadcz
 dłużnikowi, że świadczenia nie przyjmie.
 DZIAŁ III
 Wykonanie i skutki niewykonania zobowiązań z umów wzajemnych
-Art. 487. § 1. Wykonanie
-i skutki
-niewykonania
-zobowiązań
-z umów
+Art. 487. § 1. Wykonanie i skutki niewykonania zobowiązań z umów
 wzajemnych podlegają przepisom działów poprzedzających niniejszego tytułu, o ile
 przepisy działu niniejszego nie stanowią inaczej.
 § 2. Umowa jest wzajemna, gdy obie strony zobowiązują się w taki sposób, że
 świadczenie jednej z nich ma być odpowiednikiem świadczenia drugiej.
-Art. 488. § 1.
-Świadczenia
-będące
-przedmiotem
-zobowiązań
-z umów
+Art. 488. § 1. Świadczenia będące przedmiotem zobowiązań z umów
 wzajemnych (świadczenia wzajemne) powinny być spełnione jednocześnie, chyba że
 z umowy, z ustawy albo z orzeczenia sądu lub decyzji innego właściwego organu
 wynika, iż jedna ze stron obowiązana jest do wcześniejszego świadczenia.
@@ -3412,14 +3078,10 @@ wierzytelności przez potrącenie tylko wtedy, gdy dłużnik stał się wierzyci
 wierzyciela dopiero po dokonaniu zajęcia albo gdy jego wierzytelność stała się
 wymagalna po tej chwili, a przy tym dopiero później aniżeli wierzytelność zajęta.
 Art. 505. Nie mogą być umorzone przez potrącenie:
-1)
-wierzytelności nieulegające zajęciu;
-2)
-wierzytelności o dostarczenie środków utrzymania;
-3)
-wierzytelności wynikające z czynów niedozwolonych;
-4)
-wierzytelności, co do których potrącenie jest wyłączone przez przepisy
+1) wierzytelności nieulegające zajęciu;
+2) wierzytelności o dostarczenie środków utrzymania;
+3) wierzytelności wynikające z czynów niedozwolonych;
+4) wierzytelności, co do których potrącenie jest wyłączone przez przepisy
 szczególne.
 Art. 506. § 1. Jeżeli w celu umorzenia zobowiązania dłużnik zobowiązuje się za
 zgodą wierzyciela spełnić inne świadczenie albo nawet to samo świadczenie, lecz
@@ -3427,12 +3089,7 @@ z innej podstawy prawnej, zobowiązanie dotychczasowe wygasa (odnowienie).
 § 2. W razie wątpliwości poczytuje się, że zmiana treści dotychczasowego
 zobowiązania nie stanowi odnowienia. Dotyczy to w szczególności wypadku, gdy
 wierzyciel otrzymuje od dłużnika weksel lub czek.
-Art. 507. Jeżeli
-wierzytelność
-była
-zabezpieczona
-poręczeniem
-lub
+Art. 507. Jeżeli wierzytelność była zabezpieczona poręczeniem lub
 ograniczonym prawem rzeczowym ustanowionym przez osobę trzecią, poręczenie lub
 ograniczone prawo rzeczowe wygasa z chwilą odnowienia, chyba że poręczyciel lub
 osoba trzecia wyrazi zgodę na dalsze trwanie zabezpieczenia.
@@ -3454,13 +3111,7 @@ chyba że przepis szczególny stanowi inaczej albo że strony inaczej postanowi�
 wynikającego z uprzednio zawartej umowy zobowiązującej do przeniesienia
 wierzytelności, z zapisu zwykłego, z bezpodstawnego wzbogacenia lub z innego
 zdarzenia, ważność umowy przelewu zależy od istnienia tego zobowiązania.
-Art. 511. Jeżeli
-wierzytelność
-jest
-stwierdzona
-pismem,
-przelew
-tej
+Art. 511. Jeżeli wierzytelność jest stwierdzona pismem, przelew tej
 wierzytelności powinien być również pismem stwierdzony.
 Art. 512. Dopóki zbywca nie zawiadomił dłużnika o przelewie, spełnienie
 świadczenia do rąk poprzedniego wierzyciela ma skutek względem nabywcy, chyba
@@ -3495,17 +3146,13 @@ przeniesienie własności dokumentu. Do przeniesienia własności dokumentu potr
 jest jego wydanie.
 Art. 518. § 1. Osoba trzecia, która spłaca wierzyciela, nabywa spłaconą
 wierzytelność do wysokości dokonanej zapłaty:
-1)
-jeżeli płaci cudzy dług, za który jest odpowiedzialna osobiście albo pewnymi
+1) jeżeli płaci cudzy dług, za który jest odpowiedzialna osobiście albo pewnymi
 przedmiotami majątkowymi;
-2)
-jeżeli przysługuje jej prawo, przed którym spłacona wierzytelność ma
+2) jeżeli przysługuje jej prawo, przed którym spłacona wierzytelność ma
 pierwszeństwo zaspokojenia;
-3)
-jeżeli działa za zgodą dłużnika w celu wstąpienia w prawa wierzyciela; zgoda
+3) jeżeli działa za zgodą dłużnika w celu wstąpienia w prawa wierzyciela; zgoda
 dłużnika powinna być pod nieważnością wyrażona na piśmie;
-4)
-jeżeli to przewidują przepisy szczególne.
+4) jeżeli to przewidują przepisy szczególne.
 § 2. W wypadkach powyższych wierzyciel nie może odmówić przyjęcia
 świadczenia, które jest już wymagalne.
 § 3. Jeżeli wierzyciel został spłacony przez osobę trzecią tylko w części,
@@ -3516,11 +3163,9 @@ Zmiana dłużnika
 Art. 519. § 1. Osoba trzecia może wstąpić na miejsce dłużnika, który zostaje
 z długu zwolniony (przejęcie długu).
 § 2. Przejęcie długu może nastąpić:
-1)
-przez umowę między wierzycielem a osobą trzecią za zgodą dłużnika;
+1) przez umowę między wierzycielem a osobą trzecią za zgodą dłużnika;
 oświadczenie dłużnika może być złożone którejkolwiek ze stron;
-2)
-przez umowę między dłużnikiem a osobą trzecią za zgodą wierzyciela;
+2) przez umowę między dłużnikiem a osobą trzecią za zgodą wierzyciela;
 oświadczenie wierzyciela może być złożone którejkolwiek ze stron; jest ono
 bezskuteczne, jeżeli wierzyciel nie wiedział, że osoba przejmująca dług jest nie-
 wypłacalna.
@@ -3547,24 +3192,14 @@ z wierzytelności dotychczasowego dłużnika.
 wynikające z istniejącego między przejmującym dług a dotychczasowym dłużnikiem
 stosunku prawnego, będącego podstawą prawną przejęcia długu; nie dotyczy to jednak
 zarzutów, o których wierzyciel wiedział.
-Art. 525. Jeżeli
-wierzytelność
-była
-zabezpieczona
-poręczeniem
-lub
+Art. 525. Jeżeli wierzytelność była zabezpieczona poręczeniem lub
 ograniczonym prawem rzeczowym ustanowionym przez osobę trzecią, poręczenie lub
 ograniczone prawo rzeczowe wygasa z chwilą przejęcia długu, chyba że poręczyciel
 lub osoba trzecia wyrazi zgodę na dalsze trwanie zabezpieczenia.
 Art. 526. (uchylony)
 TYTUŁ X
 Ochrona wierzyciela w razie niewypłacalności dłużnika
-Art. 527. § 1. Gdy
-wskutek
-czynności
-prawnej
-dłużnika
-dokonanej
+Art. 527. § 1. Gdy wskutek czynności prawnej dłużnika dokonanej
 z pokrzywdzeniem wierzycieli osoba trzecia uzyskała korzyść majątkową, każdy
 z wierzycieli może żądać uznania tej czynności za bezskuteczną w stosunku do niego,
 jeżeli dłużnik działał ze świadomością pokrzywdzenia wierzycieli, a osoba trzecia
@@ -3679,12 +3314,7 @@ i w sposób przyjęty przy przesyłkach tego rodzaju; jeżeli stwierdził, że w
 wozu nastąpił ubytek lub uszkodzenie rzeczy, obowiązany jest dokonać wszelkich
 czynności niezbędnych do ustalenia odpowiedzialności przewoźnika.
 Art. 546. § 1. Sprzedawca obowiązany jest przed zawarciem umowy udzielić
-kupującemu
-potrzebnych
-wyjaśnień
-o stosunkach
-prawnych
-i faktycznych
+kupującemu potrzebnych wyjaśnień o stosunkach prawnych i faktycznych
 dotyczących rzeczy.
 § 2. Sprzedawca obowiązany jest wydać posiadane przez siebie dokumenty,
 które dotyczą rzeczy. Jeżeli treść takiego dokumentu dotyczy także innych rzeczy,
@@ -3716,13 +3346,7 @@ wszystkie elementy jej wyposażenia oraz sporządzone w języku polskim instrukc
 obsługi, konserwacji i inne dokumenty wymagane przez odrębne przepisy.
 Art. 547. § 1. Jeżeli ani z umowy, ani z zarządzeń określających cenę nie
 wynika, kogo obciążają koszty wydania i odebrania rzeczy, sprzedawca ponosi koszty
-wydania,
-w szczególności
-koszty
-zmierzenia
-lub
-zważenia,
-opakowania,
+wydania, w szczególności koszty zmierzenia lub zważenia, opakowania,
 ubezpieczenia za czas przewozu i koszty przesłania rzeczy, a koszty odebrania ponosi
 kupujący.
 § 2. Jeżeli rzecz ma być przesłana do miejsca, które nie jest miejscem spełnienia
@@ -3744,11 +3368,9 @@ korzystne dla kupującego są nieważne.
 Art. 549. Jeżeli kupujący zastrzegł sobie oznaczenie kształtu, wymiaru lub
 innych właściwości rzeczy albo terminu i miejsca wydania, a dopuszcza się zwłoki
 z dokonaniem oznaczenia, sprzedawca może:
-1)
-wykonać uprawnienia, które przysługują wierzycielowi w razie zwłoki dłużnika
+1) wykonać uprawnienia, które przysługują wierzycielowi w razie zwłoki dłużnika
 ze spełnieniem świadczenia wzajemnego, albo
-2)
-dokonać sam oznaczenia i podać je do wiadomości kupującego wyznaczając mu
+2) dokonać sam oznaczenia i podać je do wiadomości kupującego wyznaczając mu
 odpowiedni termin do odmiennego oznaczenia; po bezskutecznym upływie
 wyznaczonego terminu oznaczenie dokonane przez sprzedawcę staje się dla
 kupującego wiążące.
@@ -3760,15 +3382,7 @@ może w zakresie, w którym wyłączność została zastrzeżona, ani bezpośred
 pośrednio zawierać umów sprzedaży, które mogłyby naruszyć wyłączność
 przysługującą kupującemu.
 Art. 551. § 1. Jeżeli kupujący dopuścił się zwłoki z odebraniem rzeczy
-sprzedanej,
-sprzedawca
-może
-oddać
-rzecz
-na
-przechowanie
-na
-koszt
+sprzedanej, sprzedawca może oddać rzecz na przechowanie na koszt
 i niebezpieczeństwo kupującego.
 § 2. Sprzedawca może również sprzedać rzecz na rachunek kupującego,
 powinien jednak uprzednio wyznaczyć kupującemu dodatkowy termin do odebrania,
@@ -3795,18 +3409,14 @@ Art. 556. Sprzedawca jest odpowiedzialny względem kupującego, jeżeli rzecz
 sprzedana ma wadę (rękojmia).
 Art. 556[1]. § 1. Wada polega na niezgodności rzeczy sprzedanej z umową.
 W szczególności rzecz sprzedana jest niezgodna z umową, jeżeli:
-1)
-nie ma właściwości, które rzecz tego rodzaju powinna mieć ze względu na cel
+1) nie ma właściwości, które rzecz tego rodzaju powinna mieć ze względu na cel
 w umowie oznaczony albo wynikający z okoliczności lub przeznaczenia;
-2)
-nie ma właściwości, o których istnieniu sprzedawca zapewnił kupującego, w tym
+2) nie ma właściwości, o których istnieniu sprzedawca zapewnił kupującego, w tym
 przedstawiając próbkę lub wzór;
-3)
-nie nadaje się do celu, o którym kupujący poinformował sprzedawcę przy
+3) nie nadaje się do celu, o którym kupujący poinformował sprzedawcę przy
 zawarciu umowy, a sprzedawca nie zgłosił zastrzeżenia co do takiego jej
 przeznaczenia;
-4)
-została kupującemu wydana w stanie niezupełnym.
+4) została kupującemu wydana w stanie niezupełnym.
 § 2. Jeżeli kupującym jest konsument, na równi z zapewnieniem sprzedawcy
 traktuje się publiczne zapewnienia producenta lub jego przedstawiciela, osoby, która
 wprowadza rzecz do obrotu w zakresie swojej działalności gospodarczej, oraz osoby,
@@ -3850,15 +3460,7 @@ może jednak uzależnić zawarcia umowy od złożenia takiego oświadczenia.
 Art. 557. § 1. Sprzedawca jest zwolniony od odpowiedzialności z tytułu
 rękojmi, jeżeli kupujący wiedział o wadzie w chwili zawarcia umowy.
 § 2. Gdy przedmiotem sprzedaży są rzeczy oznaczone tylko co do gatunku albo
-rzeczy
-mające
-powstać
-w
-przyszłości,
-sprzedawca
-jest
-zwolniony
-od
+rzeczy mające powstać w przyszłości, sprzedawca jest zwolniony od
 odpowiedzialności z tytułu rękojmi, jeżeli kupujący wiedział o wadzie w chwili
 wydania rzeczy.
 § 3. Sprzedawca nie jest odpowiedzialny względem kupującego będącego
@@ -3956,12 +3558,7 @@ ogólnych.
 wad zamiast rzeczy wadliwej albo usunięcia wady przez sprzedawcę.
 Art. 567. § 1. Jeżeli sprzedawca dopuszcza się zwłoki z odebraniem rzeczy,
 kupujący może odesłać rzecz na koszt i niebezpieczeństwo sprzedawcy.
-§ 2. W przypadku
-sprzedaży
-między
-przedsiębiorcami
-kupujący
-jest
+§ 2. W przypadku sprzedaży między przedsiębiorcami kupujący jest
 uprawniony, a gdy interes sprzedawcy tego wymaga – obowiązany sprzedać rzecz
 z zachowaniem należytej staranności, jeżeli istnieje niebezpieczeństwo pogorszenia
 rzeczy. O zamiarze sprzedaży kupujący powinien w miarę możliwości zawiadomić
@@ -3982,22 +3579,8 @@ terminu do złożenia oświadczenia o odstąpieniu od umowy albo obniżeniu ceny
 rozpoczyna się z chwilą bezskutecznego upływu terminu do wymiany rzeczy lub
 usunięcia wady.
 § 4. W razie dochodzenia przed sądem albo sądem polubownym jednego
-z uprawnień
-z tytułu
-rękojmi
-termin
-do
-wykonania
-innych
-uprawnień,
-przysługujących
-kupującemu
-z tego
-tytułu,
-ulega
-zawieszeniu
-do
-czasu
+z uprawnień z tytułu rękojmi termin do wykonania innych uprawnień,
+przysługujących kupującemu z tego tytułu, ulega zawieszeniu do czasu
 prawomocnego zakończenia postępowania.
 § 5. Przepis § 4 stosuje się odpowiednio do postępowania mediacyjnego, przy
 czym termin do wykonania innych uprawnień z tytułu rękojmi, przysługujących
@@ -4072,20 +3655,15 @@ używania języka polskiego nie stosuje się do nazw własnych, znaków towarowy
 nazw handlowych, oznaczeń pochodzenia towarów oraz zwyczajowo stosowanej
 terminologii naukowej i technicznej.
 § 2. Oświadczenie gwarancyjne zawiera:
-1)
-wyraźne stwierdzenie, że w przypadku braku zgodności rzeczy sprzedanej z
+1) wyraźne stwierdzenie, że w przypadku braku zgodności rzeczy sprzedanej z
 umową kupującemu z mocy prawa przysługują środki ochrony prawnej ze strony
 i na koszt sprzedawcy oraz że gwarancja nie ma wpływu na te środki ochrony
 prawnej;
-2)
-nazwę i adres gwaranta;
-3)
-opis procedury, której uprawniony ma przestrzegać, aby móc skorzystać z
+2) nazwę i adres gwaranta;
+3) opis procedury, której uprawniony ma przestrzegać, aby móc skorzystać z
 gwarancji;
-4)
-wskazanie rzeczy, których dotyczy gwarancja;
-5)
-warunki gwarancji.
+4) wskazanie rzeczy, których dotyczy gwarancja;
+5) warunki gwarancji.
 § 3. Uchybienie wymaganiom określonym w § 1 i 2 nie wpływa na ważność
 oświadczenia gwarancyjnego i nie pozbawia wynikających z niego uprawnień.
 Art. 577[2]. Uprawniony z gwarancji może żądać od gwaranta wydania
@@ -4220,13 +3798,7 @@ przepisy niniejszego rozdziału.
 Art. 597. § 1. Rzecz, której dotyczy prawo pierwokupu, może być sprzedana
 osobie trzeciej tylko pod warunkiem, że uprawniony do pierwokupu swego prawa nie
 wykona.
-§ 2. Prawo
-pierwokupu
-wykonywa
-się
-przez
-oświadczenie
-złożone
+§ 2. Prawo pierwokupu wykonywa się przez oświadczenie złożone
 zobowiązanemu. Jeżeli zawarcie umowy sprzedaży rzeczy, której dotyczy prawo
 pierwokupu, wymaga zachowania szczególnej formy, oświadczenie o wykonaniu
 prawa pierwokupu powinno być złożone w tej samej formie.
@@ -4325,30 +3897,15 @@ prowadzonym przez kilka osób wspólnie, odpowiedzialność tych osób względem
 kontraktującego jest solidarna.
 Art. 615. Świadczeniami dodatkowymi ze strony kontraktującego mogą być
 w szczególności:
-1)
-zapewnienie producentowi możności nabycia określonych środków produkcji
+1) zapewnienie producentowi możności nabycia określonych środków produkcji
 i uzyskania pomocy finansowej;
-2)
-pomoc agrotechniczna i zootechniczna;
-3)
-premie pieniężne;
-4)
-premie rzeczowe.
+2) pomoc agrotechniczna i zootechniczna;
+3) premie pieniężne;
+4) premie rzeczowe.
 Art. 616. Umowa kontraktacyjna powinna być zawarta na piśmie.
-Art. 617. Kontraktujący
-jest
-uprawniony
-do
-nadzoru
-i kontroli
-nad
+Art. 617. Kontraktujący jest uprawniony do nadzoru i kontroli nad
 wykonywaniem umowy kontraktacji przez producenta.
-Art. 618. Świadczenie
-producenta
-powinno
-być
-spełnione
-w miejscu
+Art. 618. Świadczenie producenta powinno być spełnione w miejscu
 wytworzenia zakontraktowanych produktów, chyba że co innego wynika z umowy.
 Art. 619. (uchylony)
 Art. 620. Jeżeli przedmiot kontraktacji jest podzielny, kontraktujący nie może
@@ -4356,13 +3913,7 @@ odmówić przyjęcia świadczenia częściowego, chyba że inaczej zastrzeżono.
 Art. 621. Do rękojmi za wady fizyczne i prawne przedmiotu kontraktacji oraz
 środków produkcji dostarczonych producentowi przez kontraktującego stosuje się
 odpowiednio przepisy o rękojmi przy sprzedaży z tą zmianą, że prawo odstąpienia od
-umowy
-z powodu
-wad
-fizycznych
-przedmiotu
-kontraktacji
-przysługuje
+umowy z powodu wad fizycznych przedmiotu kontraktacji przysługuje
 kontraktującemu tylko wtedy, gdy wady są istotne.
 Art. 622. § 1. Jeżeli wskutek okoliczności, za które żadna ze stron
 odpowiedzialności nie ponosi, producent nie może dostarczyć przedmiotu
@@ -4417,13 +3968,7 @@ minimalnych i wynikowych stosuje się odpowiednio.
 Art. 629. Jeżeli strony określiły wynagrodzenie na podstawie zestawienia
 planowanych prac i przewidywanych kosztów (wynagrodzenie kosztorysowe),
 a w toku wykonywania dzieła zarządzenie właściwego organu państwowego zmieniło
-wysokość
-cen
-lub
-stawek
-obowiązujących
-dotychczas
-w obliczeniach
+wysokość cen lub stawek obowiązujących dotychczas w obliczeniach
 kosztorysowych, każda ze stron może żądać odpowiedniej zmiany umówionego
 wynagrodzenia. Nie dotyczy to jednak należności uiszczonej za materiały lub
 robociznę przed zmianą cen lub stawek.
@@ -4437,11 +3982,7 @@ tylko wtedy, gdy mimo zachowania należytej staranności nie mógł przewidzieć
 konieczności prac dodatkowych.
 § 2. Przyjmujący zamówienie nie może żądać podwyższenia wynagrodzenia,
 jeżeli wykonał prace dodatkowe bez uzyskania zgody zamawiającego.
-Art. 631. Gdyby
-w wypadkach
-przewidzianych
-w dwóch
-artykułach
+Art. 631. Gdyby w wypadkach przewidzianych w dwóch artykułach
 poprzedzających zaszła konieczność znacznego podwyższenia wynagrodzenia
 kosztorysowego, zamawiający może od umowy odstąpić, powinien jednak uczynić to
 niezwłocznie i zapłacić przyjmującemu zamówienie odpowiednią część umówionego
@@ -4486,21 +4027,11 @@ niewykonania dzieła, jeżeli przyjmujący zamówienie był gotów je wykonać, 
 doznał przeszkody z przyczyn dotyczących zamawiającego. Jednakże w wypadku
 takim zamawiający może odliczyć to, co przyjmujący zamówienie oszczędził
 z powodu niewykonania dzieła.
-Art. 640. Jeżeli
-do
-wykonania
-dzieła
-potrzebne
-jest
-współdziałanie
+Art. 640. Jeżeli do wykonania dzieła potrzebne jest współdziałanie
 zamawiającego, a tego współdziałania brak, przyjmujący zamówienie może
 wyznaczyć zamawiającemu odpowiedni termin z zagrożeniem, iż po bezskutecznym
 upływie wyznaczonego terminu będzie uprawniony do odstąpienia od umowy.
-Art. 641. § 1. Niebezpieczeństwo
-przypadkowej
-utraty
-lub
-uszkodzenia
+Art. 641. § 1. Niebezpieczeństwo przypadkowej utraty lub uszkodzenia
 materiału na wykonanie dzieła obciąża tego, kto materiału dostarczył.
 § 2. Gdy dzieło uległo zniszczeniu lub uszkodzeniu wskutek wadliwości
 materiału dostarczonego przez zamawiającego albo wskutek wykonania dzieła według
@@ -4555,14 +4086,7 @@ a wykonawcą (generalnym wykonawcą).
 wykonawca określili w umowie, zawartej w formie pisemnej pod rygorem
 nieważności, szczegółowy przedmiot robót budowlanych wykonywanych przez
 oznaczonego podwykonawcę.
-§
-3.
-Inwestor
-ponosi
-odpowiedzialność
-za
-zapłatę
-podwykonawcy
+§ 3. Inwestor ponosi odpowiedzialność za zapłatę podwykonawcy
 wynagrodzenia w wysokości ustalonej w umowie między podwykonawcą a
 wykonawcą, chyba że ta wysokość przekracza wysokość wynagrodzenia należnego
 wykonawcy za roboty budowlane, których szczegółowy przedmiot wynika
@@ -4591,12 +4115,7 @@ budowlanych.
 Państwa.
 § 2. Gwarancją zapłaty jest gwarancja bankowa lub ubezpieczeniowa, a także
 akredytywa bankowa lub poręczenie banku udzielone na zlecenie inwestora.
-§ 3. Strony
-ponoszą
-w równych
-częściach
-udokumentowane
-koszty
+§ 3. Strony ponoszą w równych częściach udokumentowane koszty
 zabezpieczenia wierzytelności.
 Art. 649[2]. § 1. Nie można przez czynność prawną wyłączyć ani ograniczyć
 prawa wykonawcy (generalnego wykonawcy) do żądania od inwestora gwarancji
@@ -4621,11 +4140,7 @@ lecz doznał przeszkody z przyczyn dotyczących inwestora. Jednakże w wypadku
 takim inwestor może odliczyć to, co wykonawca (generalny wykonawca) oszczędził
 z powodu niewykonania robót budowlanych.
 Art. 649[5]. Przepisy art. 649[1]–649[4] stosuje się do umów zawartych między
-wykonawcą
-(generalnym
-wykonawcą)
-a dalszymi
-wykonawcami
+wykonawcą (generalnym wykonawcą) a dalszymi wykonawcami
 (podwykonawcami).
 Art. 650. (uchylony)
 Art. 651. Jeżeli dostarczona przez inwestora dokumentacja, teren budowy,
@@ -4721,13 +4236,7 @@ zgodnie z obowiązkami wynikającymi z umowy najmu.
 § 2. Stosunek wynikający z zawartej przez najemcę umowy o bezpłatne
 używanie lub podnajem rozwiązuje się najpóźniej z chwilą zakończenia stosunku
 najmu.
-Art. 669. § 1.
-Najemca
-obowiązany
-jest
-uiszczać
-czynsz
-w terminie
+Art. 669. § 1. Najemca obowiązany jest uiszczać czynsz w terminie
 umówionym.
 § 2. Jeżeli termin płatności czynszu nie jest w umowie określony, czynsz
 powinien być płacony z góry, a mianowicie: gdy najem ma trwać niedłużej niż miesiąc
@@ -4760,13 +4269,7 @@ czynsz jest płatny w krótszych odstępach czasu – na trzy dni naprzód; gdy 
 dzienny – na jeden dzień naprzód.
 § 3. Jeżeli czas trwania najmu jest oznaczony, zarówno wynajmujący, jak
 i najemca mogą wypowiedzieć najem w wypadkach określonych w umowie.
-Art. 674. Jeżeli
-po
-upływie
-terminu
-oznaczonego
-w umowie
-albo
+Art. 674. Jeżeli po upływie terminu oznaczonego w umowie albo
 w wypowiedzeniu najemca używa nadal rzeczy za zgodą wynajmującego, poczytuje
 się w razie wątpliwości, że najem został przedłużony na czas nieoznaczony.
 Art. 675. § 1. Po zakończeniu najmu najemca obowiązany jest zwrócić rzecz
@@ -4885,23 +4388,12 @@ nieoznaczony, a dzierżawca zobowiązuje się płacić wydzierżawiającemu umó
 czynsz.
 § 2. Czynsz może być zastrzeżony w pieniądzach lub świadczeniach innego
 rodzaju. Może być również oznaczony w ułamkowej części pożytków.
-Art. 694. Do
-dzierżawy
-stosuje
-się
-odpowiednio
-przepisy
-o najmie
+Art. 694. Do dzierżawy stosuje się odpowiednio przepisy o najmie
 z zachowaniem przepisów poniższych.
 Art. 695. § 1. Dzierżawę zawartą na czas dłuższy niż lat trzydzieści poczytuje
 się po upływie tego terminu za zawartą na czas nieoznaczony.
 § 2. (uchylony)
-Art. 696. Dzierżawca
-powinien
-wykonywać
-swoje
-prawo
-zgodnie
+Art. 696. Dzierżawca powinien wykonywać swoje prawo zgodnie
 z wymaganiami prawidłowej gospodarki i nie może zmieniać przeznaczenia
 przedmiotu dzierżawy bez zgody wydzierżawiającego.
 Art. 697. Dzierżawca ma obowiązek dokonywania napraw niezbędnych do
@@ -4980,13 +4472,7 @@ leasingu wygasa.
 § 2. Korzystający powinien niezwłocznie zawiadomić finansującego o utracie
 rzeczy.
 § 3. Jeżeli umowa leasingu wygasła z przyczyn określonych w § 1, finansujący
-może
-żądać
-od
-korzystającego
-natychmiastowego
-zapłacenia
-wszystkich
+może żądać od korzystającego natychmiastowego zapłacenia wszystkich
 przewidzianych w umowie a niezapłaconych rat, pomniejszonych o korzyści, jakie
 finansujący uzyskał wskutek ich zapłaty przed umówionym terminem i wygaśnięcia
 umowy leasingu oraz z tytułu ubezpieczenia rzeczy, a także naprawienia szkody.
@@ -5032,12 +4518,7 @@ w sposób określony w umowie leasingu, a gdy umowa tego nie określa – w spos
 odpowiadający właściwościom i przeznaczeniu rzeczy.
 Art. 709[10]. Bez zgody finansującego korzystający nie może czynić w rzeczy
 zmian, chyba że wynikają one z przeznaczenia rzeczy.
-Art. 709[11]. Jeżeli
-mimo
-upomnienia
-przez
-finansującego,
-w formie
+Art. 709[11]. Jeżeli mimo upomnienia przez finansującego, w formie
 dokumentowej, korzystający narusza obowiązki określone w art. 709[7] § 1 lub
 art. 709[9] albo nie usunie zmian w rzeczy dokonanych z naruszeniem art. 709[10],
 finansujący może wypowiedzieć umowę leasingu ze skutkiem natychmiastowym,
@@ -5061,13 +4542,7 @@ w stosunek leasingu na miejsce finansującego.
 rzeczy.
 Art. 709[15]. W razie wypowiedzenia przez finansującego umowy leasingu na
 skutek okoliczności, za które korzystający ponosi odpowiedzialność, finansujący
-może
-żądać
-od
-korzystającego
-natychmiastowego
-zapłacenia
-wszystkich
+może żądać od korzystającego natychmiastowego zapłacenia wszystkich
 przewidzianych w umowie a niezapłaconych rat, pomniejszonych o korzyści, jakie
 finansujący uzyskał wskutek ich zapłaty przed umówionym terminem i rozwiązania
 umowy leasingu.
@@ -5077,8 +4552,7 @@ czasu trwania leasingu, korzystający może żądać przeniesienia własności r
 w terminie miesiąca od upływu tego czasu, chyba że strony uzgodniły inny termin.
 Art. 709[17]. Do odpowiedzialności finansującego za wady rzeczy powstałe na
 skutek okoliczności, za które finansujący ponosi odpowiedzialność, uprawnień
-i obowiązków stron w razie dochodzenia
-przez osobę trzecią przeciwko
+i obowiązków stron w razie dochodzenia przez osobę trzecią przeciwko
 korzystającemu roszczeń dotyczących rzeczy, odpowiedzialności korzystającego
 i osoby trzeciej wobec finansującego w razie oddania rzeczy tej osobie przez
 korzystającego do używania, zabezpieczenia rat leasingu i świadczeń dodatkowych
@@ -5148,14 +4622,11 @@ z zachowaniem przepisów poniższych.
 § 2. Przez pozaodsetkowe koszty związane z zawarciem umowy pożyczki
 pieniężnej należy rozumieć wynikające z tej lub innej umowy lub z innej czynności
 prawnej:
-1)
-marże, prowizje lub opłaty związane z przygotowaniem umowy pożyczki,
+1) marże, prowizje lub opłaty związane z przygotowaniem umowy pożyczki,
 udzieleniem pożyczki lub jej obsługą, albo koszty o podobnym charakterze,
-2)
-opłaty związane z odroczeniem terminu spłaty pożyczki, jej nieterminową spłatą
+2) opłaty związane z odroczeniem terminu spłaty pożyczki, jej nieterminową spłatą
 albo koszty o podobnym charakterze,
-3)
-koszty usług dodatkowych, w szczególności koszty ubezpieczeń, koszty
+3) koszty usług dodatkowych, w szczególności koszty ubezpieczeń, koszty
 związane z ustanowieniem zabezpieczenia pożyczki, koszty pozyskiwania
 informacji dotyczących biorącego pożyczkę, w przypadku gdy ich poniesienie
 jest niezbędne do zawarcia umowy
@@ -5194,20 +4665,9 @@ pożyczki, zobowiązanie to należy określić w umowie. W takim przypadku w umo
 wskazuje się sposób zabezpieczenia oraz, stosownie do okoliczności, rzecz lub prawo
 majątkowe będące przedmiotem zabezpieczenia i jego wartość albo określoną w inny
 sposób sumę zabezpieczenia.
-§ 2. Czynność
-prawna
-zobowiązująca
-do
-udzielenia
-zabezpieczenia
+§ 2. Czynność prawna zobowiązująca do udzielenia zabezpieczenia
 z naruszeniem § 1 jest nieważna.
-§ 3. Suma
-zabezpieczenia
-roszczeń
-z tytułu
-umowy,
-o której
-mowa
+§ 3. Suma zabezpieczenia roszczeń z tytułu umowy, o której mowa
 w art. 720[2] § 1, nie może być wyższa od sumy kwoty pożyczki powiększonej
 o wysokość odsetek maksymalnych obliczonych bezpośrednio od tej kwoty za okres,
 na który została udzielona pożyczka, wysokości odsetek maksymalnych za opóźnienie
@@ -5247,12 +4707,7 @@ Art. 724[1]. § 1. Do nieuregulowanych innymi przepisami umów, na mocy
 których osobie fizycznej zostaje przekazana suma pieniężna z obowiązkiem jej
 zwrotu, niezwiązanych bezpośrednio z działalnością gospodarczą lub zawodową tej
 osoby stosuje się odpowiednio przepisy art. 720[1]–720[5].
-§ 2. Przepisy
-art. 720[1]–720[5] stosuje
-się
-odpowiednio
-także
-do
+§ 2. Przepisy art. 720[1]–720[5] stosuje się odpowiednio także do
 nieuregulowanych innymi przepisami umów przeniesienia na osobę fizyczną za
 wynagrodzeniem wierzytelności lub innych praw majątkowych, których wartość
 oznaczono sumą pieniężną z obowiązkiem ich zwrotu, jeżeli umowy te nie są
@@ -5280,23 +4735,13 @@ o zmianach stanu rachunku i ustaleniu salda.
 § 3. Posiadacz rachunku bankowego jest obowiązany zgłosić bankowi
 niezgodność zmian stanu rachunku lub salda w ciągu czternastu dni od dnia
 otrzymania wyciągu z rachunku.
-Art. 729. Posiadacz
-imiennego
-rachunku
-bankowego
-obowiązany
-jest
+Art. 729. Posiadacz imiennego rachunku bankowego obowiązany jest
 zawiadamiać bank o każdej zmianie swego zamieszkania lub siedziby.
 Art. 730. Rozwiązanie umowy rachunku bankowego zawartej na czas
 nieoznaczony może nastąpić w każdym czasie wskutek wypowiedzenia przez
 którąkolwiek ze stron; jednakże bank może wypowiedzieć taką umowę tylko
 z ważnych powodów.
-Art. 731. Roszczenia
-wynikające
-ze
-stosunku
-rachunku
-bankowego
+Art. 731. Roszczenia wynikające ze stosunku rachunku bankowego
 przedawniają się z upływem lat dwóch. Nie dotyczy to roszczeń o zwrot wkładów
 oszczędnościowych.
 Art. 732. Przepisy niniejszego tytułu stosuje się odpowiednio również do
@@ -5338,12 +4783,7 @@ innej osobie nie będąc do tego uprawniony, a rzecz należąca do dającego zle
 uległa przy wykonywaniu zlecenia utracie lub uszkodzeniu, przyjmujący zlecenie jest
 odpowiedzialny także za utratę lub uszkodzenie przypadkowe, chyba że jedno lub
 drugie nastąpiłoby również wtedy, gdyby sam zlecenie wykonywał.
-Art. 740. Przyjmujący
-zlecenie
-powinien
-udzielać
-dającemu
-zlecenie
+Art. 740. Przyjmujący zlecenie powinien udzielać dającemu zlecenie
 potrzebnych wiadomości o przebiegu sprawy, a po wykonaniu zlecenia lub po
 wcześniejszym rozwiązaniu umowy złożyć mu sprawozdanie. Powinien mu wydać
 wszystko, co przy wykonaniu zlecenia dla niego uzyskał, chociażby w imieniu
@@ -5388,13 +4828,11 @@ przyjmującego zlecenie aż do chwili, kiedy dowiedział się o wygaśnięciu zl
 Art. 750. Do umów o świadczenie usług, które nie są uregulowane innymi
 przepisami, stosuje się odpowiednio przepisy o zleceniu.
 Art. 751. Z upływem lat dwóch przedawniają się:
-1)
-roszczenia o wynagrodzenie za spełnione czynności i o zwrot poniesionych
+1) roszczenia o wynagrodzenie za spełnione czynności i o zwrot poniesionych
 wydatków przysługujące osobom, które stale lub w zakresie działalności
 przedsiębiorstwa trudnią się czynnościami danego rodzaju; to samo dotyczy
 roszczeń z tytułu zaliczek udzielonych tym osobom;
-2)
-roszczenia z tytułu utrzymania, pielęgnowania, wychowania lub nauki, jeżeli
+2) roszczenia z tytułu utrzymania, pielęgnowania, wychowania lub nauki, jeżeli
 przysługują osobom trudniącym się zawodowo takimi czynnościami albo
 osobom utrzymującym zakłady na ten cel przeznaczone.
 TYTUŁ XXII
@@ -5428,8 +4866,7 @@ działanie nie odniosło skutku, i jest odpowiedzialny tylko za winę umyślną 
 niedbalstwo.
 TYTUŁ XXIII
 Umowa agencyjna
-Art. 758. § 1. Przez
-umowę agencyjną przyjmujący zlecenie (agent)
+Art. 758. § 1. Przez umowę agencyjną przyjmujący zlecenie (agent)
 zobowiązuje się, w zakresie działalności swego przedsiębiorstwa, do stałego
 pośredniczenia, za wynagrodzeniem, przy zawieraniu z klientami umów na rzecz
 dającego zlecenie przedsiębiorcy albo do zawierania ich w jego imieniu.
@@ -5583,12 +5020,7 @@ z umów z tymi klientami. Roszczenie to przysługuje agentowi, jeżeli, biorąc 
 uwagę wszystkie okoliczności, a zwłaszcza utratę przez agenta prowizji od umów
 zawartych przez dającego zlecenie z tymi klientami, przemawiają za tym względy
 słuszności.
-§ 2. Świadczenie
-wyrównawcze
-nie
-może
-przekroczyć
-wysokości
+§ 2. Świadczenie wyrównawcze nie może przekroczyć wysokości
 wynagrodzenia agenta za jeden rok, obliczonego na podstawie średniego rocznego
 wynagrodzenia uzyskanego w okresie ostatnich pięciu lat. Jeżeli umowa agencyjna
 trwała krócej niż pięć lat, wynagrodzenie to oblicza się z uwzględnieniem średniej
@@ -5601,17 +5033,14 @@ w § 1, mogą żądać jego spadkobiercy.
 zgłoszenia przez agenta lub jego spadkobierców odpowiedniego żądania wobec
 dającego zlecenie przed upływem roku od rozwiązania umowy.
 Art. 764[4]. Świadczenie wyrównawcze nie przysługuje agentowi, jeżeli:
-1)
-dający zlecenie wypowiedział umowę na skutek okoliczności, za które
+1) dający zlecenie wypowiedział umowę na skutek okoliczności, za które
 odpowiedzialność ponosi agent, usprawiedliwiających wypowiedzenie umowy
 bez zachowania terminów wypowiedzenia;
-2)
-agent wypowiedział umowę, chyba że wypowiedzenie jest uzasadnione
+2) agent wypowiedział umowę, chyba że wypowiedzenie jest uzasadnione
 okolicznościami, za które odpowiada dający zlecenie, albo jest usprawiedliwione
 wiekiem, ułomnością lub chorobą agenta, a względy słuszności nie pozwalają
 domagać się od niego dalszego wykonywania czynności agenta;
-3)
-agent za zgodą dającego zlecenie przeniósł na inną osobę swoje prawa
+3) agent za zgodą dającego zlecenie przeniósł na inną osobę swoje prawa
 i obowiązki wynikające z umowy.
 Art. 764[5]. Do czasu rozwiązania umowy strony nie mogą umówić się w sposób
 odbiegający na niekorzyść agenta od postanowień art. 764[3] i art. 764[4].
@@ -5706,12 +5135,7 @@ poszczególnych rodzajów transportu tylko o tyle, o ile przewóz ten nie jest
 uregulowany odrębnymi przepisami.
 DZIAŁ II
 Przewóz osób
-Art. 776. Przewoźnik
-obowiązany
-jest
-do
-zapewnienia
-podróżnym
+Art. 776. Przewoźnik obowiązany jest do zapewnienia podróżnym
 odpowiadających rodzajowi transportu warunków bezpieczeństwa i higieny oraz
 takich wygód, jakie ze względu na rodzaj transportu uważa się za niezbędne.
 Art. 777. § 1. Za bagaż, który podróżny przewozi ze sobą, przewoźnik ponosi
@@ -5806,23 +5230,13 @@ lub rażącego niedbalstwa przewoźnika.
 Art. 792. Roszczenia z umowy przewozu rzeczy przedawniają się z upływem
 roku od dnia dostarczenia przesyłki, a w razie całkowitej utraty przesyłki lub jej
 dostarczenia z opóźnieniem – od dnia, kiedy przesyłka miała być dostarczona.
-Art. 793. Roszczenia
-przysługujące
-przewoźnikowi
-przeciwko
-innym
+Art. 793. Roszczenia przysługujące przewoźnikowi przeciwko innym
 przewoźnikom, którzy uczestniczyli w przewozie przesyłki, przedawniają się
 z upływem sześciu miesięcy od dnia, w którym przewoźnik naprawił szkodę, albo od
 dnia, w którym wytoczono przeciwko niemu powództwo.
 TYTUŁ XXVI
 Umowa spedycji
-Art. 794. § 1. Przez
-umowę
-spedycji
-spedytor
-zobowiązuje
-się
-za
+Art. 794. § 1. Przez umowę spedycji spedytor zobowiązuje się za
 wynagrodzeniem w zakresie działalności swego przedsiębiorstwa do wysyłania lub
 odbioru przesyłki albo do dokonania innych usług związanych z jej przewozem.
 § 2. Spedytor może występować w imieniu własnym albo w imieniu dającego
@@ -5838,12 +5252,7 @@ należności związanych z przewozem przesyłki.
 Art. 798. Spedytor obowiązany jest do podjęcia czynności potrzebnych do
 zabezpieczenia praw dającego zlecenie lub osoby przez niego wskazanej względem
 przewoźnika albo innego spedytora.
-Art. 799. Spedytor
-jest
-odpowiedzialny
-za
-przewoźników
-i dalszych
+Art. 799. Spedytor jest odpowiedzialny za przewoźników i dalszych
 spedytorów, którymi posługuje się przy wykonaniu zlecenia, chyba że nie ponosi winy
 w wyborze.
 Art. 800. Spedytor może sam dokonać przewozu. W tym wypadku spedytor ma
@@ -5888,11 +5297,9 @@ w zakresie działalności swego przedsiębiorstwa, spełnić określone świadcz
 w razie zajścia przewidzianego w umowie wypadku, a ubezpieczający zobowiązuje
 się zapłacić składkę.
 § 2. Świadczenie ubezpieczyciela polega w szczególności na zapłacie:
-1)
-przy ubezpieczeniu majątkowym – określonego odszkodowania za szkodę
+1) przy ubezpieczeniu majątkowym – określonego odszkodowania za szkodę
 powstałą wskutek przewidzianego w umowie wypadku;
-2)
-przy ubezpieczeniu osobowym – umówionej sumy pieniężnej, renty lub innego
+2) przy ubezpieczeniu osobowym – umówionej sumy pieniężnej, renty lub innego
 świadczenia w razie zajścia przewidzianego w umowie wypadku w życiu osoby
 ubezpieczonej.
 § 3. Do renty z umowy ubezpieczenia nie stosuje się przepisów kodeksu
@@ -5900,23 +5307,13 @@ niniejszego o rencie.
 § 4. Przepisy art. 385[1]–385[3] stosuje się odpowiednio, jeżeli ubezpieczającym
 jest osoba fizyczna zawierająca umowę związaną bezpośrednio z jej działalnością
 gospodarczą lub zawodową.
-Art. 806. § 1.
-Umowa
-ubezpieczenia
-jest
-nieważna,
-jeżeli
-zajście
+Art. 806. § 1. Umowa ubezpieczenia jest nieważna, jeżeli zajście
 przewidzianego w umowie wypadku nie jest możliwe.
 § 2. Objęcie ubezpieczeniem okresu poprzedzającego zawarcie umowy jest
 bezskuteczne, jeżeli w chwili zawarcia umowy którakolwiek ze stron wiedziała lub
 przy zachowaniu należytej staranności mogła się dowiedzieć, że wypadek zaszedł lub
 że odpadła możliwość jego zajścia w tym okresie.
-Art. 807. § 1. Postanowienia
-ogólnych
-warunków
-ubezpieczenia
-lub
+Art. 807. § 1. Postanowienia ogólnych warunków ubezpieczenia lub
 postanowienia umowy ubezpieczenia sprzeczne z przepisami niniejszego tytułu są
 nieważne, chyba że dalsze przepisy przewidują wyjątki.
 § 2. (uchylony)
@@ -5986,25 +5383,13 @@ za okres niewykorzystanej ochrony ubezpieczeniowej.
 jednocześnie z zawarciem umowy ubezpieczenia, a jeżeli umowa doszła do skutku
 przed doręczeniem dokumentu ubezpieczenia – w ciągu czternastu dni od jego
 doręczenia.
-Art. 814. § 1.
-Jeżeli
-nie
-umówiono
-się
-inaczej,
-odpowiedzialność
+Art. 814. § 1. Jeżeli nie umówiono się inaczej, odpowiedzialność
 ubezpieczyciela rozpoczyna się od dnia następującego po zawarciu umowy,
 niewcześniej jednak niż od dnia następnego po zapłaceniu składki lub jej pierwszej
 raty.
 § 2. Jeżeli ubezpieczyciel ponosi odpowiedzialność jeszcze przed zapłaceniem
 składki lub jej pierwszej raty, a składka lub jej pierwsza rata nie została zapłacona
-w terminie,
-ubezpieczyciel
-może
-wypowiedzieć
-umowę
-ze
-skutkiem
+w terminie, ubezpieczyciel może wypowiedzieć umowę ze skutkiem
 natychmiastowym i żądać zapłaty składki za okres, przez który ponosił
 odpowiedzialność. W braku wypowiedzenia umowy wygasa ona z końcem okresu, za
 który przypadała niezapłacona składka.
@@ -6056,12 +5441,7 @@ Art. 818. § 1. Umowa ubezpieczenia lub ogólne warunki ubezpieczenia mogą
 przewidywać, że ubezpieczający ma obowiązek w określonym terminie powiadomić
 ubezpieczyciela o wypadku.
 § 2. W razie zawarcia umowy ubezpieczenia na cudzy rachunek obowiązkiem
-określonym
-w paragrafie
-poprzedzającym
-można
-obciążyć
-zarówno
+określonym w paragrafie poprzedzającym można obciążyć zarówno
 ubezpieczającego, jak i ubezpieczonego, chyba że ubezpieczony nie wie o zawarciu
 umowy na jego rachunek.
 § 3. W razie naruszenia z winy umyślnej lub rażącego niedbalstwa obowiązków
@@ -6074,11 +5454,7 @@ wiadomość o okolicznościach, które należało podać do jego wiadomości.
 Art. 819. § 1. Roszczenia z umowy ubezpieczenia przedawniają się z upływem
 lat trzech.
 § 2. (uchylony)
-§ 3. W wypadku
-ubezpieczenia
-odpowiedzialności
-cywilnej
-roszczenie
+§ 3. W wypadku ubezpieczenia odpowiedzialności cywilnej roszczenie
 poszkodowanego do ubezpieczyciela o odszkodowanie lub zadośćuczynienie
 przedawnia się z upływem terminu przewidzianego dla tego roszczenia w przepisach
 o odpowiedzialności za szkodę wyrządzoną czynem niedozwolonym lub wynikłą
@@ -6098,14 +5474,7 @@ Art. 822. § 1. Przez umowę ubezpieczenia odpowiedzialności cywilnej
 ubezpieczyciel zobowiązuje się do zapłacenia określonego w umowie odszkodowania
 za szkody wyrządzone osobom trzecim, wobec których odpowiedzialność za szkodę
 ponosi ubezpieczający albo ubezpieczony.
-§ 2. Jeżeli
-strony
-nie
-umówiły
-się
-inaczej,
-umowa
-ubezpieczenia
+§ 2. Jeżeli strony nie umówiły się inaczej, umowa ubezpieczenia
 odpowiedzialności cywilnej obejmuje szkody, o jakich mowa w § 1, będące
 następstwem przewidzianego w umowie zdarzenia, które miało miejsce w okresie
 ubezpieczenia.
@@ -6137,22 +5506,11 @@ w umowie stanowi górną granicę odpowiedzialności ubezpieczyciela.
 § 2. Jeżeli po zawarciu umowy wartość ubezpieczonego mienia uległa
 zmniejszeniu, ubezpieczający może żądać odpowiedniego zmniejszenia sumy
 ubezpieczenia. Zmniejszenia sumy ubezpieczenia może także z tej samej przyczyny
-dokonać
-jednostronnie
-ubezpieczyciel,
-zawiadamiając
-o tym
-jednocześnie
+dokonać jednostronnie ubezpieczyciel, zawiadamiając o tym jednocześnie
 ubezpieczającego.
 § 3. Zmniejszenie sumy ubezpieczenia pociąga za sobą odpowiednie
 zmniejszenie składki począwszy od dnia pierwszego tego miesiąca, w którym
-ubezpieczający
-zażądał
-zmniejszenia
-sumy
-ubezpieczenia
-lub
-w którym
+ubezpieczający zażądał zmniejszenia sumy ubezpieczenia lub w którym
 ubezpieczyciel zawiadomił ubezpieczającego o jednostronnym zmniejszeniu tej sumy.
 Art. 824[1]. § 1. O ile nie umówiono się inaczej, suma pieniężna wypłacona przez
 ubezpieczyciela z tytułu ubezpieczenia nie może być wyższa od poniesionej szkody.
@@ -6174,68 +5532,31 @@ Art. 825. (uchylony)
 Art. 826. § 1. W razie zajścia wypadku ubezpieczający obowiązany jest użyć
 dostępnych mu środków w celu ratowania przedmiotu ubezpieczenia oraz
 zapobieżenia szkodzie lub zmniejszenia jej rozmiarów.
-§ 2. Umowa
-ubezpieczenia
-lub
-ogólne
-warunki
-ubezpieczenia
-mogą
+§ 2. Umowa ubezpieczenia lub ogólne warunki ubezpieczenia mogą
 przewidywać, że w razie zajścia wypadku ubezpieczający obowiązany jest
 zabezpieczyć możność dochodzenia roszczeń odszkodowawczych wobec osób
 odpowiedzialnych za szkodę.
 § 3. Jeżeli ubezpieczający umyślnie lub wskutek rażącego niedbalstwa nie
-zastosował
-środków
-określonych
-w § 1,
-ubezpieczyciel
-jest
-wolny
-od
+zastosował środków określonych w § 1, ubezpieczyciel jest wolny od
 odpowiedzialności za szkody powstałe z tego powodu.
 § 4. Ubezpieczyciel obowiązany jest, w granicach sumy ubezpieczenia, zwrócić
 koszty wynikłe z zastosowania środków, o których mowa w § 1, jeżeli środki te były
 celowe, chociażby okazały się bezskuteczne. Umowa lub ogólne warunki
 ubezpieczenia mogą zawierać postanowienia korzystniejsze dla ubezpieczającego.
-§ 5. W razie
-ubezpieczenia
-na
-cudzy
-rachunek
-przepisy
-paragrafów
+§ 5. W razie ubezpieczenia na cudzy rachunek przepisy paragrafów
 poprzedzających stosuje się również do ubezpieczonego.
-Art. 827. § 1. Ubezpieczyciel
-jest
-wolny
-od
-odpowiedzialności,
-jeżeli
+Art. 827. § 1. Ubezpieczyciel jest wolny od odpowiedzialności, jeżeli
 ubezpieczający wyrządził szkodę umyślnie; w razie rażącego niedbalstwa
 odszkodowanie nie należy się, chyba że umowa lub ogólne warunki ubezpieczenia
 stanowią inaczej lub zapłata odszkodowania odpowiada w danych okolicznościach
 względom słuszności.
 § 2. W ubezpieczeniu odpowiedzialności cywilnej można ustalić inne zasady
 odpowiedzialności ubezpieczyciela niż określone w § 1.
-§ 3. Jeżeli
-nie
-umówiono
-się
-inaczej,
-ubezpieczyciel
-nie
-ponosi
+§ 3. Jeżeli nie umówiono się inaczej, ubezpieczyciel nie ponosi
 odpowiedzialności za szkodę wyrządzoną umyślnie przez osobę, z którą
 ubezpieczający pozostaje we wspólnym gospodarstwie domowym.
 § 4. W razie zawarcia umowy ubezpieczenia na cudzy rachunek zasady
-określone
-w paragrafach
-poprzedzających
-stosuje
-się
-odpowiednio
-do
+określone w paragrafach poprzedzających stosuje się odpowiednio do
 ubezpieczonego.
 Art. 828. § 1. Jeżeli nie umówiono się inaczej, z dniem zapłaty odszkodowania
 przez ubezpieczyciela roszczenie ubezpieczającego przeciwko osobie trzeciej
@@ -6251,11 +5572,9 @@ w razie zawarcia umowy na cudzy rachunek.
 DZIAŁ III
 Ubezpieczenia osobowe
 Art. 829. § 1. Ubezpieczenie osobowe może w szczególności dotyczyć:
-1)
-przy ubezpieczeniu na życie – śmierci osoby ubezpieczonej lub dożycia przez nią
+1) przy ubezpieczeniu na życie – śmierci osoby ubezpieczonej lub dożycia przez nią
 oznaczonego wieku;
-2)
-przy ubezpieczeniu następstw nieszczęśliwych wypadków – uszkodzenia ciała,
+2) przy ubezpieczeniu następstw nieszczęśliwych wypadków – uszkodzenia ciała,
 rozstroju zdrowia lub śmierci wskutek nieszczęśliwego wypadku.
 § 2. W umowie ubezpieczenia na życie zawartej na cudzy rachunek,
 odpowiedzialność ubezpieczyciela rozpoczyna się niewcześniej niż następnego dnia
@@ -6264,12 +5583,7 @@ skorzystać z zastrzeżenia na jego rzecz ochrony ubezpieczeniowej. Oświadczeni
 powinno obejmować także wysokość sumy ubezpieczenia. Zmiana umowy na
 niekorzyść ubezpieczonego lub osoby uprawnionej do otrzymania sumy
 ubezpieczenia w razie śmierci ubezpieczonego wymaga zgody tego ubezpieczonego.
-Art. 830. § 1.
-Przy
-ubezpieczeniu
-osobowym
-ubezpieczający
-może
+Art. 830. § 1. Przy ubezpieczeniu osobowym ubezpieczający może
 wypowiedzieć umowę w każdym czasie z zachowaniem terminu określonego
 w umowie lub ogólnych warunkach ubezpieczenia, a w razie jego braku – ze skutkiem
 natychmiastowym.
@@ -6301,14 +5615,7 @@ Art. 832. § 1. Wskazanie uprawnionego do otrzymania sumy ubezpieczenia
 staje się bezskuteczne, jeżeli uprawniony zmarł przed śmiercią ubezpieczonego albo
 jeżeli umyślnie przyczynił się do jego śmierci.
 § 2. Jeżeli w chwili śmierci ubezpieczonego nie ma osoby uprawnionej do
-otrzymania
-sumy
-ubezpieczenia,
-suma
-ta
-przypada
-najbliższej
-rodzinie
+otrzymania sumy ubezpieczenia, suma ta przypada najbliższej rodzinie
 ubezpieczonego w kolejności ustalonej w ogólnych warunkach ubezpieczenia, chyba
 że umówiono się inaczej.
 Art. 833. Przy ubezpieczeniu na życie samobójstwo ubezpieczonego nie zwalnia
@@ -6366,14 +5673,7 @@ sposób, do jakiego jest zobowiązany. Jeżeli czas przechowania nie był oznacz
 jeżeli rzecz była przyjęta na przechowanie bez wynagrodzenia, przechowawca może
 żądać odebrania rzeczy w każdym czasie, byleby jej zwrot nie nastąpił w chwili
 nieodpowiedniej dla składającego.
-§ 3. Zwrot
-rzeczy
-powinien
-nastąpić
-w miejscu,
-gdzie
-miała
-być
+§ 3. Zwrot rzeczy powinien nastąpić w miejscu, gdzie miała być
 przechowywana.
 Art. 845. Jeżeli z przepisów szczególnych albo z umowy lub okoliczności
 wynika, że przechowawca może rozporządzać oddanymi na przechowanie pieniędzmi
@@ -6440,20 +5740,12 @@ dla zabezpieczenia roszczenia o zwrot wydatków dla tej osoby poniesionych
 przysługuje utrzymującemu zarobkowo hotel lub podobny zakład ustawowe prawo
 zastawu na rzeczach wniesionych. Prawo to podlega przepisom o ustawowym prawie
 zastawu wynajmującego.
-Art. 851. Roszczenia
-powstałe
-w zakresie
-działalności
-przedsiębiorstw
+Art. 851. Roszczenia powstałe w zakresie działalności przedsiębiorstw
 hotelowych z tytułu należności za dostarczone mieszkanie, utrzymanie i usługi oraz
 z tytułu wydatków poniesionych na rzecz osób, które korzystają z usług takich
 przedsiębiorstw, przedawniają się z upływem lat dwóch. Przepis ten stosuje się
 odpowiednio do przedsiębiorstw gastronomicznych.
-Art. 852. Przepisy
-o odpowiedzialności
-i ustawowym
-prawie
-zastawu
+Art. 852. Przepisy o odpowiedzialności i ustawowym prawie zastawu
 utrzymującego zarobkowo hotel lub podobny zakład stosuje się odpowiednio do
 zakładów kąpielowych. Jednakże co się tyczy przedmiotów, które zazwyczaj nie
 bywają wnoszone przez osoby korzystające z usług tych zakładów, odpowiedzialność
@@ -6464,12 +5756,7 @@ TYTUŁ XXX
 Umowa składu
 Art. 853. § 1. Przez umowę składu przedsiębiorca składowy zobowiązuje się do
 przechowania, za wynagrodzeniem, oznaczonych w umowie rzeczy ruchomych.
-§ 2. Przedsiębiorca
-składowy
-jest
-obowiązany
-wydać
-składającemu
+§ 2. Przedsiębiorca składowy jest obowiązany wydać składającemu
 pokwitowanie, które powinno wymieniać rodzaj, ilość, oznaczenie oraz sposób
 opakowania rzeczy, jak też inne istotne postanowienia umowy.
 Art. 854. Przepisów tytułu niniejszego nie stosuje się w przypadkach, gdy
@@ -6493,22 +5780,14 @@ Art. 857. Jeżeli stan rzeczy nadesłanych przedsiębiorcy składowemu nasuwa
 podejrzenie, że ma miejsce brak, ubytek, zepsucie albo uszkodzenie rzeczy,
 przedsiębiorca składowy powinien dokonać czynności niezbędnych do zabezpieczenia
 mienia i praw składającego.
-Art. 858. Przedsiębiorca
-składowy
-powinien
-zawiadamiać
-składającego
+Art. 858. Przedsiębiorca składowy powinien zawiadamiać składającego
 o zdarzeniach ważnych ze względu na ochronę praw składającego lub dotyczących
 stanu rzeczy oddanych na skład, chyba że zawiadomienie nie jest możliwe.
 Art. 859. Jeżeli rzecz narażona jest na zepsucie, a nie można czekać na
 zarządzenie składającego, przedsiębiorca składowy ma prawo, a gdy wymaga tego
 interes składającego – także obowiązek, sprzedać rzecz z zachowaniem należytej
 staranności.
-Art. 859[1]. Przedsiębiorca
-składowy
-powinien
-umożliwić
-składającemu
+Art. 859[1]. Przedsiębiorca składowy powinien umożliwić składającemu
 obejrzenie rzeczy, dzielenie ich lub łączenie, pobieranie próbek oraz dokonywanie
 innych czynności w celu zachowania rzeczy w należytym stanie.
 Art. 859[2]. § 1. Przedsiębiorca składowy może łączyć rzeczy zamienne tego
@@ -6548,13 +5827,7 @@ Art. 859[7]. Pomimo zawarcia umowy na czas oznaczony przedsiębiorca
 składowy może z ważnych przyczyn, w każdym czasie, wezwać składającego do
 odebrania rzeczy, wyznaczając jednak odpowiedni termin ich odebrania.
 Art. 859[8]. § 1. Przez odebranie rzeczy bez zastrzeżeń oraz zapłatę wszystkich
-należności
-przedsiębiorcy
-składowego
-wygasają
-wszelkie
-roszczenia
-do
+należności przedsiębiorcy składowego wygasają wszelkie roszczenia do
 przedsiębiorcy składowego z tytułu umowy składu, z wyjątkiem roszczeń z tytułu nie-
 widocznych uszkodzeń rzeczy, jeżeli składający, w ciągu siedmiu dni od odbioru,
 zawiadomił o nich przedsiębiorcę składowego.
@@ -6569,27 +5842,12 @@ osiągnięcia wspólnego celu gospodarczego przez działanie w sposób oznaczony
 w szczególności przez wniesienie wkładów.
 § 2. Umowa spółki powinna być stwierdzona pismem.
 <§ 3. Jeżeli przepis ustawy tak stanowi, zawarcie umowy spółki lub
-wykonanie
-innej
-czynności
-dotyczącej
-spółki
-może
-nastąpić
-także
+wykonanie innej czynności dotyczącej spółki może nastąpić także
 z wykorzystaniem wzoru umowy lub innych wzorów udostępnionych w systemie
-teleinformatycznym
-Centralnej
-Ewidencji
-i Informacji
-o Działalności
+teleinformatycznym Centralnej Ewidencji i Informacji o Działalności
 Gospodarczej.
 § 4. Czynności, o których mowa w § 1, są wykonywane w systemie
-teleinformatycznym
-Centralnej
-Ewidencji
-i Informacji
-o Działalności
+teleinformatycznym Centralnej Ewidencji i Informacji o Działalności
 Gospodarczej w sposób określony w przepisach o Centralnej Ewidencji
 i Informacji o Działalności Gospodarczej.>
 Art. 861. § 1. Wkład wspólnika może polegać na wniesieniu do spółki własności
@@ -6657,12 +5915,7 @@ Art. 872. Można zastrzec, że spadkobiercy wspólnika wejdą do spółki na jeg
 miejsce. W wypadku takim powinni oni wskazać spółce jedną osobę, która będzie
 wykonywała ich prawa. Dopóki to nie nastąpi, pozostali wspólnicy mogą sami
 podejmować wszelkie czynności w zakresie prowadzenia spraw spółki.
-Art. 873. Jeżeli
-mimo
-istnienia
-przewidzianych
-w umowie
-powodów
+Art. 873. Jeżeli mimo istnienia przewidzianych w umowie powodów
 rozwiązania spółki trwa ona nadal za zgodą wszystkich wspólników, poczytuje się ją
 za przedłużoną na czas nieoznaczony.
 Art. 874. § 1. Z ważnych powodów każdy wspólnik może żądać rozwiązania
@@ -6717,13 +5970,7 @@ Art. 884. § 1. Poręczyciel, przeciwko któremu wierzyciel dochodzi roszczenia,
 powinien zawiadomić niezwłocznie dłużnika wzywając go do wzięcia udziału
 w sprawie.
 § 2. Jeżeli dłużnik nie weźmie udziału w sprawie, nie może on podnieść
-przeciwko
-poręczycielowi
-zarzutów,
-które
-mu
-przysługiwały
-przeciwko
+przeciwko poręczycielowi zarzutów, które mu przysługiwały przeciwko
 wierzycielowi, a których poręczyciel nie podniósł z tego powodu, że o nich nie
 wiedział.
 Art. 885. Poręczyciel powinien niezwłocznie zawiadomić dłużnika o dokonanej
@@ -6743,11 +5990,9 @@ Art. 888. § 1. Przez umowę darowizny darczyńca zobowiązuje się do
 bezpłatnego świadczenia na rzecz obdarowanego kosztem swego majątku.
 § 2. (uchylony)
 Art. 889. Nie stanowią darowizny następujące bezpłatne przysporzenia:
-1)
-gdy zobowiązanie do bezpłatnego świadczenia wynika z umowy uregulowanej
+1) gdy zobowiązanie do bezpłatnego świadczenia wynika z umowy uregulowanej
 innymi przepisami kodeksu;
-2)
-gdy kto zrzeka się prawa, którego jeszcze nie nabył albo które nabył w taki
+2) gdy kto zrzeka się prawa, którego jeszcze nie nabył albo które nabył w taki
 sposób, że w razie zrzeczenia się prawo jest uważane za nienabyte.
 Art. 890. § 1. Oświadczenie darczyńcy powinno być złożone w formie aktu
 notarialnego. Jednakże umowa darowizny zawarta bez zachowania tej formy staje się
@@ -6799,12 +6044,7 @@ Art. 899. § 1. Darowizna nie może być odwołana z powodu niewdzięczności,
 jeżeli darczyńca obdarowanemu przebaczył. Jeżeli w chwili przebaczenia darczyńca
 nie miał zdolności do czynności prawnych, przebaczenie jest skuteczne, gdy nastąpiło
 z dostatecznym rozeznaniem.
-§ 2. Spadkobiercy
-darczyńcy
-mogą
-odwołać
-darowiznę
-z powodu
+§ 2. Spadkobiercy darczyńcy mogą odwołać darowiznę z powodu
 niewdzięczności tylko wtedy, gdy darczyńca w chwili śmierci był uprawniony do
 odwołania albo gdy obdarowany umyślnie pozbawił darczyńcę życia lub umyślnie
 wywołał rozstrój zdrowia, którego skutkiem była śmierć darczyńcy.
@@ -6812,19 +6052,8 @@ wywołał rozstrój zdrowia, którego skutkiem była śmierć darczyńcy.
 uprawniony do odwołania dowiedział się o niewdzięczności obdarowanego.
 Art. 900. Odwołanie darowizny następuje przez oświadczenie złożone
 obdarowanemu na piśmie.
-Art. 901. § 1. Przedstawiciel
-osoby
-ubezwłasnowolnionej
-może
-żądać
-rozwiązania
-umowy
-darowizny
-dokonanej
-przez
-tę
-osobę
-przed
+Art. 901. § 1. Przedstawiciel osoby ubezwłasnowolnionej może żądać
+rozwiązania umowy darowizny dokonanej przez tę osobę przed
 ubezwłasnowolnieniem, jeżeli darowizna ze względu na wartość świadczenia i brak
 uzasadnionych pobudek jest nadmierna.
 § 2. Rozwiązania umowy darowizny nie można żądać po upływie dwóch lat od
@@ -6894,12 +6123,7 @@ odpowiedzialność współwłaścicieli jest solidarna.
 Art. 911. Prawo dożywocia ustanowione na rzecz kilku osób ulega w razie
 śmierci jednej z tych osób odpowiedniemu zmniejszeniu.
 Art. 912. Prawo dożywocia jest niezbywalne.
-Art. 913. § 1. Jeżeli
-z jakichkolwiek
-powodów
-wytworzą
-się
-między
+Art. 913. § 1. Jeżeli z jakichkolwiek powodów wytworzą się między
 dożywotnikiem a zobowiązanym takie stosunki, że nie można wymagać od stron, żeby
 pozostawały nadal w bezpośredniej ze sobą styczności, sąd na żądanie jednej z nich
 zamieni wszystkie lub niektóre uprawnienia objęte treścią prawa dożywocia na
@@ -6978,24 +6202,14 @@ względem odbiorcy.
 przekazu, przedawniają się z upływem roku.
 Art. 921[3]. Przekazujący może przekaz odwołać, dopóki przekazany nie przyjął
 go albo nie spełnił świadczenia.
-Art. 921[4]. Jeżeli
-przekazany
-jest
-dłużnikiem
-przekazującego
-co
-do
+Art. 921[4]. Jeżeli przekazany jest dłużnikiem przekazującego co do
 przekazanego świadczenia, jest on obowiązany względem niego do zadośćuczynienia
 przekazowi.
 Art. 921[5]. Jeżeli przekazujący jest dłużnikiem odbiorcy przekazu, umorzenie
 długu następuje dopiero przez spełnienie świadczenia, chyba że umówiono się inaczej.
 DZIAŁ II
 Papiery wartościowe
-Art. 921[6]. Jeżeli
-zobowiązanie
-wynika
-z wystawionego
-papieru
+Art. 921[6]. Jeżeli zobowiązanie wynika z wystawionego papieru
 wartościowego, dłużnik jest obowiązany do świadczenia za zwrotem dokumentu albo
 udostępnieniem go dłużnikowi celem pozbawienia dokumentu jego mocy prawnej
 w sposób zwyczajowo przyjęty.
@@ -7085,22 +6299,17 @@ spadkobiercą, jeżeli urodzi się żywe.
 spadkodawcę może być spadkobiercą, jeżeli zostanie wpisana do rejestru w ciągu
 dwóch lat od ogłoszenia testamentu.
 Art. 928. § 1. Spadkobierca może być uznany przez sąd za niegodnego, jeżeli:
-1)
-dopuścił się umyślnie ciężkiego przestępstwa przeciwko spadkodawcy;
-2)
-podstępem lub groźbą nakłonił spadkodawcę do sporządzenia lub odwołania
+1) dopuścił się umyślnie ciężkiego przestępstwa przeciwko spadkodawcy;
+2) podstępem lub groźbą nakłonił spadkodawcę do sporządzenia lub odwołania
 testamentu albo w taki sam sposób przeszkodził mu w dokonaniu jednej z tych
 czynności;
-3)
-umyślnie ukrył lub zniszczył testament spadkodawcy, podrobił lub przerobił jego
+3) umyślnie ukrył lub zniszczył testament spadkodawcy, podrobił lub przerobił jego
 testament albo świadomie skorzystał z testamentu przez inną osobę
 podrobionego lub przerobionego;
-4)
-uporczywie uchylał się od wykonywania wobec spadkodawcy obowiązku
+4) uporczywie uchylał się od wykonywania wobec spadkodawcy obowiązku
 alimentacyjnego określonego co do wysokości orzeczeniem sądowym, ugodą
 zawartą przed sądem albo innym organem albo inną umową;
-5)
-uporczywie uchylał się od wykonywania obowiązku pieczy nad spadkodawcą,
+5) uporczywie uchylał się od wykonywania obowiązku pieczy nad spadkodawcą,
 w szczególności wynikającego z władzy rodzicielskiej, opieki, sprawowania
 funkcji rodzica zastępczego, małżeńskiego obowiązku wzajemnej pomocy albo
 obowiązku wzajemnego szacunku i wspierania się rodzica i dziecka.
@@ -7177,29 +6386,19 @@ przysposobionego.
 krewnych, a osoby te nie dziedziczą po nim.
 § 3. W wypadku gdy jeden z małżonków przysposobił dziecko drugiego
 małżonka, przepisu § 2 nie stosuje się względem tego małżonka i jego krewnych,
-a jeżeli
-takie
-przysposobienie
-nastąpiło
-po
-śmierci
-drugiego
-z rodziców
+a jeżeli takie przysposobienie nastąpiło po śmierci drugiego z rodziców
 przysposobionego, także względem krewnych zmarłego, których prawa i obowiązki
 wynikające z pokrewieństwa zostały w orzeczeniu o przysposobieniu utrzymane.
 Art. 937. Jeżeli skutki przysposobienia polegają wyłącznie na powstaniu
 stosunku między przysposabiającym a przysposobionym, stosuje się przepisy
 poniższe:
-1)
-przysposobiony dziedziczy po przysposabiającym na równi z jego dziećmi,
+1) przysposobiony dziedziczy po przysposabiającym na równi z jego dziećmi,
 a zstępni przysposobionego dziedziczą po przysposabiającym na tych samych
 zasadach co dalsi zstępni spadkodawcy;
-2)
-przysposobiony i jego zstępni nie dziedziczą po krewnych przysposabiającego,
+2) przysposobiony i jego zstępni nie dziedziczą po krewnych przysposabiającego,
 a krewni przysposabiającego nie dziedziczą po przysposobionym i jego
 zstępnych;
-3)
-rodzice przysposobionego nie dziedziczą po przysposobionym, a zamiast nich
+3) rodzice przysposobionego nie dziedziczą po przysposobionym, a zamiast nich
 dziedziczy po przysposobionym przysposabiający; poza tym przysposobienie nie
 narusza powołania do dziedziczenia wynikającego z pokrewieństwa.
 Art. 938. Dziadkowie spadkodawcy, jeżeli znajdują się w niedostatku i nie mogą
@@ -7209,12 +6408,7 @@ takim obowiązkiem środków utrzymania w stosunku do swoich potrzeb i do warto�
 jego udziału spadkowego. Spadkobierca może uczynić zadość temu roszczeniu także
 w ten sposób, że zapłaci dziadkom spadkodawcy sumę pieniężną odpowiadającą
 wartości jednej czwartej części swojego udziału spadkowego.
-Art. 939. § 1.
-Małżonek
-dziedziczący
-z ustawy
-w zbiegu
-z innymi
+Art. 939. § 1. Małżonek dziedziczący z ustawy w zbiegu z innymi
 spadkobiercami, wyjąwszy zstępnych spadkodawcy, którzy mieszkali z nim razem
 w chwili jego śmierci, może żądać ze spadku ponad swój udział spadkowy
 przedmiotów urządzenia domowego, z których za życia spadkodawcy korzystał
@@ -7245,14 +6439,11 @@ Art. 944. § 1. Sporządzić i odwołać testament może tylko osoba mająca pe�
 zdolność do czynności prawnych.
 § 2. Testamentu nie można sporządzić ani odwołać przez przedstawiciela.
 Art. 945. § 1. Testament jest nieważny, jeżeli został sporządzony:
-1)
-w stanie wyłączającym świadome albo swobodne powzięcie decyzji i wyrażenie
+1) w stanie wyłączającym świadome albo swobodne powzięcie decyzji i wyrażenie
 woli;
-2)
-pod wpływem błędu uzasadniającego przypuszczenie, że gdyby spadkodawca
+2) pod wpływem błędu uzasadniającego przypuszczenie, że gdyby spadkodawca
 nie działał pod wpływem błędu, nie sporządziłby testamentu tej treści;
-3)
-pod wpływem groźby.
+3) pod wpływem groźby.
 § 2. Na nieważność testamentu z powyższych przyczyn nie można się powołać
 po upływie lat trzech od dnia, w którym osoba mająca w tym interes dowiedziała się
 o przyczynie nieważności, a w każdym razie po upływie lat dziesięciu od otwarcia
@@ -7327,34 +6518,22 @@ testamentu zwykłego.
 Oddział 3
 Przepisy wspólne dla testamentów zwykłych i szczególnych
 Art. 956. Nie może być świadkiem przy sporządzaniu testamentu:
-1)
-kto nie ma pełnej zdolności do czynności prawnych;
-2)
-niewidomy, głuchy lub niemy;
-3)
-kto nie może czytać i pisać;
-4)
-kto nie włada językiem, w którym spadkodawca sporządza testament;
-5)
-skazany prawomocnie wyrokiem sądowym za fałszywe zeznania.
+1) kto nie ma pełnej zdolności do czynności prawnych;
+2) niewidomy, głuchy lub niemy;
+3) kto nie może czytać i pisać;
+4) kto nie włada językiem, w którym spadkodawca sporządza testament;
+5) skazany prawomocnie wyrokiem sądowym za fałszywe zeznania.
 Art. 957. § 1. Nie może być świadkiem przy sporządzaniu testamentu osoba, dla
 której w testamencie została przewidziana jakakolwiek korzyść. Nie mogą być
 również świadkami: małżonek tej osoby, jej krewni lub powinowaci pierwszego
 i drugiego stopnia oraz osoby pozostające z nią w stosunku przysposobienia.
-§ 2. Jeżeli świadkiem
-była jedna
-z osób wymienionych
-w paragrafie
+§ 2. Jeżeli świadkiem była jedna z osób wymienionych w paragrafie
 poprzedzającym, nieważne jest tylko postanowienie, które przysparza korzyści tej
 osobie, jej małżonkowi, krewnym lub powinowatym pierwszego lub drugiego stopnia
 albo osobie pozostającej z nią w stosunku przysposobienia. Jednakże gdy z treści
 testamentu lub z okoliczności wynika, że bez nieważnego postanowienia
 spadkodawca nie sporządziłby testamentu danej treści, nieważny jest cały testament.
-Art. 958. Testament
-sporządzony
-z naruszeniem
-przepisów
-rozdziału
+Art. 958. Testament sporządzony z naruszeniem przepisów rozdziału
 niniejszego jest nieważny, chyba że przepisy te stanowią inaczej.
 DZIAŁ II
 Powołanie spadkobiercy
@@ -7389,13 +6568,7 @@ Art. 965. Jeżeli spadkodawca powołał kilku spadkobierców testamentowych,
 a jeden z nich nie chce lub nie może być spadkobiercą, przeznaczony dla niego udział,
 w braku odmiennej woli spadkodawcy, przypada pozostałym spadkobiercom
 testamentowym w stosunku do przypadających im udziałów (przyrost).
-Art. 966. Gdy
-na
-mocy
-testamentu
-spadek
-przypadł
-spadkobiercy
+Art. 966. Gdy na mocy testamentu spadek przypadł spadkobiercy
 nieobciążonemu ustawowym obowiązkiem alimentacyjnym względem dziadków
 spadkodawcy, dziadkowie, jeżeli znajdują się w niedostatku i nie mogą otrzymać
 środków utrzymania od osób, na których ciąży ustawowy obowiązek alimentacyjny,
@@ -7468,16 +6641,11 @@ Art. 981[1]. § 1. W testamencie sporządzonym w formie aktu notarialnego
 spadkodawca może postanowić, że oznaczona osoba nabywa przedmiot zapisu
 z chwilą otwarcia spadku (zapis windykacyjny).
 § 2. Przedmiotem zapisu windykacyjnego może być:
-1)
-rzecz oznaczona co do tożsamości;
-2)
-zbywalne prawo majątkowe;
-3)
-przedsiębiorstwo lub gospodarstwo rolne;
-4)
-ustanowienie na rzecz zapisobiercy użytkowania lub służebności;
-5)
-ogół praw i obowiązków wspólnika spółki osobowej.
+1) rzecz oznaczona co do tożsamości;
+2) zbywalne prawo majątkowe;
+3) przedsiębiorstwo lub gospodarstwo rolne;
+4) ustanowienie na rzecz zapisobiercy użytkowania lub służebności;
+5) ogół praw i obowiązków wspólnika spółki osobowej.
 Art. 981[2]. Zapis windykacyjny jest bezskuteczny, jeżeli w chwili otwarcia
 spadku przedmiot zapisu nie należy do spadkodawcy albo spadkodawca był
 zobowiązany do jego zbycia. Jeżeli przedmiotem zapisu jest ustanowienie dla
@@ -7499,11 +6667,7 @@ rzecz uczynił zapis windykacyjny.
 Art. 981[5]. Przepisy o powołaniu spadkobiercy, przyjęciu i odrzuceniu spadku,
 o zdolności do dziedziczenia i o niegodności stosuje się odpowiednio do zapisów
 windykacyjnych.
-Art. 981[6]. W sprawach
-nieuregulowanych
-w niniejszym
-rozdziale
-oraz
+Art. 981[6]. W sprawach nieuregulowanych w niniejszym rozdziale oraz
 w przepisach szczególnych do zapisu windykacyjnego stosuje się odpowiednio
 przepisy o zapisie zwykłym.
 Rozdział III
@@ -7529,25 +6693,14 @@ Art. 986. § 1. Spadkodawca może w testamencie powołać wykonawcę lub
 wykonawców testamentu.
 § 2. Nie może być wykonawcą testamentu, kto nie ma pełnej zdolności do
 czynności prawnych.
-Art. 986[1]. Spadkodawca
-może
-powołać
-wykonawcę
-testamentu
-do
+Art. 986[1]. Spadkodawca może powołać wykonawcę testamentu do
 sprawowania zarządu spadkiem, jego zorganizowaną częścią lub oznaczonym
 składnikiem.
 Art. 987. Jeżeli osoba powołana jako wykonawca testamentu nie chce tego
 obowiązku przyjąć, składa odpowiednie oświadczenie przed sądem albo notariuszem.
 Art. 988. § 1. Jeżeli spadkodawca nie postanowił inaczej, wykonawca
 testamentu powinien zarządzać majątkiem spadkowym, spłacić długi spadkowe,
-w szczególności
-wykonać
-zapisy
-zwykłe
-i polecenia,
-a następnie
-wydać
+w szczególności wykonać zapisy zwykłe i polecenia, a następnie wydać
 spadkobiercom majątek spadkowy zgodnie z wolą spadkodawcy i z ustawą,
 a w każdym razie niezwłocznie po dokonaniu działu spadku.
 § 2. Wykonawca testamentu może pozywać i być pozywany w sprawach
@@ -7564,12 +6717,7 @@ wynagrodzeniem.
 oznaczonym składnikiem oraz wynagrodzenie wykonawcy testamentu należą do
 długów spadkowych.
 Art. 990. Z ważnych powodów sąd może zwolnić wykonawcę testamentu.
-Art. 990[1]. Spadkodawca
-może
-powołać
-wykonawcę
-testamentu
-do
+Art. 990[1]. Spadkodawca może powołać wykonawcę testamentu do
 sprawowania zarządu przedmiotem zapisu windykacyjnego, do chwili objęcia we
 władanie tego przedmiotu przez osobę, na której rzecz uczyniono zapis windykacyjny.
 TYTUŁ IV
@@ -7613,13 +6761,7 @@ Art. 994[1]. § 1. Przy obliczaniu zachowku nie dolicza się do spadku funduszu
 założycielskiego fundacji rodzinnej wniesionego przed więcej niż dziesięciu laty,
 licząc wstecz od otwarcia spadku, chyba że fundacja rodzinna jest spadkobiercą.
 § 2. Przy obliczaniu zachowku nie dolicza się do spadku mienia w związku
-z rozwiązaniem
-fundacji
-rodzinnej
-otrzymanego
-przez
-osoby
-niebędące
+z rozwiązaniem fundacji rodzinnej otrzymanego przez osoby niebędące
 spadkobiercami albo uprawnionymi do zachowku przed więcej niż dziesięciu laty,
 licząc wstecz od otwarcia spadku.
 § 3. Przy obliczaniu zachowku należnego zstępnemu nie dolicza się do spadku
@@ -7774,15 +6916,12 @@ z tytułu otrzymanego mienia w związku z rozwiązaniem fundacji rodzinnej
 przedawnia się z upływem lat pięciu od otwarcia spadku.
 Art. 1008. Spadkodawca może w testamencie pozbawić zstępnych, małżonka
 i rodziców zachowku (wydziedziczenie), jeżeli uprawniony do zachowku:
-1)
-wbrew woli spadkodawcy postępuje uporczywie w sposób sprzeczny z zasadami
+1) wbrew woli spadkodawcy postępuje uporczywie w sposób sprzeczny z zasadami
 współżycia społecznego;
-2)
-dopuścił się względem spadkodawcy albo jednej z najbliższych mu osób
+2) dopuścił się względem spadkodawcy albo jednej z najbliższych mu osób
 umyślnego przestępstwa przeciwko życiu, zdrowiu lub wolności albo rażącej
 obrazy czci;
-3)
-uporczywie nie dopełnia względem spadkodawcy obowiązków rodzinnych.
+3) uporczywie nie dopełnia względem spadkodawcy obowiązków rodzinnych.
 Art. 1009. Przyczyna wydziedziczenia uprawnionego do zachowku powinna
 wynikać z treści testamentu.
 Art. 1010. § 1. Spadkodawca nie może wydziedziczyć uprawnionego do
@@ -7803,11 +6942,7 @@ spadkobiercy z tytułu podstawienia może nastąpić niezależnie od przyjęcia 
 odrzucenia udziału spadkowego, który temu spadkobiercy przypada z innego tytułu.
 § 2. Spadkobierca może odrzucić udział spadkowy przypadający mu z tytułu
 przyrostu, a przyjąć udział przypadający mu jako spadkobiercy powołanemu.
-§ 3. Poza
-wypadkami
-przewidzianymi
-w paragrafach
-poprzedzających
+§ 3. Poza wypadkami przewidzianymi w paragrafach poprzedzających
 spadkobierca nie może spadku częściowo przyjąć, a częściowo odrzucić.
 Art. 1015. § 1. Oświadczenie o przyjęciu lub o odrzuceniu spadku może być
 złożone w ciągu sześciu miesięcy od dnia, w którym spadkobierca dowiedział się
@@ -7837,14 +6972,11 @@ o odrzuceniu spadku powinno być pisemne z podpisem urzędowo poświadczonym.
 Art. 1019. § 1. Jeżeli oświadczenie o przyjęciu lub o odrzuceniu spadku zostało
 złożone pod wpływem błędu lub groźby, stosuje się przepisy o wadach oświadczenia
 woli z następującymi zmianami:
-1)
-uchylenie się od skutków prawnych oświadczenia powinno nastąpić przed
+1) uchylenie się od skutków prawnych oświadczenia powinno nastąpić przed
 sądem;
-2)
-spadkobierca powinien jednocześnie oświadczyć, czy i jak spadek przyjmuje,
+2) spadkobierca powinien jednocześnie oświadczyć, czy i jak spadek przyjmuje,
 czy też go odrzuca;
-3)
-do zachowania terminu, o którym mowa w art. 88 § 2, wystarcza złożenie przed
+3) do zachowania terminu, o którym mowa w art. 88 § 2, wystarcza złożenie przed
 jego upływem wniosku do sądu o odebranie oświadczenia o uchyleniu się od
 skutków prawnych oświadczenia.
 § 2. Spadkobierca, który pod wpływem błędu lub groźby nie złożył żadnego
@@ -7864,21 +6996,10 @@ Art. 1023. § 1. Skarb Państwa ani gmina nie mogą odrzucić spadku, który im
 przypadł z mocy ustawy.
 § 2. Skarb Państwa ani gmina nie składają oświadczenia o przyjęciu spadku,
 a spadek uważa się za przyjęty z dobrodziejstwem inwentarza.
-Art. 1024. § 1. Jeżeli
-spadkobierca
-odrzucił
-spadek
-z pokrzywdzeniem
+Art. 1024. § 1. Jeżeli spadkobierca odrzucił spadek z pokrzywdzeniem
 wierzycieli, każdy z wierzycieli, którego wierzytelność istniała w chwili odrzucenia
 spadku, może żądać, ażeby odrzucenie spadku zostało uznane za bezskuteczne
-w stosunku
-do
-niego
-według
-przepisów
-o ochronie
-wierzycieli
-w razie
+w stosunku do niego według przepisów o ochronie wierzycieli w razie
 niewypłacalności dłużnika.
 § 2. Uznania odrzucenia spadku za bezskuteczne można żądać w ciągu sześciu
 miesięcy od chwili powzięcia wiadomości o odrzuceniu spadku, lecz niepóźniej niż
@@ -7950,25 +7071,19 @@ uzupełnienia wykazu stosuje się przepisy dotyczące składania wykazu inwentar
 Art. 1031[2]. § 1. Wykaz inwentarza składany w sądzie sporządza się według
 ustalonego wzoru.
 § 2. Minister Sprawiedliwości określi, w drodze rozporządzenia:
-1)
-wzór wykazu inwentarza obejmujący:
-a)
-dane, o których mowa w art. 1031[1] § 3,
-b)
-imię i nazwisko, numer Powszechnego Elektronicznego Systemu Ewidencji
+1) wzór wykazu inwentarza obejmujący:
+a) dane, o których mowa w art. 1031[1] § 3,
+b) imię i nazwisko, numer Powszechnego Elektronicznego Systemu Ewidencji
 Ludności (PESEL), jeżeli został nadany, oraz ostatni adres spadkodawcy,
-c)
-imię i nazwisko, numer PESEL albo numer w Krajowym Rejestrze
+c) imię i nazwisko, numer PESEL albo numer w Krajowym Rejestrze
 Sądowym, a w przypadku jego braku – numer w innym właściwym
 rejestrze, ewidencji lub numer identyfikacji podatkowej (NIP), jeżeli został
 nadany, oraz adres składającego wykaz inwentarza,
-d)
-pouczenie składającego wykaz inwentarza co do obowiązku jego
+d) pouczenie składającego wykaz inwentarza co do obowiązku jego
 uzupełnienia, w przypadkach wskazanych w art. 1031[1] § 4
 – mając na uwadze zamieszczenie danych koniecznych do ustalenia stanu
 czynnego spadku oraz standaryzację danych zawartych w wykazie;
-2)
-sposób udostępnienia druków wzoru wykazu inwentarza mając na uwadze
+2) sposób udostępnienia druków wzoru wykazu inwentarza mając na uwadze
 przyspieszenie postępowania spadkowego.
 Art. 1031[3]. § 1. Spadkobierca, który złożył wykaz inwentarza spłaca długi
 spadkowe zgodnie ze złożonym wykazem. Nie może jednak zasłaniać się brakiem
@@ -7989,14 +7104,7 @@ wartością stanu czynnego spadku a wartością świadczeń spełnionych na zasp
 długów spadkowych, które spłacił.
 § 2. Spadkobierca, który przyjął spadek z dobrodziejstwem inwentarza
 i spłacając niektóre długi spadkowe, wiedział lub przy dołożeniu należytej staranności
-mógł
-się
-dowiedzieć
-o istnieniu
-innych
-długów
-spadkowych,
-ponosi
+mógł się dowiedzieć o istnieniu innych długów spadkowych, ponosi
 odpowiedzialność za te długi ponad wartość stanu czynnego spadku, jednakże tylko
 do takiej wysokości, w jakiej byłby obowiązany je zaspokoić, gdyby spłacał należycie
 wszystkie długi spadkowe. Nie dotyczy to spadkobiercy niemającego pełnej zdolności
@@ -8026,23 +7134,10 @@ windykacyjnego według stanu i cen z chwili otwarcia spadku.
 TYTUŁ VIII
 Wspólność majątku spadkowego i dział spadku
 Art. 1035. Jeżeli spadek przypada kilku spadkobiercom, do wspólności majątku
-spadkowego
-oraz
-do
-działu
-spadku
-stosuje
-się
-odpowiednio
-przepisy
+spadkowego oraz do działu spadku stosuje się odpowiednio przepisy
 o współwłasności w częściach ułamkowych z zachowaniem przepisów niniejszego
 tytułu.
-Art. 1036. Spadkobierca
-może
-za
-zgodą
-pozostałych
-spadkobierców
+Art. 1036. Spadkobierca może za zgodą pozostałych spadkobierców
 rozporządzić udziałem w przedmiocie należącym do spadku. W braku zgody
 któregokolwiek z pozostałych spadkobierców rozporządzenie jest bezskuteczne
 o tyle, o ile naruszałoby uprawnienia przysługujące temu spadkobiercy na podstawie
@@ -8173,14 +7268,10 @@ poprzedzających księgi niniejszej ze zmianami wynikającymi z przepisów
 poniższych.
 Art. 1059. Spadkobiercy dziedziczą z ustawy gospodarstwo rolne, jeżeli
 w chwili otwarcia spadku:
-1)
-stale pracują bezpośrednio przy produkcji rolnej albo
-2)
-mają przygotowanie zawodowe do prowadzenia produkcji rolnej, albo
-3)
-są małoletni bądź też pobierają naukę zawodu lub uczęszczają do szkół, albo
-4)
-są trwale niezdolni do pracy.
+1) stale pracują bezpośrednio przy produkcji rolnej albo
+2) mają przygotowanie zawodowe do prowadzenia produkcji rolnej, albo
+3) są małoletni bądź też pobierają naukę zawodu lub uczęszczają do szkół, albo
+4) są trwale niezdolni do pracy.
 Art. 1060. W granicach określonych w art. 931 § 2 wnuki spadkodawcy, które
 w chwili otwarcia spadku odpowiadają warunkom przewidzianym w art. 1059 pkt 1
 i 2, dziedziczą gospodarstwo rolne także wtedy, gdy ich ojciec lub matka nie mogą
@@ -8253,22 +7344,14 @@ do spadku należy wkład gruntowy w rolniczej spółdzielni produkcyjnej, o ile 
 poniższe nie stanowią inaczej.
 Art. 1087. § 1. Należący do spadku wkład gruntowy w rolniczej spółdzielni
 produkcyjnej dziedziczą ci spośród spadkobierców, którzy w chwili otwarcia spadku:
-1)
-są członkami tej spółdzielni albo
-2)
-bądź są małoletni, bądź też pobierają naukę zawodu lub uczęszczają do szkół,
+1) są członkami tej spółdzielni albo
+2) bądź są małoletni, bądź też pobierają naukę zawodu lub uczęszczają do szkół,
 albo
-3)
-są trwale niezdolni do pracy.
+3) są trwale niezdolni do pracy.
 § 2. W braku spadkobierców określonych w punkcie pierwszym paragrafu
 poprzedzającego wkład gruntowy w rolniczej spółdzielni produkcyjnej dziedziczą
 również spadkobiercy, którzy pracują w gospodarstwie rolnym spółdzielni albo
 w ciągu sześciu miesięcy od otwarcia spadku zostaną członkami tej spółdzielni.
-§ 3. Przepisy
-paragrafów
-poprzedzających
-dotyczą
-również
-działki
+§ 3. Przepisy paragrafów poprzedzających dotyczą również działki
 przyzagrodowej i siedliskowej, jeżeli należą one do spadku.
 Art. 1088. (uchylony)

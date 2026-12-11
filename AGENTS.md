@@ -5,6 +5,7 @@ RAG assistant/agent for Polish law (Labour Code, Civil Code, Consumer Rights Act
 ## Structure
 - `src/lex_agent/` — Python package (CLI, ingestion, model clients).
 - `data/raw/` — raw texts of the acts fetched from the ELI API (frozen snapshot, committed).
+- `data/parsed/` — provision trees produced by `make parse` (committed, so parser changes show up as diffs).
 - `db/init/` — SQL run on the first start of the Postgres container (extensions).
 - `tests/` — pytest tests.
 - `docs/notes/` — numbered notes on design decisions and measurements.
@@ -17,4 +18,4 @@ RAG assistant/agent for Polish law (Labour Code, Civil Code, Consumer Rights Act
 - Changes in `db/init/` apply only to a fresh volume (`docker compose down -v`).
 
 ## Commands
-- `make up | fetch | smoke | test | lint` — see `Makefile`.
+- `make up | fetch | extract | parse | smoke | test | lint` — see `Makefile`.

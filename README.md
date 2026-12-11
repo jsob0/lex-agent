@@ -24,6 +24,7 @@ Requirements: Docker, [uv](https://docs.astral.sh/uv/), [Ollama](https://ollama.
 make up       # Postgres 17 + pgvector
 make models   # bge-m3, qwen3.5:4b, Bielik 4.5B (~10 GB)
 make fetch    # fetch the acts from the ELI API into data/raw/
+make parse    # build provision trees in data/parsed/
 make smoke    # smoke test of embeddings and LLMs
 make test
 ```
@@ -33,7 +34,7 @@ Without a native Ollama: `docker compose --profile ollama up -d`.
 ## Roadmap
 
 - [x] Fetch the 3 acts and extract clean text; smoke-test local models – [notes](docs/notes/01-data-source-and-models.md)
-- [ ] Structure parser: article → § → point, with act/chapter metadata
+- [x] Structure parser: article → § → point → letter, with headings, statuses and resolved cross-references – [notes](docs/notes/02-structure-parser.md)
 - [ ] Embeddings, vector search, baseline RAG with citations
 - [ ] Eval dataset (~80–100 questions with expected provisions) and harness: recall@k, citation correctness, LLM-as-judge
 - [ ] Hybrid search: BM25 with Polish lemmatization + vectors + reranker

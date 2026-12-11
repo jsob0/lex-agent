@@ -36,3 +36,15 @@ def test_drops_footnote_text_and_page_footer():
 
 def test_normalizes_justified_spacing():
     assert _line_text([span("kierownictwem        oraz  w")]) == "kierownictwem oraz w"
+
+
+def test_words_of_one_printed_line_are_merged_left_to_right():
+    from lex_agent.ingest.pdf_text import _merge_visual_lines, _VisualLine
+
+    lines = [
+        _VisualLine(x0=80, y0=100, y1=112, text="3."),
+        _VisualLine(x0=60, y0=100, y1=112, text="§"),
+        _VisualLine(x0=100, y0=101, y1=113, text="Inwestor ponosi"),
+        _VisualLine(x0=60, y0=114, y1=126, text="odpowiedzialność"),
+    ]
+    assert _merge_visual_lines(lines) == ["§ 3. Inwestor ponosi", "odpowiedzialność"]
