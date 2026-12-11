@@ -25,6 +25,7 @@ make up       # Postgres 17 + pgvector
 make models   # bge-m3, qwen3.5:4b, Bielik 4.5B (~10 GB)
 make fetch    # fetch the acts from the ELI API into data/raw/
 make parse    # build provision trees in data/parsed/
+make load     # apply DB migrations and load the provision trees
 make smoke    # smoke test of embeddings and LLMs
 make test
 ```

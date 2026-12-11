@@ -1,11 +1,10 @@
 """Minimal client for the Ollama HTTP API (embeddings and chat, no streaming)."""
 
-import os
 from dataclasses import dataclass
 
 import httpx
 
-DEFAULT_HOST = "http://localhost:11434"
+from lex_agent.config import get_settings
 
 
 @dataclass(frozen=True)
@@ -22,9 +21,7 @@ class ChatResult:
 
 class Ollama:
     def __init__(self, host: str | None = None, timeout: float = 600) -> None:
-        self._client = httpx.Client(
-            base_url=host or os.environ.get("OLLAMA_HOST", DEFAULT_HOST), timeout=timeout
-        )
+        self._client = httpx.Client(base_url=host or get_settings().ollama_host, timeout=timeout)
 
     def embed(self, model: str, texts: list[str]) -> list[list[float]]:
         resp = self._client.post("/api/embed", json={"model": model, "input": texts})

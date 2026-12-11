@@ -12,6 +12,7 @@ def main() -> None:
     fetch.add_argument("--out", type=Path, default=RAW_DIR)
     sub.add_parser("extract", help="re-extract text from the stored PDFs in data/raw/")
     sub.add_parser("parse", help="parse data/raw/ into provision trees in data/parsed/")
+    sub.add_parser("load", help="apply DB migrations and load data/parsed/ into Postgres")
     sub.add_parser("smoke", help="smoke-test local Ollama models on data/raw/")
     args = parser.parse_args()
 
@@ -36,6 +37,21 @@ def main() -> None:
         for slug, provisions in corpus.provisions.items():
             write_jsonl(provisions, PARSED_DIR / f"{slug}.jsonl")
         print(summarize(corpus))
+
+    if args.command == "load":
+        from lex_agent.acts import ACTS
+        from lex_agent.db import connect, migrate
+        from lex_agent.db.provisions import load_provisions
+        from lex_agent.parse import read_jsonl
+
+        with connect() as conn:
+            for name in migrate(conn):
+                print(f"applied {name}")
+            for act in ACTS:
+                count = load_provisions(
+                    conn, act.slug, read_jsonl(PARSED_DIR / f"{act.slug}.jsonl")
+                )
+                print(f"{act.slug:4} {count:6} provisions")
 
     if args.command == "fetch":
         from lex_agent.ingest.fetch import fetch_all
