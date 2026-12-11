@@ -1,0 +1,17 @@
+{
+  "slug": "kc",
+  "name": "Kodeks cywilny",
+  "name_en": "Civil Code",
+  "abbrev": "k.c.",
+  "eli": "DU/1964/93",
+  "title": "Ustawa z dnia 23 kwietnia 1964 r. - Kodeks cywilny.",
+  "status": "akt posiada tekst jednolity",
+  "display_address": "Dz.U. 1964 nr 16 poz. 93",
+  "eli_change_date": "2026-11-03T09:49:18",
+  "latest_consolidated_text": "DU/2026/795",
+  "source_url": "https://api.sejm.gov.pl/eli/acts/DU/1964/93/text/U/D19640093Lj.pdf",
+  "source_sha256": "faf2cac3561e8e2caba71bce0cac557fc674f56661087d2486a750a8bc2c0430",
+  "pages": 243,
+  "lines": 8274,
+  "fetched_at": "2026-12-11T14:07:34+00:00"
+}

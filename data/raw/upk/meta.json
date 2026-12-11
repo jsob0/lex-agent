@@ -1,0 +1,17 @@
+{
+  "slug": "upk",
+  "name": "Ustawa o prawach konsumenta",
+  "name_en": "Consumer Rights Act",
+  "abbrev": "u.p.k.",
+  "eli": "DU/2014/827",
+  "title": "Ustawa z dnia 30 maja 2014 r. o prawach konsumenta",
+  "status": "akt posiada tekst jednolity",
+  "display_address": "Dz.U. 2014 poz. 827",
+  "eli_change_date": "2026-10-29T14:42:38",
+  "latest_consolidated_text": "DU/2026/1244",
+  "source_url": "https://api.sejm.gov.pl/eli/acts/DU/2014/827/text/U/D20140827Lj.pdf",
+  "source_sha256": "f4189adafa7c4bf8771a121b4aa3677046f4a3f6cce4c8d9e582f3071cf3d4c4",
+  "pages": 48,
+  "lines": 1725,
+  "fetched_at": "2026-12-11T14:07:34+00:00"
+}

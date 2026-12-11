@@ -1,0 +1,24 @@
+.PHONY: up down fetch smoke test lint models
+
+up:
+	docker compose up -d --wait db
+
+down:
+	docker compose down
+
+models:
+	ollama pull bge-m3
+	ollama pull qwen3.5:4b
+	ollama pull hf.co/speakleash/Bielik-4.5B-v3.0-Instruct-GGUF:Q8_0
+
+fetch:
+	uv run lex-agent fetch
+
+smoke:
+	uv run lex-agent smoke
+
+test:
+	uv run pytest -q
+
+lint:
+	uv run ruff check . && uv run ruff format --check .

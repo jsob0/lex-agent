@@ -1,0 +1,31 @@
+services:
+  db:
+    image: pgvector/pgvector:0.8.1-pg17
+    environment:
+      POSTGRES_USER: lex
+      POSTGRES_PASSWORD: lex
+      POSTGRES_DB: lex
+    ports:
+      - "${LEX_DB_PORT:-5432}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./db/init:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U lex -d lex"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  # Local development uses a native Ollama (iGPU acceleration); this container is only
+  # for `docker compose --profile ollama up` on a machine without Ollama.
+  ollama:
+    image: ollama/ollama:0.40.21
+    profiles: ["ollama"]
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama:/root/.ollama
+
+volumes:
+  pgdata:
+  ollama:

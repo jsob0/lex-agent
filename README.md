@@ -1,0 +1,42 @@
+# Lex Agent
+
+An assistant for Polish law that answers questions about the Labour Code (*Kodeks pracy*), the Civil Code (*Kodeks cywilny*) and the Consumer Rights Act (*ustawa o prawach konsumenta*), always cites specific provisions (e.g. *art. 30 § 1 Kodeksu pracy*), and has measured quality.
+
+Polish, with its rich inflection, and the hierarchical structure of legal acts (article → § → point, superscript-numbered insertions like art. 22¹ᶜ) are the core problems the project tackles. Everything runs locally for about $0.
+
+> Educational project – the answers are not legal advice. The texts of the acts come from ISAP unified texts (*teksty ujednolicone*, Sejm ELI API), which are not an official source.
+
+## Stack
+
+| Layer | Choice |
+| --- | --- |
+| Data | Sejm ELI API (api.sejm.gov.pl) – ISAP unified texts as PDF |
+| Core | Python: ingestion, structure-aware chunking, retrieval, hand-written agent loop, evals |
+| Models | Ollama, local: multilingual embeddings (bge-m3), local LLMs (Qwen, Bielik) |
+| Database | PostgreSQL + pgvector + full-text search, one database for hybrid search |
+| Integration | MCP server exposing `search_law` and `get_article` |
+
+## Quick start
+
+Requirements: Docker, [uv](https://docs.astral.sh/uv/), [Ollama](https://ollama.com).
+
+```bash
+make up       # Postgres 17 + pgvector
+make models   # bge-m3, qwen3.5:4b, Bielik 4.5B (~10 GB)
+make fetch    # fetch the acts from the ELI API into data/raw/
+make smoke    # smoke test of embeddings and LLMs
+make test
+```
+
+Without a native Ollama: `docker compose --profile ollama up -d`.
+
+## Roadmap
+
+- [x] Fetch the 3 acts and extract clean text; smoke-test local models – [notes](docs/notes/01-data-source-and-models.md)
+- [ ] Structure parser: article → § → point, with act/chapter metadata
+- [ ] Embeddings, vector search, baseline RAG with citations
+- [ ] Eval dataset (~80–100 questions with expected provisions) and harness: recall@k, citation correctness, LLM-as-judge
+- [ ] Hybrid search: BM25 with Polish lemmatization + vectors + reranker
+- [ ] Agent with `search_law`, `get_article`, `follow_reference` tools; agent vs RAG evaluation
+- [ ] MCP server
+- [ ] Observability and guardrails (out-of-scope refusal, disclaimer, prompt injection tests)
