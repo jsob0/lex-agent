@@ -14,7 +14,22 @@ def main() -> None:
     sub.add_parser("parse", help="parse data/raw/ into provision trees in data/parsed/")
     sub.add_parser("load", help="apply DB migrations and load data/parsed/ into Postgres")
     sub.add_parser("smoke", help="smoke-test local Ollama models on data/raw/")
+    chunk = sub.add_parser("chunk", help="report chunk sizes per strategy for data/parsed/")
+    chunk.add_argument("--max-chars", type=int, default=1500)
     args = parser.parse_args()
+
+    if args.command == "chunk":
+        from lex_agent.acts import ACTS
+        from lex_agent.chunk import STRATEGIES, chunk_act
+        from lex_agent.chunk.report import summarize
+        from lex_agent.parse import read_jsonl
+
+        results = {}
+        for act in ACTS:
+            provisions = read_jsonl(PARSED_DIR / f"{act.slug}.jsonl")
+            for strategy in STRATEGIES:
+                results[act.slug, strategy] = chunk_act(provisions, strategy, args.max_chars)
+        print(summarize(results, args.max_chars))
 
     if args.command == "smoke":
         from lex_agent.smoke import main as smoke_main

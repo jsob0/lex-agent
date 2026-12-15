@@ -8,7 +8,7 @@ Turns the extracted text of each act (`data/raw/<slug>/text.txt`) into a provisi
 - `clean.py` — wording markers (`[current]` kept, `<future>` dropped), line joining and hyphenation.
 - `designation.py` — `Number` (parse, order, ASCII/display forms), numbering continuity checks, range expansion.
 - `references.py` — reference chains ("art. 36 § 1 pkt 2", "§ 2 i 3"), series, act suffixes, resolution.
-- `model.py` — `Provision`, `Ref`, `Heading`; JSONL read/write; `render()` of a provision with its descendants.
+- `model.py` — `Provision`, `Ref`, `Heading`; JSONL read/write; `render()` of a provision with its descendants; `marker()` ("Art. 5.", "§ 2.", "3)").
 - `report.py` — summary table printed by `lex-agent parse`.
 
 ## Flow

@@ -107,7 +107,7 @@ def render(provisions: list[Provision], root_id: str) -> str:
     return "\n".join(lines)
 
 
-def _marker(p: Provision) -> str:
+def marker(p: Provision) -> str:
     if p.kind == "article":
         return f"Art. {p.label.removeprefix('art. ')}."
     if p.kind == "paragraph":
@@ -122,7 +122,7 @@ def _marker(p: Provision) -> str:
 
 
 def _render_node(p: Provision, children: dict, lines: list[str]) -> None:
-    first = " ".join(part for part in (_marker(p), p.text) if part)
+    first = " ".join(part for part in (marker(p), p.text) if part)
     kids = children.get(p.id, [])
     if p.kind == "article" and kids and not p.text:
         # "Art. 22. § 1. …" – the first sub-unit continues the article line.
