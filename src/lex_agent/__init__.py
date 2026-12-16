@@ -16,7 +16,24 @@ def main() -> None:
     sub.add_parser("smoke", help="smoke-test local Ollama models on data/raw/")
     chunk = sub.add_parser("chunk", help="report chunk sizes per strategy for data/parsed/")
     chunk.add_argument("--max-chars", type=int, default=1500)
+    sub.add_parser("index", help="embed the chunks of data/parsed/ into the chunks table")
+    search = sub.add_parser("search", help="show the top chunks for a question")
+    search.add_argument("question")
+    search.add_argument("-k", type=int, default=5)
+    ask = sub.add_parser("ask", help="answer a question with cited provisions")
+    ask.add_argument("question")
+    ask.add_argument("-k", type=int, default=5)
     args = parser.parse_args()
+
+    if args.command == "index":
+        from lex_agent.rag.cli import index
+
+        index(PARSED_DIR)
+
+    if args.command in ("search", "ask"):
+        from lex_agent.rag.cli import ask_question, search_question
+
+        (search_question if args.command == "search" else ask_question)(args.question, args.k)
 
     if args.command == "chunk":
         from lex_agent.acts import ACTS

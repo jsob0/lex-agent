@@ -6,10 +6,14 @@ Postgres access: connections, schema migrations and loading the parsed provision
 - `__init__.py` — `connect()` (psycopg 3 with the pgvector type registered) and `migrate()`.
 - `migrations/NNN_*.sql` — schema changes, applied in name order, each once, recorded in `schema_migrations`.
 - `provisions.py` — `load_provisions()`: replaces one act's rows in `provisions` from `data/parsed/<slug>.jsonl`.
+- `chunks.py` — `index_chunks()`: embeds one act's chunks and replaces its rows in `chunks` + `index_meta`; `index_problems()`: why the stored index does not match the settings.
 
 ## Contracts
 - `provisions` mirrors `Provision` (`src/lex_agent/parse/model.py`) one to one, except `order` → `ord` (`ORDER` is an SQL keyword); `path` and `refs` are JSONB.
 - `parent_id` is a foreign key to `provisions.id`; rows are loaded in document order so parents precede children.
+- `chunks` mirrors `Chunk` (`src/lex_agent/chunk/`) plus `ord` and `embedding vector(1024)` (bge-m3). `article_id` cascades on delete: reloading provisions drops the act's chunks, and `index_problems()` then reports a count mismatch until `make index`.
+- `index_meta`: one row per act — embedding model, strategy, `max_chars`, chunk count. Search refuses to run when it differs from the settings.
+- No vector index: exact cosine scan (`<=>`), ~2k rows.
 
 ## Conventions and pitfalls
 - Never edit an applied migration; add a new numbered file. `db/init/` (container start-up) only creates extensions.

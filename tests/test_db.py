@@ -53,3 +53,40 @@ def test_load_replaces_act_and_keeps_fields(conn):
     assert citation == "art. 3a ust. 2 ustawy o prawach konsumenta"
     assert chapter is None  # headings live on articles only
     assert first_ref == "upk/art-3a/ust-1"
+
+
+def _one_hot(i: int) -> list[float]:
+    vector = [0.0] * 1024
+    vector[i % 1024] = 1.0
+    return vector
+
+
+def test_index_search_and_staleness(conn):
+    from lex_agent.chunk import chunk_act
+    from lex_agent.db.chunks import IndexSpec, index_chunks, index_problems
+    from lex_agent.rag.search import search_vector
+
+    migrate(conn)
+    provisions = read_jsonl(PARSED / "upk.jsonl")
+    load_provisions(conn, "upk", provisions)
+    chunks = chunk_act(provisions, "split", 1500)
+    spec = IndexSpec("fake", "split", 1500)
+    texts = {c.text: i for i, c in enumerate(chunks)}
+
+    def embed(batch):
+        return [_one_hot(texts[t]) for t in batch]
+
+    assert index_chunks(conn, "upk", chunks, embed, spec, batch=7) == len(chunks)
+    assert index_problems(conn, ["upk"], spec) == []
+    assert index_problems(conn, ["upk"], IndexSpec("bge-m3", "split", 1500))[0].startswith(
+        "upk: built with fake/split/1500"
+    )
+
+    hits = search_vector(conn, _one_hot(5), k=3)
+    assert hits[0].id == chunks[5].id and abs(hits[0].score - 1.0) < 1e-6
+    assert hits[0].provision_ids == chunks[5].provision_ids
+
+    load_provisions(conn, "upk", provisions)  # cascades: the act's chunks are gone
+    assert index_problems(conn, ["upk"], spec) == [
+        f"upk: 0 chunks, index built with {len(chunks)} (provisions reloaded?)"
+    ]

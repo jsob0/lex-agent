@@ -1,0 +1,20 @@
+# rag
+
+One-shot retrieval-augmented answering: the baseline that later retrieval changes and the agent are measured against.
+
+## Structure
+- `search.py` — `Hit`, `search_vector(conn, vector, k)`: exact cosine top-k over `chunks`.
+- `answer.py` — prompt (`SYSTEM_PROMPT`, `NO_ANSWER`, `DISCLAIMER`), `build_messages()`, `answer(question, hits, llm, model)` → `Answer`.
+- `citations.py` — `cited()` and `check_citations()`: source markers `[n]` in answers.
+- `cli.py` — `index`, `search`, `ask` commands: wiring of settings, database and Ollama, printing.
+
+## Contracts
+- The model sees numbered blocks `[1] <header>\n<body>` and cites them as `[n]`; code maps markers to `Hit.citation`. Markers are validated (in range, at least one, every paragraph cited) and problems are reported, never fixed silently.
+- A refusal contains `NO_ANSWER` and no markers; it is not checked for citations.
+- `DISCLAIMER` is printed by the caller after every answer; it is not part of the prompt.
+- Search embeds the query with the same model as the index; the CLI refuses to search when `index_problems()` (`db/chunks.py`) reports a mismatch.
+
+## Conventions and pitfalls
+- `answer()` takes the hits instead of searching, so evals and the agent can supply their own retrieval.
+- Prompts and refusal text are Polish (data); code, comments and docs are English.
+- Temperature 0: answers are reproducible enough to compare runs.

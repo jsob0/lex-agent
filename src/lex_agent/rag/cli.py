@@ -1,0 +1,77 @@
+"""CLI commands `index`, `search` and `ask` (wiring: settings, database, Ollama, printing)."""
+
+import sys
+from pathlib import Path
+
+from lex_agent.acts import ACTS
+from lex_agent.chunk import DEFAULT_MAX_CHARS, chunk_act
+from lex_agent.config import get_settings
+from lex_agent.db import connect, migrate
+from lex_agent.db.chunks import IndexSpec, index_chunks, index_problems
+from lex_agent.llm.ollama import Ollama
+from lex_agent.parse import read_jsonl
+from lex_agent.rag.answer import DISCLAIMER, answer
+from lex_agent.rag.search import Hit, search_vector
+
+STRATEGY = "split"
+
+
+def _spec() -> IndexSpec:
+    return IndexSpec(get_settings().embed_model, STRATEGY, DEFAULT_MAX_CHARS)
+
+
+def index(parsed_dir: Path) -> None:
+    spec, ollama = _spec(), Ollama()
+
+    def embed(texts: list[str]) -> list[list[float]]:
+        return ollama.embed(spec.embed_model, texts)
+
+    def progress(done: int, total: int) -> None:
+        print(f"\r  {done}/{total}", end="", flush=True)
+
+    with connect() as conn:
+        migrate(conn)
+        for act in ACTS:
+            chunks = chunk_act(
+                read_jsonl(parsed_dir / f"{act.slug}.jsonl"), STRATEGY, spec.max_chars
+            )
+            print(f"{act.slug:4} embedding {len(chunks)} chunks with {spec.embed_model}")
+            count = index_chunks(conn, act.slug, chunks, embed, spec, progress=progress)
+            print(f"\r{act.slug:4} {count:6} chunks indexed")
+
+
+def _retrieve(question: str, k: int) -> list[Hit]:
+    spec = _spec()
+    with connect() as conn:
+        problems = index_problems(conn, [a.slug for a in ACTS], spec)
+        if problems:
+            sys.exit(
+                "Index does not match the settings, run `make index`:\n  " + "\n  ".join(problems)
+            )
+        vector = Ollama().embed(spec.embed_model, [question])[0]
+        return search_vector(conn, vector, k)
+
+
+def search_question(question: str, k: int) -> None:
+    for rank, hit in enumerate(_retrieve(question, k), start=1):
+        first_line = hit.body.split("\n", 1)[0]
+        print(f"{rank:2}. {hit.score:.3f}  {hit.citation}\n    {first_line[:110]}")
+
+
+def ask_question(question: str, k: int) -> None:
+    hits = _retrieve(question, k)
+    model = get_settings().chat_model
+    result = answer(question, hits, Ollama(), model)
+    print(result.text)
+    if result.cited_sources:
+        print("\nŹródła:")
+        for n in result.cited:
+            if 1 <= n <= len(hits):
+                print(f"  [{n}] {hits[n - 1].citation}")
+    print(f"\n{DISCLAIMER}")
+    uncited = [h.citation for i, h in enumerate(hits, start=1) if i not in result.cited]
+    print(f"\n-- {model}, {result.seconds:.1f} s, {result.output_tokens} tokens", file=sys.stderr)
+    if uncited:
+        print(f"-- retrieved but not cited: {'; '.join(uncited)}", file=sys.stderr)
+    for problem in result.problems:
+        print(f"-- citation problem: {problem}", file=sys.stderr)
