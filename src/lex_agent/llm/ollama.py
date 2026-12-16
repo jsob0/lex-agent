@@ -13,6 +13,7 @@ class ChatResult:
     prompt_tokens: int
     output_tokens: int
     seconds: float
+    truncated: bool = False  # generation stopped at the token limit, not by the model
 
     @property
     def tokens_per_second(self) -> float:
@@ -28,7 +29,21 @@ class Ollama:
         resp.raise_for_status()
         return resp.json()["embeddings"]
 
-    def chat(self, model: str, messages: list[dict], temperature: float = 0.0) -> ChatResult:
+    def chat(
+        self,
+        model: str,
+        messages: list[dict],
+        temperature: float = 0.0,
+        max_tokens: int | None = None,
+    ) -> ChatResult:
+        """One non-streaming chat call.
+
+        `max_tokens` caps the output (Ollama `num_predict`): without it a model stuck in a
+        repetition loop generates until the HTTP timeout.
+        """
+        options: dict = {"temperature": temperature}
+        if max_tokens is not None:
+            options["num_predict"] = max_tokens
         resp = self._client.post(
             "/api/chat",
             json={
@@ -37,7 +52,7 @@ class Ollama:
                 "stream": False,
                 # Reasoning models (e.g. qwen3.5) otherwise return a long "thinking" section.
                 "think": False,
-                "options": {"temperature": temperature},
+                "options": options,
             },
         )
         resp.raise_for_status()
@@ -47,4 +62,5 @@ class Ollama:
             prompt_tokens=data.get("prompt_eval_count", 0),
             output_tokens=data.get("eval_count", 0),
             seconds=data.get("total_duration", 0) / 1e9,
+            truncated=data.get("done_reason") == "length",
         )

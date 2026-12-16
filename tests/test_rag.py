@@ -21,13 +21,13 @@ def hit(n: int) -> Hit:
 
 
 class FakeLLM:
-    def __init__(self, reply: str) -> None:
-        self.reply = reply
+    def __init__(self, reply: str, truncated: bool = False) -> None:
+        self.reply, self.truncated = reply, truncated
         self.messages: list[dict] = []
 
-    def chat(self, model: str, messages: list[dict], temperature: float = 0.0) -> ChatResult:
+    def chat(self, model, messages, temperature=0.0, max_tokens=None) -> ChatResult:
         self.messages = messages
-        return ChatResult(self.reply, prompt_tokens=10, output_tokens=5, seconds=0.1)
+        return ChatResult(self.reply, 10, 5, 0.1, truncated=self.truncated)
 
 
 def test_context_blocks_are_numbered_from_one():
@@ -70,3 +70,8 @@ def test_refusal_is_not_checked_for_citations():
 def test_refusal_wrapped_in_prose_is_still_a_refusal():
     result = answer("pizza?", [hit(1)], FakeLLM(f"Przepisy nie dotyczą pizzy.\n\n{NO_ANSWER}"), "m")
     assert result.refused and result.problems == []
+
+
+def test_truncated_answer_is_reported():
+    result = answer("pytanie", [hit(1)], FakeLLM("Tak [1] i tak dalej", truncated=True), "m")
+    assert result.problems == ["cut at 512 tokens"]

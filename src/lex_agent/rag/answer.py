@@ -23,10 +23,19 @@ kwadratowym, np. [1] albo [2][3].
 
 NO_ANSWER = "Nie znalazłem przepisu, który odpowiada na to pytanie."
 DISCLAIMER = "To nie jest porada prawna."
+# Safety cap, not a length target: good answers take 70–300 tokens; a repetition loop
+# would otherwise run until the HTTP timeout.
+MAX_ANSWER_TOKENS = 512
 
 
 class ChatModel(Protocol):
-    def chat(self, model: str, messages: list[dict], temperature: float = 0.0) -> ChatResult: ...
+    def chat(
+        self,
+        model: str,
+        messages: list[dict],
+        temperature: float = 0.0,
+        max_tokens: int | None = None,
+    ) -> ChatResult: ...
 
 
 @dataclass
@@ -56,7 +65,9 @@ def build_messages(question: str, hits: list[Hit]) -> list[dict]:
 
 def answer(question: str, hits: list[Hit], llm: ChatModel, model: str) -> Answer:
     """Answer from the given hits only; citations are checked, never silently fixed."""
-    result = llm.chat(model, build_messages(question, hits), temperature=0.0)
+    result = llm.chat(
+        model, build_messages(question, hits), temperature=0.0, max_tokens=MAX_ANSWER_TOKENS
+    )
     text = result.content.strip()
     # Small models wrap the refusal in extra prose, so look for it anywhere; an answer that
     # also cites sources is treated as an answer, not a refusal.
@@ -67,7 +78,8 @@ def answer(question: str, hits: list[Hit], llm: ChatModel, model: str) -> Answer
         sources=hits,
         cited=cited(text),
         refused=refused,
-        problems=[] if refused else check_citations(text, len(hits)),
+        problems=([f"cut at {MAX_ANSWER_TOKENS} tokens"] if result.truncated else [])
+        + ([] if refused else check_citations(text, len(hits))),
         model=model,
         seconds=result.seconds,
         output_tokens=result.output_tokens,

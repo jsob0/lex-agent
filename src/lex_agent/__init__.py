@@ -23,7 +23,24 @@ def main() -> None:
     ask = sub.add_parser("ask", help="answer a question with cited provisions")
     ask.add_argument("question")
     ask.add_argument("-k", type=int, default=5)
+    ev = sub.add_parser("eval", help="retrieval eval on eval/dataset.jsonl (dev split)")
+    ev.add_argument("--name", default="baseline", help="report name in eval/results/")
+    ev.add_argument("--test", action="store_true", help="also evaluate the test split")
+    ea = sub.add_parser("eval-answers", help="answer eval: citations of the chat model")
+    ea.add_argument("--name", default="baseline")
+    ea.add_argument("--test", action="store_true")
+    ea.add_argument("--limit", type=int, help="only the first N questions (quick check)")
     args = parser.parse_args()
+
+    if args.command == "eval":
+        from lex_agent.eval.cli import eval_retrieval
+
+        eval_retrieval(PARSED_DIR, args.name, args.test)
+
+    if args.command == "eval-answers":
+        from lex_agent.eval.cli import eval_answers
+
+        eval_answers(PARSED_DIR, args.name, args.test, args.limit)
 
     if args.command == "index":
         from lex_agent.rag.cli import index

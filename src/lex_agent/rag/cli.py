@@ -40,14 +40,18 @@ def index(parsed_dir: Path) -> None:
             print(f"\r{act.slug:4} {count:6} chunks indexed")
 
 
-def _retrieve(question: str, k: int) -> list[Hit]:
+def require_index(conn) -> IndexSpec:
+    """Exit with the reasons when the stored index does not match the settings."""
     spec = _spec()
+    problems = index_problems(conn, [a.slug for a in ACTS], spec)
+    if problems:
+        sys.exit("Index does not match the settings, run `make index`:\n  " + "\n  ".join(problems))
+    return spec
+
+
+def _retrieve(question: str, k: int) -> list[Hit]:
     with connect() as conn:
-        problems = index_problems(conn, [a.slug for a in ACTS], spec)
-        if problems:
-            sys.exit(
-                "Index does not match the settings, run `make index`:\n  " + "\n  ".join(problems)
-            )
+        spec = require_index(conn)
         vector = Ollama().embed(spec.embed_model, [question])[0]
         return search_vector(conn, vector, k)
 

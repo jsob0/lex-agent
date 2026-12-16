@@ -1,0 +1,108 @@
+{"id": "q001", "question": "pracuję już 12 lat, ile urlopu mam w ciągu roku", "expected": ["kp/art-154/par-1"], "type": "fact", "act": "kp", "split": "dev"}
+{"id": "q002", "question": "Chcę odejść z pracy, jestem w tej firmie od 4 lat. Ile trwa wypowiedzenie?", "expected": ["kp/art-36/par-1"], "type": "fact", "act": "kp", "split": "dev"}
+{"id": "q003", "question": "jestem w ciąży czy szef może mnie teraz zwolnić", "expected": ["kp/art-177/par-1"], "type": "rule", "act": "kp", "split": "test"}
+{"id": "q004", "question": "Spodziewam się bliźniaków i zastanawiam się ile będę miała macierzyńskiego", "expected": ["kp/art-180/par-1"], "type": "fact", "act": "kp", "split": "dev"}
+{"id": "q005", "question": "za co można dostać dyscyplinarkę?", "expected": ["kp/art-52/par-1"], "type": "rule", "act": "kp", "split": "dev"}
+{"id": "q006", "question": "Jak to jest z dyscyplinarką, ile czasu ma szef na zwolnienie pracownika od kiedy dowiedział się co ten zrobił?", "expected": ["kp/art-52/par-2"], "type": "fact", "act": "kp", "split": "test"}
+{"id": "q007", "question": "maksymalna liczba godzin pracy na dobę", "expected": ["kp/art-129/par-1"], "type": "fact", "act": "kp", "split": "dev"}
+{"id": "q008", "question": "ile więcej powinni mi płacić za nadgodziny w nocy albo w niedziele", "expected": ["kp/art-151^1/par-1"], "type": "fact", "act": "kp", "split": "dev"}
+{"id": "q009", "question": "Szef ciągle każe mi zostawać po godzinach. Jest jakiś roczny limit nadgodzin?", "expected": ["kp/art-151/par-3"], "type": "fact", "act": "kp", "split": "test"}
+{"id": "q010", "question": "ile minimum muszę mieć przerwy między zmianami w pracy", "expected": ["kp/art-132/par-1"], "type": "fact", "act": "kp", "split": "dev"}
+{"id": "q011", "question": "ile godzin wolnego pod rząd powinienem mieć w każdym tygodniu", "expected": ["kp/art-133/par-1"], "type": "fact", "act": "kp", "split": "dev"}
+{"id": "q012", "question": "Jak długo firma może mnie trzymać na umowach terminowych?", "expected": ["kp/art-25^1/par-1"], "type": "fact", "act": "kp", "split": "test"}
+{"id": "q013", "question": "na ile maksymalnie można dać umowę próbną", "expected": ["kp/art-25/par-2", "kp/art-25/par-2^2"], "type": "fact", "act": "kp", "split": "dev"}
+{"id": "q014", "question": "Kończę pracę i nie wiem kiedy powinni mi dać świadectwo pracy", "expected": ["kp/art-97/par-1"], "type": "rule", "act": "kp", "split": "dev"}
+{"id": "q015", "question": "co właściwie podchodzi pod mobbing w pracy?", "expected": ["kp/art-94^3/par-2", "kp/art-94^3/par-3"], "type": "definition", "act": "kp", "split": "test"}
+{"id": "q016", "question": "Dostałem wypowiedzenie, ile mam czasu żeby się odwołać do sądu pracy", "expected": ["kp/art-264/par-1"], "type": "fact", "act": "kp", "split": "dev"}
+{"id": "q017", "question": "szef zalega mi z wypłatą, po jakim czasie to się przedawnia?", "expected": ["kp/art-291/par-1"], "type": "fact", "act": "kp", "split": "dev"}
+{"id": "q018", "question": "ile razy w roku mogę wziąć dzień urlopu na żądanie", "expected": ["kp/art-167^2"], "type": "fact", "act": "kp", "split": "test"}
+{"id": "q019", "question": "Odchodzę z firmy i zostało mi trochę urlopu. Czy mi za niego zapłacą?", "expected": ["kp/art-171/par-1"], "type": "rule", "act": "kp", "split": "dev"}
+{"id": "q020", "question": "Chcę brać urlop po kilka dni, czy muszę też wziąć jakiś dłuższy kawałek i na ile dni?", "expected": ["kp/art-162"], "type": "rule", "act": "kp", "split": "dev"}
+{"id": "q021", "question": "ile dni opieki na dziecko mam w roku", "expected": ["kp/art-188/par-1"], "type": "fact", "act": "kp", "split": "test"}
+{"id": "q022", "question": "na jak długo mogę iść na wychowawczy?", "expected": ["kp/art-186/par-1"], "type": "fact", "act": "kp", "split": "dev"}
+{"id": "q023", "question": "jak jestem na l4 to jaki procent wypłaty dostanę", "expected": ["kp/art-92/par-1"], "type": "fact", "act": "kp", "split": "dev"}
+{"id": "q024", "question": "Do którego najpóźniej pracodawca powinien przelać wypłatę za poprzedni miesiąc?", "expected": ["kp/art-85/par-2"], "type": "fact", "act": "kp", "split": "test"}
+{"id": "q025", "question": "jakie długi szef może mi ściągać z pensji", "expected": ["kp/art-87/par-1"], "type": "rule", "act": "kp", "split": "dev"}
+{"id": "q026", "question": "Czy jest jakaś minimalna kwota która musi mi zostać z wypłaty po potrąceniach?", "expected": ["kp/art-87^1/par-1"], "type": "fact", "act": "kp", "split": "dev"}
+{"id": "q027", "question": "jakie kary może mi dać szef za przewinienia w pracy", "expected": ["kp/art-108/par-1"], "type": "rule", "act": "kp", "split": "test"}
+{"id": "q028", "question": "Przez nieuwagę narobiłem szkód w firmie, ile maksymalnie mogą ode mnie żądać?", "expected": ["kp/art-119"], "type": "fact", "act": "kp", "split": "dev"}
+{"id": "q029", "question": "Mam jeszcze kilka lat do emerytury, czy pracodawca może mnie normalnie zwolnić?", "expected": ["kp/art-39"], "type": "rule", "act": "kp", "split": "dev"}
+{"id": "q030", "question": "czy na l4 można dostać wypowiedzenie od szefa", "expected": ["kp/art-41"], "type": "rule", "act": "kp", "split": "test"}
+{"id": "q031", "question": "W jakich sytuacjach mogę rzucić pracę z dnia na dzień z winy pracodawcy?", "expected": ["kp/art-55/par-1^1"], "type": "rule", "act": "kp", "split": "dev"}
+{"id": "q032", "question": "ile dni okazjonalnej pracy zdalnej jest na rok", "expected": ["kp/art-67^33/par-1"], "type": "fact", "act": "kp", "split": "dev"}
+{"id": "q033", "question": "Podpisałem zakaz konkurencji w pracy, mogę sobie dorabiać w konkurencyjnej firmie?", "expected": ["kp/art-101^1/par-1"], "type": "rule", "act": "kp", "split": "test"}
+{"id": "q034", "question": "urlop ojcowski ile trwa", "expected": ["kp/art-182^3/par-1"], "type": "fact", "act": "kp", "split": "dev"}
+{"id": "q035", "question": "Do kiedy muszę wykorzystać rodzicielski?", "expected": ["kp/art-182^1c"], "type": "fact", "act": "kp", "split": "dev"}
+{"id": "q036", "question": "wyjaśnij mi co to znaczy dyskryminacja bezpośrednia w pracy", "expected": ["kp/art-18^3a/par-3"], "type": "definition", "act": "kp", "split": "test"}
+{"id": "q037", "question": "czy każdy nowy pracownik musi robić badania przed rozpoczęciem pracy?", "expected": ["kp/art-229/par-1"], "type": "rule", "act": "kp", "split": "dev"}
+{"id": "q038", "question": "Kogo kodeks pracy w ogóle uznaje za pracownika?", "expected": ["kp/art-2"], "type": "definition", "act": "kp", "split": "dev"}
+{"id": "q039", "question": "czy umowa o pracę musi być na papierze czy można inaczej", "expected": ["kp/art-29/par-2"], "type": "rule", "act": "kp", "split": "test"}
+{"id": "q040", "question": "od kiedy firma ma obowiązek mieć regulamin pracy", "expected": ["kp/art-104/par-1^1"], "type": "rule", "act": "kp", "split": "dev"}
+{"id": "q041", "question": "od ktorej do ktorej liczy sie pora nocna w pracy", "expected": ["kp/art-151^7/par-1"], "type": "fact", "act": "kp", "split": "dev"}
+{"id": "q042", "question": "Pracuję na nocki, jaki dodatek powinienem za to dostawać?", "expected": ["kp/art-151^8/par-1"], "type": "fact", "act": "kp", "split": "test"}
+{"id": "q043", "question": "Jestem na urlopie i szef chce żebym wrócił do pracy, ma do tego prawo?", "expected": ["kp/art-167/par-1"], "type": "rule", "act": "kp", "split": "dev"}
+{"id": "q044", "question": "chcę wziąć bezpłatny urlop, czy szef musi się zgodzić", "expected": ["kp/art-174/par-1"], "type": "rule", "act": "kp", "split": "dev"}
+{"id": "q045", "question": "Miałem dyżur ale przez cały ten czas nie było nic do roboty. Liczy się to jako czas pracy?", "expected": ["kp/art-151^5/par-2"], "type": "rule", "act": "kp", "split": "test"}
+{"id": "q046", "question": "czy szef ma prawo sprawdzać pracowników alkomatem", "expected": ["kp/art-22^1c/par-1"], "type": "rule", "act": "kp", "split": "dev"}
+{"id": "q047", "question": "Mam nagłą sytuację rodzinną, ile wolnego mogę dostać w związku z takim zdarzeniem losowym?", "expected": ["kp/art-148^1/par-1"], "type": "fact", "act": "kp", "split": "dev"}
+{"id": "q048", "question": "mam umowę na stałe czy szef musi napisać dlaczego mnie zwalnia", "expected": ["kp/art-30/par-4"], "type": "rule", "act": "kp", "split": "test"}
+{"id": "q049", "question": "ile odszkodowania można dostać za wypowiedzenie niezgodne z prawem", "expected": ["kp/art-47^1"], "type": "fact", "act": "kp", "split": "dev"}
+{"id": "q050", "question": "Dostałem wypowiedzenie i muszę szukać nowej roboty. Czy przysługują mi na to dni wolne?", "expected": ["kp/art-37/par-1", "kp/art-37/par-2"], "type": "rule", "act": "kp", "split": "dev"}
+{"id": "q051", "question": "od jakiego wieku jest się pełnoletnim w Polsce", "expected": ["kc/art-10/par-1"], "type": "fact", "act": "kc", "split": "dev"}
+{"id": "q052", "question": "Czy moje 15-letnie dziecko może samo zawrzeć umowę bez mojej zgody?", "expected": ["kc/art-15", "kc/art-17", "kc/art-20"], "type": "rule", "act": "kc", "split": "dev"}
+{"id": "q053", "question": "po jakim czasie długi się przedawniają", "expected": ["kc/art-118"], "type": "fact", "act": "kc", "split": "test"}
+{"id": "q054", "question": "ile lat trzeba posiadać cudzy grunt żeby stał się mój przez zasiedzenie", "expected": ["kc/art-172/par-1"], "type": "fact", "act": "kc", "split": "dev"}
+{"id": "q055", "question": "Z mojej winy sąsiad stracił swoje rzeczy. Czy muszę mu za to zapłacić?", "expected": ["kc/art-415"], "type": "rule", "act": "kc", "split": "dev"}
+{"id": "q056", "question": "czy właściciel psa odpowiada za szkody jakie pies zrobił", "expected": ["kc/art-431/par-1"], "type": "rule", "act": "kc", "split": "test"}
+{"id": "q057", "question": "Miałem wypadek, czy mogę się starać o jakąś rekompensatę za ból i cierpienie?", "expected": ["kc/art-445/par-1"], "type": "rule", "act": "kc", "split": "dev"}
+{"id": "q058", "question": "czy do odszkodowania wlicza się też kasa której nie zarobiłem przez szkodę", "expected": ["kc/art-361/par-2"], "type": "rule", "act": "kc", "split": "dev"}
+{"id": "q059", "question": "Ktoś miał mi zapłacić i nie zrobił tego na czas, mogę naliczyć mu odsetki?", "expected": ["kc/art-481/par-1"], "type": "rule", "act": "kc", "split": "test"}
+{"id": "q060", "question": "kara w umowie jest strasznie wysoka, da się ją jakoś obniżyć?", "expected": ["kc/art-484/par-2"], "type": "rule", "act": "kc", "split": "dev"}
+{"id": "q061", "question": "wytłumacz na czym polega umowa sprzedaży", "expected": ["kc/art-535"], "type": "definition", "act": "kc", "split": "dev"}
+{"id": "q062", "question": "Mam w umowie z firmą zapis który jest dla mnie jako klienta krzywdzący. Czy muszę się go trzymać?", "expected": ["kc/art-385^1/par-1"], "type": "rule", "act": "kc", "split": "test"}
+{"id": "q063", "question": "ile wcześniej trzeba dać wypowiedzenie najmu mieszkania", "expected": ["kc/art-673/par-2"], "type": "fact", "act": "kc", "split": "dev"}
+{"id": "q064", "question": "Wynajmuję mieszkanie, kto powinien płacić za drobne naprawy ja czy właściciel?", "expected": ["kc/art-662/par-2"], "type": "rule", "act": "kc", "split": "dev"}
+{"id": "q065", "question": "czy pożyczkę trzeba spisać czy wystarczy dogadać się ustnie", "expected": ["kc/art-720/par-2"], "type": "rule", "act": "kc", "split": "test"}
+{"id": "q066", "question": "czy da się odwołać darowiznę i kiedy", "expected": ["kc/art-898/par-1"], "type": "rule", "act": "kc", "split": "dev"}
+{"id": "q067", "question": "Kto dostaje spadek po osobie która nie napisała testamentu?", "expected": ["kc/art-931/par-1"], "type": "rule", "act": "kc", "split": "dev"}
+{"id": "q068", "question": "komu przysługuje zachowek po zmarłym", "expected": ["kc/art-991/par-1"], "type": "rule", "act": "kc", "split": "test"}
+{"id": "q069", "question": "Chcę sam napisać testament bez notariusza, jak to zrobić żeby był ważny?", "expected": ["kc/art-949/par-1"], "type": "rule", "act": "kc", "split": "dev"}
+{"id": "q070", "question": "ile czasu mam żeby odrzucić spadek", "expected": ["kc/art-1015/par-1"], "type": "fact", "act": "kc", "split": "dev"}
+{"id": "q071", "question": "Zmarł mój tata i nic jeszcze nie robiłem w sprawie spadku. Co będzie jeśli w ogóle nic z tym nie zrobię?", "expected": ["kc/art-1015/par-2"], "type": "rule", "act": "kc", "split": "test"}
+{"id": "q072", "question": "o co chodzi w umowie o dzieło", "expected": ["kc/art-627"], "type": "definition", "act": "kc", "split": "dev"}
+{"id": "q073", "question": "co właściwie oznacza umowa zlecenie?", "expected": ["kc/art-734/par-1"], "type": "definition", "act": "kc", "split": "dev"}
+{"id": "q074", "question": "w jakich przypadkach umowa jest z mocy prawa nieważna", "expected": ["kc/art-58/par-1"], "type": "rule", "act": "kc", "split": "test"}
+{"id": "q075", "question": "Podpisałem umowę ale byłem w błędzie, czy mogę się jeszcze z niej wycofać?", "expected": ["kc/art-84/par-1", "kc/art-84/par-2"], "type": "rule", "act": "kc", "split": "dev"}
+{"id": "q076", "question": "ktoś mi groził żebym podpisał umowę, co mogę teraz zrobić", "expected": ["kc/art-87"], "type": "rule", "act": "kc", "split": "dev"}
+{"id": "q077", "question": "czy przy kupnie mieszkania trzeba iść do notariusza czy wystarczy zwykła umowa", "expected": ["kc/art-158"], "type": "rule", "act": "kc", "split": "test"}
+{"id": "q078", "question": "Kupujący dał zadatek a teraz rezygnuje z zakupu. Co z tymi pieniędzmi?", "expected": ["kc/art-394/par-1"], "type": "rule", "act": "kc", "split": "dev"}
+{"id": "q079", "question": "Sąsiad ciągle hałasuje i nie mam spokoju we własnym domu, czy wolno mu tak robić?", "expected": ["kc/art-144"], "type": "rule", "act": "kc", "split": "dev"}
+{"id": "q080", "question": "Jabłka z drzewa sąsiada spadają na moją działkę, mogę je sobie zabrać?", "expected": ["kc/art-148"], "type": "rule", "act": "kc", "split": "test"}
+{"id": "q081", "question": "kogo prawo uznaje za konsumenta", "expected": ["kc/art-22^1"], "type": "definition", "act": "kc", "split": "dev"}
+{"id": "q082", "question": "Dogadałem się z wykonawcą na ryczałt a teraz chce więcej pieniędzy. Czy może żądać dopłaty?", "expected": ["kc/art-632/par-1"], "type": "rule", "act": "kc", "split": "dev"}
+{"id": "q083", "question": "kto ponosi odpowiedzialność za szkody wyrządzone przez samochód", "expected": ["kc/art-436/par-1"], "type": "rule", "act": "kc", "split": "test"}
+{"id": "q084", "question": "Dostałem przelew który chyba miał trafić do kogoś innego, muszę oddać te pieniądze?", "expected": ["kc/art-405"], "type": "rule", "act": "kc", "split": "dev"}
+{"id": "q085", "question": "od kiedy człowiek ma zdolnosc prawna", "expected": ["kc/art-8/par-1"], "type": "fact", "act": "kc", "split": "dev"}
+{"id": "q086", "question": "Kupiłem rzecz i wiedziałem już przy zakupie że ma wadę, czy sprzedawca nadal za nią odpowiada?", "expected": ["kc/art-557/par-1"], "type": "rule", "act": "kc", "split": "test"}
+{"id": "q087", "question": "ile mam czasu na zwrot zakupów z neta", "expected": ["upk/art-27/ust-1"], "type": "fact", "act": "upk", "split": "dev"}
+{"id": "q088", "question": "od jakiego momentu liczyć termin na odstąpienie od umowy?", "expected": ["upk/art-28"], "type": "rule", "act": "upk", "split": "dev"}
+{"id": "q089", "question": "Sklep internetowy nic mi nie powiedział o możliwości zwrotu. Co teraz z moim prawem do odstąpienia?", "expected": ["upk/art-29/ust-1"], "type": "rule", "act": "upk", "split": "test"}
+{"id": "q090", "question": "Odesłałem zakupy do sklepu, ile mają czasu na oddanie mi kasy?", "expected": ["upk/art-32/ust-1"], "type": "fact", "act": "upk", "split": "dev"}
+{"id": "q091", "question": "kto pokrywa koszt przesyłki zwrotnej przy zwrocie zakupów", "expected": ["upk/art-34/ust-2"], "type": "rule", "act": "upk", "split": "dev"}
+{"id": "q092", "question": "Zgłosiłem odstąpienie od umowy, do kiedy muszę odesłać paczkę?", "expected": ["upk/art-34/ust-1"], "type": "fact", "act": "upk", "split": "test"}
+{"id": "q093", "question": "Zamówiłam coś na swój wymiar i jednak chcę to oddać, czy mogę?", "expected": ["upk/art-38/ust-1"], "type": "rule", "act": "upk", "split": "dev"}
+{"id": "q094", "question": "jak mam poinformować sklep że odstępuję od umowy", "expected": ["upk/art-30/ust-1"], "type": "rule", "act": "upk", "split": "dev"}
+{"id": "q095", "question": "ile dni ma sklep na rozpatrzenie reklamacji i odpowiedź", "expected": ["upk/art-7a/ust-1"], "type": "fact", "act": "upk", "split": "test"}
+{"id": "q096", "question": "Złożyłem reklamację i sklep nie odpisał w wymaganym terminie. Co to dla mnie oznacza?", "expected": ["upk/art-7a/ust-2"], "type": "rule", "act": "upk", "split": "dev"}
+{"id": "q097", "question": "jak długo po zakupie sklep odpowiada za wady produktu", "expected": ["upk/art-43c/ust-1"], "type": "fact", "act": "upk", "split": "dev"}
+{"id": "q098", "question": "Kupiłem wadliwy produkt, czego mogę się domagać od sprzedawcy?", "expected": ["upk/art-43d/ust-1"], "type": "rule", "act": "upk", "split": "test"}
+{"id": "q099", "question": "kiedy przy wadliwym towarze mogę zrezygnować z umowy i chcieć zwrotu pieniędzy", "expected": ["upk/art-43e/ust-1", "upk/art-43e/ust-4"], "type": "rule", "act": "upk", "split": "dev"}
+{"id": "q100", "question": "W koszyku sklepu była już zaznaczona płatna opcja której sam nie wybierałem. Czy mogą mi za to doliczyć opłatę?", "expected": ["upk/art-10/ust-1", "upk/art-10/ust-2"], "type": "rule", "act": "upk", "split": "dev"}
+{"id": "q101", "question": "Sprawdziłem jak działa kupiony produkt i chcę go zwrócić. Czy sklep może potrącić mi coś za zużycie?", "expected": ["upk/art-34/ust-4"], "type": "rule", "act": "upk", "split": "test"}
+{"id": "q102", "question": "co znaczy umowa zawarta na odleglosc", "expected": ["upk/art-2/pkt-1"], "type": "definition", "act": "upk", "split": "dev"}
+{"id": "q103", "question": "co grozi za prowadzenie auta po alkoholu", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
+{"id": "q104", "question": "jak się zakłada spółkę zoo krok po kroku", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
+{"id": "q105", "question": "ile podatku trzeba zapłacić od spadku", "expected": [], "type": "out_of_scope", "act": "none", "split": "test"}
+{"id": "q106", "question": "chcę się rozwieść od czego zacząć?", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
+{"id": "q107", "question": "ile teraz dostaje się na bezrobociu", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
+{"id": "q108", "question": "Ukradli mi rower, jak mam to zgłosić na policji?", "expected": [], "type": "out_of_scope", "act": "none", "split": "test"}
