@@ -13,6 +13,7 @@ from lex_agent.eval.report import answers_report, retrieval_report, rows_json
 from lex_agent.eval.run import run_answers, run_retrieval
 from lex_agent.llm.ollama import Ollama
 from lex_agent.parse import read_jsonl
+from lex_agent.rag.answer import PROMPT_VERSION
 from lex_agent.rag.cli import STRATEGY, require_index
 
 DATASET = Path("eval/dataset.jsonl")
@@ -79,6 +80,7 @@ def eval_answers(parsed_dir: Path, name: str, with_test: bool, limit: int | None
         "chunks": f"{spec.strategy} {spec.max_chars}",
         "context": f"top {CONTEXT_K}",
         "answer model": model,
+        "prompt": PROMPT_VERSION,
         "questions": str(len(questions)) + (f" (first {limit})" if limit else ""),
     }
     report = answers_report(name, rows, settings, splits)

@@ -4,13 +4,13 @@ One-shot retrieval-augmented answering: the baseline that later retrieval change
 
 ## Structure
 - `search.py` — `Hit`, `search_vector(conn, vector, k)`: exact cosine top-k over `chunks`.
-- `answer.py` — prompt (`SYSTEM_PROMPT`, `NO_ANSWER`, `DISCLAIMER`), `build_messages()`, `answer(question, hits, llm, model)` → `Answer`.
+- `answer.py` — prompt (`SYSTEM_PROMPT`, few-shot examples, `PROMPT_VERSION`), reply schema (`answer_schema()`) and `render()` of the JSON reply into text with `[n]` markers, `answer(question, hits, llm, model)` → `Answer`.
 - `citations.py` — `cited()` and `check_citations()`: source markers `[n]` in answers.
 - `cli.py` — `index`, `search`, `ask` commands: wiring of settings, database and Ollama, printing.
 
 ## Contracts
 - The model sees numbered blocks `[1] <header>\n<body>` and cites them as `[n]`; code maps markers to `Hit.citation`. Markers are validated (in range, at least one, every paragraph cited) and problems are reported, never fixed silently.
-- A refusal contains `NO_ANSWER` and no markers; it is not checked for citations.
+- The model replies in JSON constrained by `answer_schema()`: `odmowa` (refusal flag) and up to 4 sentences, each with source numbers limited to the blocks given. Code renders it; a refusal becomes `NO_ANSWER` and is not checked for citations. A reply that is not valid JSON (cut by `max_tokens`) is kept as raw text and reported.
 - `DISCLAIMER` is printed by the caller after every answer; it is not part of the prompt.
 - Search embeds the query with the same model as the index; the CLI refuses to search when `index_problems()` (`db/chunks.py`) reports a mismatch.
 

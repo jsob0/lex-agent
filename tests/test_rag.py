@@ -1,7 +1,9 @@
 """Unit tests for prompt building, answers and citation checks (no database, no models)."""
 
+import json
+
 from lex_agent.llm.ollama import ChatResult
-from lex_agent.rag.answer import NO_ANSWER, answer, build_messages
+from lex_agent.rag.answer import NO_ANSWER, answer, build_messages, render
 from lex_agent.rag.citations import check_citations, cited
 from lex_agent.rag.search import Hit
 
@@ -20,23 +22,41 @@ def hit(n: int) -> Hit:
     )
 
 
-class FakeLLM:
-    def __init__(self, reply: str, truncated: bool = False) -> None:
-        self.reply, self.truncated = reply, truncated
-        self.messages: list[dict] = []
+def reply(*sentences: tuple[str, list[int]], refused: bool = False) -> str:
+    return json.dumps(
+        {"odmowa": refused, "zdania": [{"tekst": s, "zrodla": z} for s, z in sentences]}
+    )
 
-    def chat(self, model, messages, temperature=0.0, max_tokens=None) -> ChatResult:
-        self.messages = messages
-        return ChatResult(self.reply, 10, 5, 0.1, truncated=self.truncated)
+
+class FakeLLM:
+    def __init__(self, content: str, truncated: bool = False) -> None:
+        self.content, self.truncated = content, truncated
+        self.schema: dict | None = None
+
+    def chat(self, model, messages, temperature=0.0, max_tokens=None, schema=None):
+        self.schema = schema
+        return ChatResult(self.content, 10, 5, 0.1, truncated=self.truncated)
 
 
 def test_context_blocks_are_numbered_from_one():
     messages = build_messages("Ile mam urlopu?", [hit(152), hit(154)])
-    user = messages[1]["content"]
+    user = messages[-1]["content"]
     assert "[1] art. 152 Kodeksu pracy\nArt. 152. Treść 152." in user
     assert "[2] art. 154 Kodeksu pracy" in user
     assert user.endswith("Pytanie: Ile mam urlopu?")
-    assert NO_ANSWER in messages[0]["content"]
+
+
+def test_examples_are_valid_replies():
+    for message in build_messages("?", [hit(1)]):
+        if message["role"] == "assistant":
+            json.loads(message["content"])
+
+
+def test_schema_limits_sources_to_the_context():
+    llm = FakeLLM(reply(("Tak.", [1])))
+    answer("pytanie", [hit(1), hit(2), hit(3)], llm, "m")
+    sources = llm.schema["properties"]["zdania"]["items"]["properties"]["zrodla"]
+    assert sources["items"]["enum"] == [1, 2, 3]
 
 
 def test_cited_handles_lists_and_repeats():
@@ -55,23 +75,24 @@ def test_citation_problems():
     assert problems == ["paragraph without citation: 'A to zdanie bez źródła.'"]
 
 
+def test_render_joins_sentences_with_markers():
+    text, refused = render(json.loads(reply(("Masz 26 dni.", [1, 1]), ("Płatne.", [2, 1]))))
+    assert (text, refused) == ("Masz 26 dni. [1] Płatne. [2][1]", False)
+
+
 def test_answer_maps_markers_to_sources():
-    result = answer("pytanie", [hit(1), hit(2)], FakeLLM("Odpowiedź [2]."), "m")
+    result = answer("pytanie", [hit(1), hit(2)], FakeLLM(reply(("Odpowiedź.", [2]))), "m")
     assert result.cited == [2]
     assert [h.citation for h in result.cited_sources] == ["art. 2 Kodeksu pracy"]
     assert not result.refused and result.problems == []
 
 
-def test_refusal_is_not_checked_for_citations():
-    result = answer("pytanie", [hit(1)], FakeLLM(NO_ANSWER), "m")
-    assert result.refused and result.problems == [] and result.cited == []
+def test_refusal_flag_or_no_sentences_is_a_refusal():
+    for content in (reply(refused=True), reply(("Coś.", [1]), refused=True), reply()):
+        result = answer("pizza?", [hit(1)], FakeLLM(content), "m")
+        assert result.refused and result.text == NO_ANSWER and result.problems == []
 
 
-def test_refusal_wrapped_in_prose_is_still_a_refusal():
-    result = answer("pizza?", [hit(1)], FakeLLM(f"Przepisy nie dotyczą pizzy.\n\n{NO_ANSWER}"), "m")
-    assert result.refused and result.problems == []
-
-
-def test_truncated_answer_is_reported():
-    result = answer("pytanie", [hit(1)], FakeLLM("Tak [1] i tak dalej", truncated=True), "m")
-    assert result.problems == ["cut at 512 tokens"]
+def test_cut_reply_is_reported():
+    result = answer("pytanie", [hit(1)], FakeLLM('{"odmowa": false, "zda', truncated=True), "m")
+    assert result.problems[:2] == ["cut at 512 tokens", "reply is not valid JSON"]
