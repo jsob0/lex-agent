@@ -9,23 +9,6 @@ Kind = Literal["article", "paragraph", "section", "point", "letter", "annex"]
 Status = Literal["in_force", "repealed", "omitted"]
 RefScope = Literal["internal", "cross_act", "external"]
 
-# Polish unit markers used in labels, keyed by kind.
-UNIT_PREFIX: dict[str, str] = {
-    "article": "art.",
-    "paragraph": "§",
-    "section": "ust.",
-    "point": "pkt",
-    "letter": "lit.",
-}
-ID_PREFIX: dict[str, str] = {
-    "article": "art",
-    "paragraph": "par",
-    "section": "ust",
-    "point": "pkt",
-    "letter": "lit",
-    "annex": "annex",
-}
-
 
 @dataclass
 class Ref:
