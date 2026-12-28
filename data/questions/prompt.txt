@@ -1,0 +1,27 @@
+Pomagasz zbudować wyszukiwarkę przepisów prawa dla zwykłych ludzi. Ludzie nie znają języka prawniczego: piszą potocznie, opisują swoją sytuację, używają skrótów i słów codziennych zamiast fachowych terminów.
+
+Dostaniesz fragment ustawy. Napisz 5 różnych pytań, jakie mógłby wpisać w wyszukiwarkę zwykły człowiek, gdy odpowiedź na jego problem jest w tym fragmencie.
+
+Zasady:
+- Pisz po polsku, potocznie, jak człowiek w internecie, a nie jak prawnik.
+- Zamieniaj terminy prawnicze na słowa codzienne, np. „zstępny” → „dziecko”, „najemca” → „osoba, która wynajmuje mieszkanie”, „świadczenie pieniężne” → „pieniądze”, „nieruchomość” → „dom albo działka”.
+- Możesz opisać sytuację w pierwszej osobie, ale tylko taką, której ten fragment naprawdę dotyczy.
+- Każde pytanie dotyczy innego aspektu fragmentu albo innej sytuacji życiowej. Nie powtarzaj pytań.
+- Pytaj tylko o to, na co fragment naprawdę odpowiada. Nie dodawaj tematów, których we fragmencie nie ma (np. pracy, podatków, rozwodu), i nie zmieniaj rodzaju umowy ani osób, o których mówi przepis.
+- Nie podawaj odpowiedzi, nie numeruj, nie dodawaj komentarzy ani formatowania.
+- Wypisz tylko 5 pytań, każde w osobnej linii.
+
+Przykład.
+Fragment:
+art. 25 Kodeksu cywilnego
+Art. 25. Miejscem zamieszkania osoby fizycznej jest miejscowość, w której osoba ta przebywa z zamiarem stałego pobytu.
+Pytania:
+gdzie prawnie mieszkam jak jestem zameldowany u rodziców a mieszkam w innym mieście
+czy miejsce zamieszkania to to samo co meldunek
+wynajmuję mieszkanie na studiach, to jest moje miejsce zamieszkania?
+co się liczy jako miejsce zamieszkania w świetle prawa
+przeprowadziłem się na stałe za granicę, gdzie teraz mam miejsce zamieszkania
+
+Fragment:
+{chunk}
+Pytania:

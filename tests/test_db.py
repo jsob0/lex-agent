@@ -70,23 +70,34 @@ def test_index_search_and_staleness(conn):
     provisions = read_jsonl(PARSED / "upk.jsonl")
     load_provisions(conn, "upk", provisions)
     chunks = chunk_act(provisions, "split", 1500)
-    spec = IndexSpec("fake", "split", 1500)
-    texts = {c.text: i for i, c in enumerate(chunks)}
+    spec = IndexSpec("fake", "split", 1500, "set")
+    # chunk i embeds at dimension i; its question embeds at dimension 500 + i
+    questions = {chunks[3].id: ["pytanie o trzeci fragment"]}
+    vectors = {c.text: i for i, c in enumerate(chunks)} | {"pytanie o trzeci fragment": 503}
 
     def embed(batch):
-        return [_one_hot(texts[t]) for t in batch]
+        return [_one_hot(vectors[t]) for t in batch]
 
-    assert index_chunks(conn, "upk", chunks, embed, spec, batch=7) == len(chunks)
+    assert index_chunks(conn, "upk", chunks, embed, spec, questions, batch=7) == (len(chunks), 1)
     assert index_problems(conn, ["upk"], spec) == []
     assert index_problems(conn, ["upk"], IndexSpec("bge-m3", "split", 1500))[0].startswith(
-        "upk: built with fake/split/1500"
+        "upk: built with fake/split/1500/set"
     )
 
-    hits = search_vector(conn, _one_hot(5), k=3)
+    hits = search_vector(conn, _one_hot(5), k=3, mode="text")
     assert hits[0].id == chunks[5].id and abs(hits[0].score - 1.0) < 1e-6
     assert hits[0].provision_ids == chunks[5].provision_ids
+    # a chunk without questions falls back to its text score
+    assert search_vector(conn, _one_hot(5), k=1, mode="questions")[0].id == chunks[5].id
+    # the question vector finds its chunk, which the text vector alone would not
+    assert search_vector(conn, _one_hot(503), k=1, mode="questions")[0].id == chunks[3].id
+    assert search_vector(conn, _one_hot(503), k=1, mode="text")[0].id != chunks[3].id
+    # rrf: chunk 5 is first in both rankings, so it scores 1/61 + 1/61
+    rrf = search_vector(conn, _one_hot(5), k=2, mode="rrf")
+    assert rrf[0].id == chunks[5].id and abs(rrf[0].score - 2 / 61) < 1e-9
 
-    load_provisions(conn, "upk", provisions)  # cascades: the act's chunks are gone
+    load_provisions(conn, "upk", provisions)  # cascades: chunks and questions are gone
+    assert conn.execute("SELECT count(*) FROM chunk_questions").fetchone()[0] == 0
     assert index_problems(conn, ["upk"], spec) == [
         f"upk: 0 chunks, index built with {len(chunks)} (provisions reloaded?)"
     ]

@@ -26,8 +26,11 @@ make models   # bge-m3, qwen3.5:4b, Bielik 4.5B (~10 GB)
 make fetch    # fetch the acts from the ELI API into data/raw/
 make parse    # build provision trees in data/parsed/
 make load     # apply DB migrations and load the provision trees
+make index    # embed chunks and their generated questions (~50 min on an iGPU)
 make smoke    # smoke test of embeddings and LLMs
 make test
+uv run lex-agent ask "ile trwa wypowiedzenie po 4 latach pracy?"
+make eval     # retrieval metrics; reports in eval/results/
 ```
 
 Without a native Ollama: `docker compose --profile ollama up -d`.
@@ -36,8 +39,10 @@ Without a native Ollama: `docker compose --profile ollama up -d`.
 
 - [x] Fetch the 3 acts and extract clean text; smoke-test local models – [notes](docs/notes/01-data-source-and-models.md)
 - [x] Structure parser: article → § → point → letter, with headings, statuses and resolved cross-references – [notes](docs/notes/02-structure-parser.md)
-- [ ] Embeddings, vector search, baseline RAG with citations
-- [ ] Eval dataset (~80–100 questions with expected provisions) and harness: recall@k, citation correctness, LLM-as-judge
+- [x] Embeddings, vector search, baseline RAG with citations
+- [x] Eval dataset (questions with expected provisions) and harness: recall@k, citation correctness – [eval set](eval/README.md)
+- [x] Generated layperson questions per chunk (doc2query) as the search index
+- [ ] LLM-as-judge for answers
 - [ ] Hybrid search: BM25 with Polish lemmatization + vectors + reranker
 - [ ] Agent with `search_law`, `get_article`, `follow_reference` tools; agent vs RAG evaluation
 - [ ] MCP server

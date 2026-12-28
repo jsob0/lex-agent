@@ -35,6 +35,6 @@ Known limits: one annotator; most questions have a single expected provision eve
 
 - `make eval` — retrieval on `dev`: recall@1/5/10, MRR, context size, by type and act, out-of-scope score separation, list of misses. Seconds.
 - `make eval-answers` — the answer model on `dev` (top 5 chunks as context): citation correctness, validity, refusals. Minutes (one local LLM call per question).
-- `uv run lex-agent eval --name <name> [--test]` — the same with a report name.
+- `uv run lex-agent eval [--search text|questions|rrf] [--name <name>] [--test]` — the same for another search mode or report name (default: `questions`).
 
 Reports go to `results/<kind>-<name>.md` (committed, the history of measurements); per-question JSON next to them is not committed.

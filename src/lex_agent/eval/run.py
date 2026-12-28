@@ -15,27 +15,32 @@ from lex_agent.eval.metrics import (
     retrieval_row,
 )
 from lex_agent.rag.answer import ChatModel, answer
-from lex_agent.rag.search import Hit, search_vector
+from lex_agent.rag.search import Hit, Mode, search_vector
 
 Embed = Callable[[list[str]], list[list[float]]]
 Progress = Callable[[int, int], None]
 
 
 def retrieve_all(
-    conn: psycopg.Connection, questions: list[Question], embed: Embed, k: int, batch: int = 64
+    conn: psycopg.Connection,
+    questions: list[Question],
+    embed: Embed,
+    k: int,
+    mode: Mode,
+    batch: int = 64,
 ) -> list[list[Hit]]:
     vectors: list[list[float]] = []
     for start in range(0, len(questions), batch):
         vectors.extend(embed([q.question for q in questions[start : start + batch]]))
     if len(vectors) != len(questions):
         raise RuntimeError(f"got {len(vectors)} vectors for {len(questions)} questions")
-    return [search_vector(conn, v, k) for v in vectors]
+    return [search_vector(conn, v, k, mode) for v in vectors]
 
 
 def run_retrieval(
-    conn: psycopg.Connection, questions: list[Question], embed: Embed
+    conn: psycopg.Connection, questions: list[Question], embed: Embed, mode: Mode
 ) -> list[RetrievalRow]:
-    hits = retrieve_all(conn, questions, embed, max(K_VALUES))
+    hits = retrieve_all(conn, questions, embed, max(K_VALUES), mode)
     return [retrieval_row(q, h) for q, h in zip(questions, hits, strict=True)]
 
 
@@ -45,10 +50,11 @@ def run_answers(
     embed: Embed,
     llm: ChatModel,
     model: str,
+    mode: Mode,
     progress: Progress | None = None,
 ) -> list[AnswerRow]:
     rows = []
-    all_hits = retrieve_all(conn, questions, embed, CONTEXT_K)
+    all_hits = retrieve_all(conn, questions, embed, CONTEXT_K, mode)
     for i, (q, hits) in enumerate(zip(questions, all_hits, strict=True), start=1):
         wanted = set(q.expected)
         try:

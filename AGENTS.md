@@ -6,6 +6,7 @@ RAG assistant/agent for Polish law (Labour Code, Civil Code, Consumer Rights Act
 - `src/lex_agent/` — Python package (CLI, ingestion, parser, database, model clients).
 - `data/raw/` — raw texts of the acts fetched from the ELI API (frozen snapshot, committed).
 - `data/parsed/` — provision trees produced by `make parse` (committed, so parser changes show up as diffs).
+- `data/questions/` — generated layperson questions per chunk (doc2query), frozen data used by `make index`.
 - `db/init/` — SQL run on the first start of the Postgres container (extensions).
 - `eval/` — eval set (`dataset.jsonl`, see its README) and measurement reports (`results/`).
 - `tests/` — pytest tests.

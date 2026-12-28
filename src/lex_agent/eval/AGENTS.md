@@ -13,7 +13,7 @@ Runs `eval/dataset.jsonl` through retrieval and the answer step and writes Markd
 - A hit = a retrieved chunk whose `provision_ids` (with ancestors) contain any expected id; rank is 1-based, `None` when absent from the retrieved list (top 10 for retrieval, top 5 = the context for answers).
 - Retrieval metrics count in-scope questions only; out-of-scope ones feed `score_separation()` and, for answers, `refused_out_of_scope`.
 - `cited_expected` = a source cited by the model contains an expected provision (citation correctness); `cited_expected_when_retrieved` restricts it to questions whose provision was in the context, isolating the answer step from retrieval.
-- Default is the `dev` split; `--test` adds `test`.
+- Default is the `dev` split; `--test` adds `test`. `--search` picks the search mode; the report name defaults to it.
 
 ## Conventions and pitfalls
 - The run refuses to start when the index does not match the settings (`require_index()`) or the dataset is invalid.

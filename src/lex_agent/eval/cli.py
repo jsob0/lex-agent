@@ -15,6 +15,7 @@ from lex_agent.llm.ollama import Ollama
 from lex_agent.parse import read_jsonl
 from lex_agent.rag.answer import PROMPT_VERSION
 from lex_agent.rag.cli import STRATEGY, require_index
+from lex_agent.rag.search import Mode
 
 DATASET = Path("eval/dataset.jsonl")
 RESULTS = Path("eval/results")
@@ -44,23 +45,31 @@ def _write(stem: str, report: str, rows: list) -> None:
     print(f"-> {RESULTS / stem}.md")
 
 
-def eval_retrieval(parsed_dir: Path, name: str, with_test: bool) -> None:
+def eval_retrieval(parsed_dir: Path, name: str, with_test: bool, mode: Mode) -> None:
     ollama = Ollama()
     with connect() as conn:
         spec = require_index(conn)
         questions, splits = _questions(parsed_dir, spec.max_chars, with_test)
-        rows = run_retrieval(conn, questions, lambda t: ollama.embed(spec.embed_model, t))
+        rows = run_retrieval(conn, questions, lambda t: ollama.embed(spec.embed_model, t), mode)
     settings = {
         "embedding": spec.embed_model,
         "chunks": f"{spec.strategy} {spec.max_chars}",
-        "search": "exact cosine",
+        "search": _search_label(mode, spec.question_set),
     }
     report = retrieval_report(name, rows, settings, splits)
     print(report.split("## Dev by question type")[0])
     _write(f"retrieval-{name}", report, rows)
 
 
-def eval_answers(parsed_dir: Path, name: str, with_test: bool, limit: int | None) -> None:
+def _search_label(mode: Mode, question_set: str) -> str:
+    if mode == "text":
+        return "text, exact cosine"
+    return f"{mode}, question set {question_set}, exact cosine"
+
+
+def eval_answers(
+    parsed_dir: Path, name: str, with_test: bool, limit: int | None, mode: Mode
+) -> None:
     # 512 output tokens take ~40 s locally; a call this slow is stuck, not thinking.
     ollama, model = Ollama(timeout=180), get_settings().chat_model
 
@@ -72,12 +81,19 @@ def eval_answers(parsed_dir: Path, name: str, with_test: bool, limit: int | None
         questions, splits = _questions(parsed_dir, spec.max_chars, with_test)
         questions = questions[:limit] if limit else questions
         rows = run_answers(
-            conn, questions, lambda t: ollama.embed(spec.embed_model, t), ollama, model, progress
+            conn,
+            questions,
+            lambda t: ollama.embed(spec.embed_model, t),
+            ollama,
+            model,
+            mode,
+            progress,
         )
     print()
     settings = {
         "embedding": spec.embed_model,
         "chunks": f"{spec.strategy} {spec.max_chars}",
+        "search": _search_label(mode, spec.question_set),
         "context": f"top {CONTEXT_K}",
         "answer model": model,
         "prompt": PROMPT_VERSION,

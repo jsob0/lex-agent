@@ -6,6 +6,8 @@ PARSED_DIR = Path("data/parsed")
 
 
 def main() -> None:
+    from lex_agent.rag.search import DEFAULT_MODE, MODES
+
     parser = argparse.ArgumentParser(prog="lex-agent")
     sub = parser.add_subparsers(dest="command", required=True)
     fetch = sub.add_parser("fetch", help="fetch the acts from the ELI API into data/raw/")
@@ -24,23 +26,30 @@ def main() -> None:
     ask.add_argument("question")
     ask.add_argument("-k", type=int, default=5)
     ev = sub.add_parser("eval", help="retrieval eval on eval/dataset.jsonl (dev split)")
-    ev.add_argument("--name", default="baseline", help="report name in eval/results/")
+    ev.add_argument("--name", help="report name in eval/results/ (default: the search mode)")
     ev.add_argument("--test", action="store_true", help="also evaluate the test split")
     ea = sub.add_parser("eval-answers", help="answer eval: citations of the chat model")
-    ea.add_argument("--name", default="baseline")
+    ea.add_argument("--name", help="report name in eval/results/ (default: the search mode)")
     ea.add_argument("--test", action="store_true")
     ea.add_argument("--limit", type=int, help="only the first N questions (quick check)")
+    for p in (search, ask, ev, ea):
+        p.add_argument(
+            "--search",
+            choices=MODES,
+            default=DEFAULT_MODE,
+            help="rank by chunk text, by generated questions, or fuse both (default: %(default)s)",
+        )
     args = parser.parse_args()
 
     if args.command == "eval":
         from lex_agent.eval.cli import eval_retrieval
 
-        eval_retrieval(PARSED_DIR, args.name, args.test)
+        eval_retrieval(PARSED_DIR, args.name or args.search, args.test, args.search)
 
     if args.command == "eval-answers":
         from lex_agent.eval.cli import eval_answers
 
-        eval_answers(PARSED_DIR, args.name, args.test, args.limit)
+        eval_answers(PARSED_DIR, args.name or args.search, args.test, args.limit, args.search)
 
     if args.command == "index":
         from lex_agent.rag.cli import index
@@ -50,7 +59,8 @@ def main() -> None:
     if args.command in ("search", "ask"):
         from lex_agent.rag.cli import ask_question, search_question
 
-        (search_question if args.command == "search" else ask_question)(args.question, args.k)
+        run = search_question if args.command == "search" else ask_question
+        run(args.question, args.k, args.search)
 
     if args.command == "chunk":
         from lex_agent.acts import ACTS

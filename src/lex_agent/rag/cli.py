@@ -8,16 +8,17 @@ from lex_agent.chunk import DEFAULT_MAX_CHARS, chunk_act
 from lex_agent.config import get_settings
 from lex_agent.db import connect, migrate
 from lex_agent.db.chunks import IndexSpec, index_chunks, index_problems
+from lex_agent.doc2query import DEFAULT_SET, load_questions
 from lex_agent.llm.ollama import Ollama
 from lex_agent.parse import read_jsonl
 from lex_agent.rag.answer import DISCLAIMER, answer
-from lex_agent.rag.search import Hit, search_vector
+from lex_agent.rag.search import Hit, Mode, search_vector
 
 STRATEGY = "split"
 
 
 def _spec() -> IndexSpec:
-    return IndexSpec(get_settings().embed_model, STRATEGY, DEFAULT_MAX_CHARS)
+    return IndexSpec(get_settings().embed_model, STRATEGY, DEFAULT_MAX_CHARS, DEFAULT_SET)
 
 
 def index(parsed_dir: Path) -> None:
@@ -35,9 +36,18 @@ def index(parsed_dir: Path) -> None:
             chunks = chunk_act(
                 read_jsonl(parsed_dir / f"{act.slug}.jsonl"), STRATEGY, spec.max_chars
             )
+            qs = load_questions(chunks, spec.question_set)
             print(f"{act.slug:4} embedding {len(chunks)} chunks with {spec.embed_model}")
-            count = index_chunks(conn, act.slug, chunks, embed, spec, progress=progress)
-            print(f"\r{act.slug:4} {count:6} chunks indexed")
+            n_chunks, n_questions = index_chunks(
+                conn, act.slug, chunks, embed, spec, qs.questions, progress=progress
+            )
+            print(f"\r{act.slug:4} {n_chunks:6} chunks, {n_questions:6} questions indexed")
+            missing = qs.missing(chunks)
+            if missing:
+                print(
+                    f"     {len(missing)} chunks without questions ({len(qs.stale)} changed since"
+                    f" generation), they rank by text only: {', '.join(missing[:5])}"
+                )
 
 
 def require_index(conn) -> IndexSpec:
@@ -49,21 +59,21 @@ def require_index(conn) -> IndexSpec:
     return spec
 
 
-def _retrieve(question: str, k: int) -> list[Hit]:
+def _retrieve(question: str, k: int, mode: Mode) -> list[Hit]:
     with connect() as conn:
         spec = require_index(conn)
         vector = Ollama().embed(spec.embed_model, [question])[0]
-        return search_vector(conn, vector, k)
+        return search_vector(conn, vector, k, mode)
 
 
-def search_question(question: str, k: int) -> None:
-    for rank, hit in enumerate(_retrieve(question, k), start=1):
+def search_question(question: str, k: int, mode: Mode) -> None:
+    for rank, hit in enumerate(_retrieve(question, k, mode), start=1):
         first_line = hit.body.split("\n", 1)[0]
         print(f"{rank:2}. {hit.score:.3f}  {hit.citation}\n    {first_line[:110]}")
 
 
-def ask_question(question: str, k: int) -> None:
-    hits = _retrieve(question, k)
+def ask_question(question: str, k: int, mode: Mode) -> None:
+    hits = _retrieve(question, k, mode)
     model = get_settings().chat_model
     result = answer(question, hits, Ollama(), model)
     print(result.text)
