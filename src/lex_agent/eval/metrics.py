@@ -104,6 +104,35 @@ def answer_metrics(rows: list[AnswerRow]) -> dict[str, float]:
     return out
 
 
+@dataclass(frozen=True)
+class GuardRow:
+    question: Question
+    score: float  # top-1 similarity
+    accepted: bool
+    stage: str  # "score" or "check" (model call)
+    seconds: float
+
+
+def guard_metrics(rows: list[GuardRow]) -> dict[str, float]:
+    """Both error directions of the scope guard and how often it needs the model."""
+    inside = [r for r in rows if r.question.in_scope]
+    outside = [r for r in rows if not r.question.in_scope]
+    checked = [r for r in rows if r.stage == "check"]
+    out: dict[str, float] = {
+        "n": len(inside),
+        "n_out_of_scope": len(outside),
+        "model_calls": len(checked),
+    }
+    if inside:
+        out["refused_in_scope"] = mean(not r.accepted for r in inside)
+    if outside:
+        out["refused_by_score"] = mean(not r.accepted and r.stage == "score" for r in outside)
+        out["refused_out_of_scope"] = mean(not r.accepted for r in outside)
+    if checked:
+        out["avg_seconds"] = mean(r.seconds for r in checked)
+    return out
+
+
 def by_group(
     rows: list, key: Callable[[Question], str], metric: Callable[[list], dict]
 ) -> dict[str, dict]:

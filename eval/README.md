@@ -1,6 +1,6 @@
 # Eval set
 
-`dataset.jsonl` — 108 questions about Polish law with the provisions that answer them. It measures retrieval (is the right provision found?) and the answer step (is it cited?).
+`dataset.jsonl` — 138 questions about Polish law with the provisions that answer them. It measures retrieval (is the right provision found?) and the answer step (is it cited?).
 
 ## Format
 
@@ -15,13 +15,14 @@ One JSON object per line:
 | `act` | act of the expected provisions (`kp`, `kc`, `upk`), `none` when out of scope |
 | `split` | `dev` or `test` |
 
-Counts: 102 in scope (kp 50, kc 36, upk 16 — roughly by how often people ask) and 6 out of scope (drunk driving, founding a company, inheritance tax, divorce, unemployment benefit, reporting a theft); 38 fact, 56 rule, 8 definition.
+Counts: 102 in scope (kp 50, kc 36, upk 16 — roughly by how often people ask) and 36 out of scope (24 dev, 12 test): tax, social security, family, criminal and administrative law, two non-legal questions, and near misses that share vocabulary with the acts (amount of the minimum wage, collective redundancies, a cancelled package holiday); 38 fact, 56 rule, 8 definition.
 
 ## How it was made
 
 1. Questions and expected provisions were drafted with an LLM while reading the statutes, then every expected id was checked against the parsed text.
-2. All questions were rewritten by hand into colloquial Polish ("dyscyplinarka", "L4", "zakupy z neta", typos and all). The formal first draft scored noticeably higher (dev MRR ~0.05 better), so the colloquial set is the main one: real users do not write like statutes.
+2. Questions q001–q108 were rewritten by hand into colloquial Polish ("dyscyplinarka", "L4", "zakupy z neta", typos and all). The formal first draft scored noticeably higher (dev MRR ~0.05 better), so the colloquial set is the main one: real users do not write like statutes.
 3. Split: within each act every third question is `test`, the rest `dev` (69 / 33 in scope).
+4. Out-of-scope questions q109–q138 were added later, drafted with an LLM in the same colloquial style and not rewritten by hand; that no act answers them was judged by the LLM, with a keyword search for the near misses.
 
 Known limits: one annotator; most questions have a single expected provision even where the law spreads the answer over several (e.g. limitation periods in kc art. 117–125), which understates some results; the set is small — on `test` one question is 3 percentage points.
 
@@ -34,6 +35,7 @@ Known limits: one annotator; most questions have a single expected provision eve
 ## Commands
 
 - `make eval` — retrieval on `dev`: recall@1/5/10, MRR, context size, by type and act, out-of-scope score separation, list of misses. Seconds.
+- `make eval-guard` — the scope guard on `dev`: false refusals and out-of-scope refusals. About a minute (the model is called only for uncertain scores).
 - `make eval-answers` — the answer model on `dev` (top 5 chunks as context): citation correctness, validity, refusals. Minutes (one local LLM call per question).
 - `uv run lex-agent eval [--search text|questions|rrf] [--name <name>] [--test]` — the same for another search mode or report name (default: `questions`).
 

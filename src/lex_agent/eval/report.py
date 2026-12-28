@@ -6,16 +6,18 @@ from datetime import date
 
 from lex_agent.eval.metrics import (
     AnswerRow,
+    GuardRow,
     RetrievalRow,
     answer_metrics,
     by_group,
+    guard_metrics,
     retrieval_metrics,
     score_separation,
 )
 
 
 def _fmt(value: float, key: str) -> str:
-    if key in ("n", "n_out_of_scope"):
+    if key in ("n", "n_out_of_scope", "model_calls"):
         return str(int(value))
     if key in ("context_chars",):
         return f"{value:.0f}"
@@ -114,6 +116,41 @@ def answers_report(
         lines.append(
             f"| {r.question.id} | {r.retrieval_rank or 'no'} | {'yes' if r.refused else ''} |"
             f" {r.n_cited} | {len(r.problems)} | {r.question.question} |"
+        )
+    return "\n".join(lines) + "\n"
+
+
+def guard_report(
+    name: str, rows: list[GuardRow], settings: dict[str, str], splits: list[str]
+) -> str:
+    keys = [
+        "n",
+        "n_out_of_scope",
+        "refused_in_scope",
+        "refused_by_score",
+        "refused_out_of_scope",
+        "model_calls",
+        "avg_seconds",
+    ]
+    lines = _header(f"Scope guard eval: {name}", settings, splits)
+    lines += [
+        "- refused_in_scope: false refusals",
+        "- refused_by_score / refused_out_of_scope: out-of-scope questions refused by the score"
+        " alone / by the whole guard",
+        "- model_calls, avg_seconds: questions that needed the model check, and its cost",
+        "",
+        "## By split",
+        "",
+    ]
+    lines += _table(by_group(rows, lambda q: q.split, guard_metrics), keys, "split")
+    errors = [r for r in rows if r.accepted != r.question.in_scope]
+    lines += ["", f"## Errors: {len(errors)}", ""]
+    lines += ["| id | split | error | score | decided by | question |", "|---|---|---|---|---|---|"]
+    for r in errors:
+        kind = "answered out of scope" if r.accepted else "refused in scope"
+        lines.append(
+            f"| {r.question.id} | {r.question.split} | {kind} | {r.score:.3f} | {r.stage} |"
+            f" {r.question.question} |"
         )
     return "\n".join(lines) + "\n"
 

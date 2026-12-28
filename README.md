@@ -46,4 +46,5 @@ Without a native Ollama: `docker compose --profile ollama up -d`.
 - [ ] Hybrid search: BM25 with Polish lemmatization + vectors + reranker
 - [ ] Agent with `search_law`, `get_article`, `follow_reference` tools; agent vs RAG evaluation
 - [ ] MCP server
-- [ ] Observability and guardrails (out-of-scope refusal, disclaimer, prompt injection tests)
+- [x] Out-of-scope refusal and disclaimer
+- [ ] Observability, prompt injection tests

@@ -10,11 +10,13 @@ from lex_agent.eval.metrics import (
     CONTEXT_K,
     K_VALUES,
     AnswerRow,
+    GuardRow,
     RetrievalRow,
     first_hit,
     retrieval_row,
 )
-from lex_agent.rag.answer import ChatModel, answer
+from lex_agent.rag.answer import ChatModel
+from lex_agent.rag.guard import check_scope, guarded_answer
 from lex_agent.rag.search import Hit, Mode, search_vector
 
 Embed = Callable[[list[str]], list[list[float]]]
@@ -44,6 +46,25 @@ def run_retrieval(
     return [retrieval_row(q, h) for q, h in zip(questions, hits, strict=True)]
 
 
+def run_guard(
+    conn: psycopg.Connection,
+    questions: list[Question],
+    embed: Embed,
+    llm: ChatModel,
+    model: str,
+    progress: Progress | None = None,
+) -> list[GuardRow]:
+    """The scope guard alone, without generating answers."""
+    rows = []
+    all_hits = retrieve_all(conn, questions, embed, CONTEXT_K, "questions")
+    for i, (q, hits) in enumerate(zip(questions, all_hits, strict=True), start=1):
+        v = check_scope(q.question, hits, llm, model)
+        rows.append(GuardRow(q, hits[0].score, v.accepted, v.stage, v.seconds))
+        if progress:
+            progress(i, len(questions))
+    return rows
+
+
 def run_answers(
     conn: psycopg.Connection,
     questions: list[Question],
@@ -58,7 +79,7 @@ def run_answers(
     for i, (q, hits) in enumerate(zip(questions, all_hits, strict=True), start=1):
         wanted = set(q.expected)
         try:
-            result = answer(q.question, hits, llm, model)
+            result = guarded_answer(q.question, hits, llm, model, mode)
         except httpx.HTTPError as e:  # one stuck call must not lose the whole run
             rows.append(_failed(q, hits, f"model call failed: {e!r}"))
         else:

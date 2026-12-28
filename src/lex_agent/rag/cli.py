@@ -11,7 +11,8 @@ from lex_agent.db.chunks import IndexSpec, index_chunks, index_problems
 from lex_agent.doc2query import DEFAULT_SET, load_questions
 from lex_agent.llm.ollama import Ollama
 from lex_agent.parse import read_jsonl
-from lex_agent.rag.answer import DISCLAIMER, answer
+from lex_agent.rag.answer import DISCLAIMER
+from lex_agent.rag.guard import guarded_answer
 from lex_agent.rag.search import Hit, Mode, search_vector
 
 STRATEGY = "split"
@@ -75,7 +76,7 @@ def search_question(question: str, k: int, mode: Mode) -> None:
 def ask_question(question: str, k: int, mode: Mode) -> None:
     hits = _retrieve(question, k, mode)
     model = get_settings().chat_model
-    result = answer(question, hits, Ollama(), model)
+    result = guarded_answer(question, hits, Ollama(), model, mode)
     print(result.text)
     if result.cited_sources:
         print("\nŹródła:")

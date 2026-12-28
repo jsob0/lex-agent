@@ -32,6 +32,9 @@ def main() -> None:
     ea.add_argument("--name", help="report name in eval/results/ (default: the search mode)")
     ea.add_argument("--test", action="store_true")
     ea.add_argument("--limit", type=int, help="only the first N questions (quick check)")
+    eg = sub.add_parser("eval-guard", help="scope guard eval: refusals in and out of scope")
+    eg.add_argument("--name", default="score-check", help="report name in eval/results/")
+    eg.add_argument("--test", action="store_true")
     for p in (search, ask, ev, ea):
         p.add_argument(
             "--search",
@@ -45,6 +48,11 @@ def main() -> None:
         from lex_agent.eval.cli import eval_retrieval
 
         eval_retrieval(PARSED_DIR, args.name or args.search, args.test, args.search)
+
+    if args.command == "eval-guard":
+        from lex_agent.eval.cli import eval_guard
+
+        eval_guard(PARSED_DIR, args.name, args.test)
 
     if args.command == "eval-answers":
         from lex_agent.eval.cli import eval_answers

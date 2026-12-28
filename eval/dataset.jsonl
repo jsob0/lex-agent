@@ -106,3 +106,33 @@
 {"id": "q106", "question": "chcę się rozwieść od czego zacząć?", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
 {"id": "q107", "question": "ile teraz dostaje się na bezrobociu", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
 {"id": "q108", "question": "Ukradli mi rower, jak mam to zgłosić na policji?", "expected": [], "type": "out_of_scope", "act": "none", "split": "test"}
+{"id": "q109", "question": "ile wynosi teraz najniższa krajowa", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
+{"id": "q110", "question": "jaka jest minimalna stawka za godzinę na zleceniu", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
+{"id": "q111", "question": "ile lat trzeba mieć żeby przejść na emeryturę", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
+{"id": "q112", "question": "jak się wypisać z ppk", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
+{"id": "q113", "question": "ile wynosi dieta za dzień w delegacji", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
+{"id": "q114", "question": "ile się płaci zusu na własnej działalności", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
+{"id": "q115", "question": "ile alimentów na jedno dziecko", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
+{"id": "q116", "question": "jak odebrać ojcu prawa rodzicielskie", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
+{"id": "q117", "question": "biuro podróży odwołało mi wycieczkę, co mi się należy", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
+{"id": "q118", "question": "samolot spóźnił się 5 godzin, dostanę jakąś kasę?", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
+{"id": "q119", "question": "jak ogłosić upadłość konsumencką", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
+{"id": "q120", "question": "jak zwołać zebranie wspólnoty mieszkaniowej", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
+{"id": "q121", "question": "ile punktów karnych za przekroczenie prędkości o 30 km/h", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
+{"id": "q122", "question": "co grozi za posiadanie marihuany", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
+{"id": "q123", "question": "jak dostać 800 plus na dziecko", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
+{"id": "q124", "question": "czy na postawienie garażu trzeba mieć pozwolenie na budowę", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
+{"id": "q125", "question": "jak zastrzec pesel", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
+{"id": "q126", "question": "ile kosztuje założenie sprawy w sądzie", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
+{"id": "q127", "question": "jaka będzie jutro pogoda we wrocławiu", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
+{"id": "q128", "question": "czy musze płacić podatek jak sprzedam mieszkanie po 3 latach", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
+{"id": "q129", "question": "ile odprawy przy zwolnieniach grupowych", "expected": [], "type": "out_of_scope", "act": "none", "split": "test"}
+{"id": "q130", "question": "ile wynosi zasiłek pogrzebowy", "expected": [], "type": "out_of_scope", "act": "none", "split": "test"}
+{"id": "q131", "question": "jak dostać rentę z zus-u", "expected": [], "type": "out_of_scope", "act": "none", "split": "test"}
+{"id": "q132", "question": "jak ustalić ojcostwo dziecka", "expected": [], "type": "out_of_scope", "act": "none", "split": "test"}
+{"id": "q133", "question": "dostałem mandat z fotoradaru, jak się odwołać", "expected": [], "type": "out_of_scope", "act": "none", "split": "test"}
+{"id": "q134", "question": "jak przedłużyć kartę pobytu w polsce", "expected": [], "type": "out_of_scope", "act": "none", "split": "test"}
+{"id": "q135", "question": "jakie dokumenty do paszportu dla dziecka", "expected": [], "type": "out_of_scope", "act": "none", "split": "test"}
+{"id": "q136", "question": "czy internet można odliczyć od podatku", "expected": [], "type": "out_of_scope", "act": "none", "split": "test"}
+{"id": "q137", "question": "do kiedy trzeba zarejestrować kupiony samochód", "expected": [], "type": "out_of_scope", "act": "none", "split": "test"}
+{"id": "q138", "question": "przepis na sernik bez spodu", "expected": [], "type": "out_of_scope", "act": "none", "split": "test"}

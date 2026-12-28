@@ -20,5 +20,5 @@ RAG assistant/agent for Polish law (Labour Code, Civil Code, Consumer Rights Act
 - Changes in `db/init/` apply only to a fresh volume (`docker compose down -v`).
 
 ## Commands
-- `make up | fetch | extract | parse | load | chunk | index | eval | eval-answers | smoke | test | lint` — see `Makefile`.
+- `make up | fetch | extract | parse | load | chunk | index | eval | eval-guard | eval-answers | smoke | test | lint` — see `Makefile`.
 - `uv run lex-agent search "…"` (top chunks) and `uv run lex-agent ask "…"` (answer with citations); both need `make index`.

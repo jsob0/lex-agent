@@ -1,4 +1,4 @@
-"""CLI commands `eval` (retrieval) and `eval-answers` (answer step)."""
+"""CLI commands `eval` (retrieval), `eval-guard` (scope guard), `eval-answers` (answer step)."""
 
 import sys
 from pathlib import Path
@@ -9,12 +9,13 @@ from lex_agent.config import get_settings
 from lex_agent.db import connect
 from lex_agent.eval.dataset import Question, load_dataset, validate
 from lex_agent.eval.metrics import CONTEXT_K
-from lex_agent.eval.report import answers_report, retrieval_report, rows_json
-from lex_agent.eval.run import run_answers, run_retrieval
+from lex_agent.eval.report import answers_report, guard_report, retrieval_report, rows_json
+from lex_agent.eval.run import run_answers, run_guard, run_retrieval
 from lex_agent.llm.ollama import Ollama
 from lex_agent.parse import read_jsonl
 from lex_agent.rag.answer import PROMPT_VERSION
 from lex_agent.rag.cli import STRATEGY, require_index
+from lex_agent.rag.guard import ACCEPT_FROM, REJECT_BELOW
 from lex_agent.rag.search import Mode
 
 DATASET = Path("eval/dataset.jsonl")
@@ -61,6 +62,35 @@ def eval_retrieval(parsed_dir: Path, name: str, with_test: bool, mode: Mode) -> 
     _write(f"retrieval-{name}", report, rows)
 
 
+def _progress(done: int, total: int) -> None:
+    print(f"\r  {done}/{total}", end="", flush=True)
+
+
+def eval_guard(parsed_dir: Path, name: str, with_test: bool) -> None:
+    ollama, model = Ollama(timeout=180), get_settings().chat_model
+    with connect() as conn:
+        spec = require_index(conn)
+        questions, splits = _questions(parsed_dir, spec.max_chars, with_test)
+        rows = run_guard(
+            conn,
+            questions,
+            lambda t: ollama.embed(spec.embed_model, t),
+            ollama,
+            model,
+            _progress,
+        )
+    print()
+    settings = {
+        "embedding": spec.embed_model,
+        "search": _search_label("questions", spec.question_set),
+        "bounds": f"refuse below {REJECT_BELOW:.2f}, accept from {ACCEPT_FROM:.2f}",
+        "check model": model,
+    }
+    report = guard_report(name, rows, settings, splits)
+    print(report)
+    _write(f"guard-{name}", report, rows)
+
+
 def _search_label(mode: Mode, question_set: str) -> str:
     if mode == "text":
         return "text, exact cosine"
@@ -73,9 +103,6 @@ def eval_answers(
     # 512 output tokens take ~40 s locally; a call this slow is stuck, not thinking.
     ollama, model = Ollama(timeout=180), get_settings().chat_model
 
-    def progress(done: int, total: int) -> None:
-        print(f"\r  {done}/{total}", end="", flush=True)
-
     with connect() as conn:
         spec = require_index(conn)
         questions, splits = _questions(parsed_dir, spec.max_chars, with_test)
@@ -87,7 +114,7 @@ def eval_answers(
             ollama,
             model,
             mode,
-            progress,
+            _progress,
         )
     print()
     settings = {
@@ -97,6 +124,7 @@ def eval_answers(
         "context": f"top {CONTEXT_K}",
         "answer model": model,
         "prompt": PROMPT_VERSION,
+        "scope guard": "on" if mode == "questions" else "off",
         "questions": str(len(questions)) + (f" (first {limit})" if limit else ""),
     }
     report = answers_report(name, rows, settings, splits)

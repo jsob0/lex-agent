@@ -9,12 +9,14 @@ from lex_agent.chunk import DEFAULT_MAX_CHARS, chunk_act
 from lex_agent.eval.dataset import Question, load_dataset, validate
 from lex_agent.eval.metrics import (
     AnswerRow,
+    GuardRow,
     answer_metrics,
     first_hit,
+    guard_metrics,
     retrieval_metrics,
     retrieval_row,
 )
-from lex_agent.eval.report import answers_report, retrieval_report
+from lex_agent.eval.report import answers_report, guard_report, retrieval_report
 from lex_agent.parse import read_jsonl
 from lex_agent.rag.search import Hit
 
@@ -41,7 +43,7 @@ def test_dataset_is_valid_against_the_corpus():
         for pid in c.provision_ids
     }
     assert validate(questions, indexed) == []
-    assert len(questions) == 108
+    assert len(questions) == 138
 
 
 def test_validate_reports_problems():
@@ -93,3 +95,16 @@ def test_answer_metrics_separate_retrieval_and_answer_step():
     assert m["refused_in_scope"] == pytest.approx(1 / 3)
     assert m["refused_out_of_scope"] == 1.0
     assert "without the expected citation: 2" in answers_report("t", rows, {}, ["dev"])
+
+
+def test_guard_metrics_count_both_error_directions():
+    rows = [
+        GuardRow(q("a"), 0.9, True, "score", 0.0),
+        GuardRow(q("b"), 0.75, False, "check", 4.0),  # false refusal
+        GuardRow(q("c", ()), 0.5, False, "score", 0.0),
+        GuardRow(q("d", ()), 0.75, True, "check", 6.0),  # let through
+    ]
+    m = guard_metrics(rows)
+    assert (m["refused_in_scope"], m["refused_by_score"], m["refused_out_of_scope"]) == (0.5,) * 3
+    assert m["model_calls"] == 2 and m["avg_seconds"] == 5.0
+    assert "## Errors: 2" in guard_report("t", rows, {}, ["dev"])
