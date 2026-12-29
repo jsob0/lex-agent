@@ -27,6 +27,7 @@ from lex_agent.rag.guard import ACCEPT_FROM, REJECT_BELOW
 from lex_agent.rag.search import Mode
 
 DATASET = Path("eval/dataset.jsonl")
+SETS = {"everyday": DATASET, "legal": Path("eval/legal.jsonl")}
 MULTI_DATASET = Path("eval/multi.jsonl")
 RESULTS = Path("eval/results")
 
@@ -55,16 +56,19 @@ def _write(stem: str, report: str, rows: list) -> None:
     print(f"-> {RESULTS / stem}.md")
 
 
-def eval_retrieval(parsed_dir: Path, name: str, with_test: bool, mode: Mode) -> None:
+def eval_retrieval(
+    parsed_dir: Path, name: str, with_test: bool, mode: Mode, question_set: str = "everyday"
+) -> None:
     ollama = Ollama()
     with connect() as conn:
         spec = require_index(conn)
-        questions, splits = _questions(parsed_dir, spec.max_chars, with_test)
+        questions, splits = _questions(parsed_dir, spec.max_chars, with_test, SETS[question_set])
         rows = run_retrieval(conn, questions, lambda t: ollama.embed(spec.embed_model, t), mode)
     settings = {
         "embedding": spec.embed_model,
         "chunks": f"{spec.strategy} {spec.max_chars}",
         "search": _search_label(mode, spec.question_set),
+        "questions": question_set,
     }
     report = retrieval_report(name, rows, settings, splits)
     print(report.split("## Dev by question type")[0])

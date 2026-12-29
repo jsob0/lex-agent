@@ -26,6 +26,22 @@ An LLM wrote 5 colloquial questions per chunk (1826 chunks, same prompt for ever
 
 Remaining errors: sale and withdrawal exist in both the Civil Code and the Consumer Rights Act, and generated questions blur which one applies; neighbouring provisions on one topic compete; 5 questions cannot cover a long enumeration.
 
+## Legal terms need the statute text
+
+Added 2026-12-29. An LLM client of the MCP server searched for "roszczenia pracownika przy niezgodnym z prawem rozwiązaniu umowy o pracę bez wypowiedzenia" and missed art. 56 of the Labour Code (rank 48). The index of lay questions had made search good for laypeople only. Recall@5, dev / test, on the everyday questions and on the same questions in legal terms (`eval/legal.jsonl`):
+
+| Ranking | Everyday | Legal terms |
+| --- | --- | --- |
+| statute text | 0.79 / 0.79 | 0.97 / 0.97 |
+| generated questions | 0.94 / 0.85 | 0.73 / 0.76 |
+| rank fusion | 0.93 / 0.85 | 0.94 / 0.94 |
+| both in turns (`mixed`) | 0.93 / 0.91 | 0.97 / 0.97 |
+
+- The terms matter, not the register: a polite rewrite without legal terms, by another model, behaved like the everyday set (0.96 / 0.82 with generated questions).
+- The MCP server uses `mixed`. `ask` and the agent keep the generated questions, because their users are laypeople and Bielik handles extra provisions badly.
+- Legal terms also lower the similarity to lay questions: the guard's 0.70 bound alone would call 14 of 103 covered queries out of scope. The server says "likely not covered" only if the best similarity to the statute text is below 0.55 too: no false alarms on either set, but only 24 of 36 out-of-scope queries in legal terms are flagged (29 everyday); the rest are "uncertain".
+- **Limits.** The legal-term set was written by an LLM that knows the statutes, so it flatters the text ranking. The 0.55 bound was chosen with both splits visible. An everyday question both rankings place low (q139) is still missed.
+
 ## Scope guard
 
 Bielik answered all 4 out-of-scope dev questions from its own knowledge, with real-looking source numbers attached. The JSON schema enforces the form of a citation, not its truth.

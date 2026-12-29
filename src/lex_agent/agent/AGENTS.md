@@ -5,7 +5,7 @@ Answers questions that need several provisions at once: splits the question, ans
 ## Structure
 - `__init__.py` — `run_agent()` (search → scope guard → plan → answer per part → `merge()`), limits.
 - `plan.py` — `plan()`: splits a question into 1–4 self-contained search questions.
-- `tools.py` — `Tools`: `search_law` (chunks) and `get_article` (whole article, status, references); the agent uses only the first, the MCP server both.
+- `tools.py` — `Tools`: `search_law` (used by the agent), `search_mixed` and `get_article` (whole article, status, references; both used by the MCP server).
 
 ## Contracts
 - `merge()` deduplicates sources by chunk id and renumbers the `[n]` markers of every part to the joint list. A refused part stays visible as "part: no answer"; the whole answer is a refusal only if every part is.

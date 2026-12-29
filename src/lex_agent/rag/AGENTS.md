@@ -3,11 +3,11 @@
 One-shot retrieval-augmented answering: the baseline that later retrieval changes and the agent are measured against.
 
 ## Structure
-- `search.py` — `Hit`, `search_vector(conn, vector, k, mode)`: exact top-k over `chunks`; `mode` ranks by chunk text, by the best doc2query question (default) or by rank fusion of both.
+- `search.py` — `Hit`, `search_vector(conn, vector, k, mode)`: exact top-k over `chunks`; `mode` ranks by chunk text, by the best doc2query question (default), by both in turns (`mixed`, `search_mixed()`) or by their rank fusion.
 - `answer.py` — prompt (`SYSTEM_PROMPT`, few-shot examples, `PROMPT_VERSION`), reply schema (`answer_schema()`) and `render()` of the JSON reply into text with `[n]` markers, `answer(question, hits, llm, model)` → `Answer`.
 - `guard.py` — scope guard: `check_scope(question, hits, llm, model)` → `Verdict` (similarity bounds, one short model call in between), `guarded_answer()` = guard + `answer()`.
 - `citations.py` — `cited()` and `check_citations()`: source markers `[n]` in answers; `unsourced_articles()`: articles named in the text but absent from the sources; `figures()`: numbers attributed to a source that does not contain them (used by evals).
-- `cli.py` — `index`, `search`, `ask`, `agent` commands (`--search text|questions|rrf`): wiring of settings, database and Ollama, printing.
+- `cli.py` — `index`, `search`, `ask`, `agent` commands (`--search text|questions|mixed|rrf`): wiring of settings, database and Ollama, printing.
 
 ## Contracts
 - The model sees numbered blocks `[1] <header>\n<body>` and cites them as `[n]`; code maps markers to `Hit.citation`. Markers are validated (in range, at least one, every paragraph cited) and problems are reported, never fixed silently.

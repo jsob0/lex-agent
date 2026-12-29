@@ -24,15 +24,18 @@ from lex_agent.llm.ollama import Ollama
 from lex_agent.rag.cli import index_spec
 from lex_agent.rag.guard import ACCEPT_FROM, REJECT_BELOW
 
+# Best similarity to a chunk text (bge-m3) below which no act covers the query, provided the
+# generated questions do not match either: legal terms score low on the questions alone.
+TEXT_REJECT_BELOW = 0.55
+
 ActSlug = Literal["kp", "kc", "upk"]
 Scope = Literal["likely_covered", "uncertain", "likely_not_covered"]
 OpenTools = Callable[[], AbstractContextManager[Tools]]
 
 INSTRUCTIONS = f"""\
 Polish law: {", ".join(f"{a.name_en} ({a.slug})" for a in ACTS)}. No other acts are available.
-Search in everyday Polish, the way a layperson would ask ("szef mnie zwolnił, czego mogę żądać"),
-not in legal terms: the index is made of such questions. One legal issue per query; split a
-question that asks several things and rephrase when the results miss the point.
+Search in Polish, one legal issue per query; split a question that asks several things and
+rephrase when the results miss the point.
 Base every statement on the returned provisions and cite them exactly as in `citation`.
 If `scope` is "likely_not_covered", say these acts do not answer the question.
 The text is an unofficial consolidated version. Tell the user it is not legal advice."""
@@ -41,7 +44,6 @@ The text is an unofficial consolidated version. Tell the user it is not legal ad
 class FoundProvision(BaseModel):
     citation: str
     text: str
-    score: float = Field(description="Similarity to the query, 0-1")
 
 
 class SearchResult(BaseModel):
@@ -64,11 +66,11 @@ class ArticleOut(BaseModel):
     )
 
 
-def scope_of(score: float) -> Scope:
-    """The scope guard's bounds, without its model call for the scores in between."""
-    if score < REJECT_BELOW:
+def scope_of(question_score: float, text_score: float) -> Scope:
+    """Like the scope guard, but it needs both scores to be low and calls no model."""
+    if question_score < REJECT_BELOW and text_score < TEXT_REJECT_BELOW:
         return "likely_not_covered"
-    return "likely_covered" if score >= ACCEPT_FROM else "uncertain"
+    return "likely_covered" if question_score >= ACCEPT_FROM else "uncertain"
 
 
 @contextmanager
@@ -104,19 +106,16 @@ def build_server(tools: OpenTools = open_tools) -> MCPServer:
     def search_law(
         query: Annotated[
             str,
-            Field(min_length=3, max_length=500, description="A question in everyday Polish"),
+            Field(min_length=3, max_length=500, description="A question or a legal term in Polish"),
         ],
         limit: Annotated[int, Field(ge=1, le=10)] = 5,
     ) -> SearchResult:
-        """Find the provisions that answer a question, best first."""
+        """Find the provisions that may answer a question; read all of them."""
         with _reported(), tools() as t:
-            hits = t.search_law(query, limit)
+            found = t.search_mixed(query, limit)
         return SearchResult(
-            scope=scope_of(hits[0].score if hits else 0.0),
-            provisions=[
-                FoundProvision(citation=h.citation, text=h.body, score=round(h.score, 3))
-                for h in hits
-            ],
+            scope=scope_of(found.question_score, found.text_score),
+            provisions=[FoundProvision(citation=h.citation, text=h.body) for h in found.hits],
         )
 
     @server.tool(title="Get an article", annotations=read_only)

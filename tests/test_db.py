@@ -94,6 +94,10 @@ def test_index_search_and_staleness(conn):
     assert search_vector(conn, _one_hot(503), k=1, mode="questions")[0].id == chunks[3].id
     assert search_vector(conn, _one_hot(503), k=1, mode="text")[0].id != chunks[3].id
     # rrf: chunk 5 is first in both rankings, so it scores 1/61 + 1/61
+    mixed = search_vector(conn, _one_hot(503), k=2, mode="mixed")
+    assert [h.id for h in mixed] == [
+        search_vector(conn, _one_hot(503), k=1, mode=m)[0].id for m in ("questions", "text")
+    ]
     rrf = search_vector(conn, _one_hot(5), k=2, mode="rrf")
     assert rrf[0].id == chunks[5].id and abs(rrf[0].score - 2 / 61) < 1e-9
 

@@ -29,6 +29,12 @@ def main() -> None:
     ev = sub.add_parser("eval", help="retrieval eval on eval/dataset.jsonl (dev split)")
     ev.add_argument("--name", help="report name in eval/results/ (default: the search mode)")
     ev.add_argument("--test", action="store_true", help="also evaluate the test split")
+    ev.add_argument(
+        "--set",
+        choices=("everyday", "legal"),
+        default="everyday",
+        help="questions as laypeople ask them, or the same in legal terms",
+    )
     ea = sub.add_parser("eval-answers", help="answer eval: citations of the chat model")
     ea.add_argument("--name", help="report name in eval/results/ (default: the search mode)")
     ea.add_argument("--test", action="store_true")
@@ -48,14 +54,15 @@ def main() -> None:
             "--search",
             choices=MODES,
             default=DEFAULT_MODE,
-            help="rank by chunk text, by generated questions, or fuse both (default: %(default)s)",
+            help="rank by chunk text, generated questions, both in turns or fused (%(default)s)",
         )
     args = parser.parse_args()
 
     if args.command == "eval":
         from lex_agent.eval.cli import eval_retrieval
 
-        eval_retrieval(PARSED_DIR, args.name or args.search, args.test, args.search)
+        name = args.name or (args.search if args.set == "everyday" else f"{args.set}-{args.search}")
+        eval_retrieval(PARSED_DIR, name, args.test, args.search, args.set)
 
     if args.command == "eval-guard":
         from lex_agent.eval.cli import eval_guard

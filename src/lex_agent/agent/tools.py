@@ -8,7 +8,7 @@ import psycopg
 
 from lex_agent.acts import ACTS_BY_SLUG
 from lex_agent.parse.designation import SUPERSCRIPTS, to_ascii_number
-from lex_agent.rag.search import Hit, search_vector
+from lex_agent.rag.search import Hit, Mixed, search_mixed, search_vector
 
 EmbedOne = Callable[[str], list[float]]
 
@@ -39,6 +39,10 @@ class Tools:
 
     def search_law(self, query: str, k: int) -> list[Hit]:
         return search_vector(self._conn, self._embed(query), k, "questions")
+
+    def search_mixed(self, query: str, k: int) -> Mixed:
+        """For queries that may use legal terms, i.e. written by another model."""
+        return search_mixed(self._conn, self._embed(query), k)
 
     def get_article(self, act: str, number: str) -> Article | None:
         """A whole article; `number` as a model writes it: "36", "art. 47¹", "47^1"."""

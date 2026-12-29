@@ -44,6 +44,10 @@ def test_dataset_is_valid_against_the_corpus():
     }
     assert validate(questions, indexed) == []
     assert len(questions) == 139
+    legal = load_dataset(ROOT / "eval" / "legal.jsonl")
+    assert [(q.id[1:], q.expected, q.type, q.act, q.split) for q in legal] == [
+        (q.id[1:], q.expected, q.type, q.act, q.split) for q in questions
+    ]
     multi = load_dataset(ROOT / "eval" / "multi.jsonl")
     assert validate(multi, indexed) == []
     assert all(len(q.expected) > 1 for q in multi)

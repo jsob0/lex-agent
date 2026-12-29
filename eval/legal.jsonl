@@ -1,0 +1,139 @@
+{"id": "l001", "question": "wymiar urlopu wypoczynkowego pracownika z 12-letnim stażem pracy", "expected": ["kp/art-154/par-1"], "type": "fact", "act": "kp", "split": "dev"}
+{"id": "l002", "question": "okres wypowiedzenia umowy o pracę na czas nieokreślony przy 4-letnim zatrudnieniu", "expected": ["kp/art-36/par-1"], "type": "fact", "act": "kp", "split": "dev"}
+{"id": "l003", "question": "ochrona pracownicy w ciąży przed rozwiązaniem umowy o pracę", "expected": ["kp/art-177/par-1"], "type": "rule", "act": "kp", "split": "test"}
+{"id": "l004", "question": "wymiar urlopu macierzyńskiego przy urodzeniu dwojga dzieci", "expected": ["kp/art-180/par-1"], "type": "fact", "act": "kp", "split": "dev"}
+{"id": "l005", "question": "przyczyny rozwiązania umowy o pracę bez wypowiedzenia z winy pracownika", "expected": ["kp/art-52/par-1"], "type": "rule", "act": "kp", "split": "dev"}
+{"id": "l006", "question": "termin na rozwiązanie umowy o pracę bez wypowiedzenia z winy pracownika od uzyskania wiadomości przez pracodawcę", "expected": ["kp/art-52/par-2"], "type": "fact", "act": "kp", "split": "test"}
+{"id": "l007", "question": "maksymalna dobowa norma czasu pracy", "expected": ["kp/art-129/par-1"], "type": "fact", "act": "kp", "split": "dev"}
+{"id": "l008", "question": "wysokość dodatku za pracę w godzinach nadliczbowych w nocy, niedziele i święta", "expected": ["kp/art-151^1/par-1"], "type": "fact", "act": "kp", "split": "dev"}
+{"id": "l009", "question": "roczny limit godzin nadliczbowych pracownika", "expected": ["kp/art-151/par-3"], "type": "fact", "act": "kp", "split": "test"}
+{"id": "l010", "question": "minimalny dobowy odpoczynek pracownika", "expected": ["kp/art-132/par-1"], "type": "fact", "act": "kp", "split": "dev"}
+{"id": "l011", "question": "minimalny nieprzerwany odpoczynek tygodniowy pracownika", "expected": ["kp/art-133/par-1"], "type": "fact", "act": "kp", "split": "dev"}
+{"id": "l012", "question": "maksymalny łączny okres zatrudnienia na podstawie umów o pracę na czas określony", "expected": ["kp/art-25^1/par-1"], "type": "fact", "act": "kp", "split": "test"}
+{"id": "l013", "question": "maksymalny czas trwania umowy o pracę na okres próbny", "expected": ["kp/art-25/par-2", "kp/art-25/par-2^2"], "type": "fact", "act": "kp", "split": "dev"}
+{"id": "l014", "question": "termin wydania świadectwa pracy przez pracodawcę", "expected": ["kp/art-97/par-1"], "type": "rule", "act": "kp", "split": "dev"}
+{"id": "l015", "question": "definicja mobbingu w Kodeksie pracy", "expected": ["kp/art-94^3/par-2", "kp/art-94^3/par-3"], "type": "definition", "act": "kp", "split": "test"}
+{"id": "l016", "question": "termin wniesienia odwołania od wypowiedzenia umowy o pracę do sądu pracy", "expected": ["kp/art-264/par-1"], "type": "fact", "act": "kp", "split": "dev"}
+{"id": "l017", "question": "termin przedawnienia roszczenia o wynagrodzenie za pracę", "expected": ["kp/art-291/par-1"], "type": "fact", "act": "kp", "split": "dev"}
+{"id": "l018", "question": "liczba dni urlopu na żądanie w roku kalendarzowym", "expected": ["kp/art-167^2"], "type": "fact", "act": "kp", "split": "test"}
+{"id": "l019", "question": "ekwiwalent pieniężny za niewykorzystany urlop w razie ustania stosunku pracy", "expected": ["kp/art-171/par-1"], "type": "rule", "act": "kp", "split": "dev"}
+{"id": "l020", "question": "podział urlopu wypoczynkowego na części i minimalna długość jednej z nich", "expected": ["kp/art-162"], "type": "rule", "act": "kp", "split": "dev"}
+{"id": "l021", "question": "zwolnienie od pracy na opiekę nad dzieckiem, wymiar roczny", "expected": ["kp/art-188/par-1"], "type": "fact", "act": "kp", "split": "test"}
+{"id": "l022", "question": "maksymalny wymiar urlopu wychowawczego", "expected": ["kp/art-186/par-1"], "type": "fact", "act": "kp", "split": "dev"}
+{"id": "l023", "question": "wysokość wynagrodzenia za czas niezdolności do pracy wskutek choroby", "expected": ["kp/art-92/par-1"], "type": "fact", "act": "kp", "split": "dev"}
+{"id": "l024", "question": "termin wypłaty wynagrodzenia za pracę", "expected": ["kp/art-85/par-2"], "type": "fact", "act": "kp", "split": "test"}
+{"id": "l025", "question": "należności podlegające potrąceniu z wynagrodzenia za pracę", "expected": ["kp/art-87/par-1"], "type": "rule", "act": "kp", "split": "dev"}
+{"id": "l026", "question": "kwota wolna od potrąceń z wynagrodzenia za pracę", "expected": ["kp/art-87^1/par-1"], "type": "fact", "act": "kp", "split": "dev"}
+{"id": "l027", "question": "rodzaje kar porządkowych stosowanych wobec pracownika", "expected": ["kp/art-108/par-1"], "type": "rule", "act": "kp", "split": "test"}
+{"id": "l028", "question": "górna granica odszkodowania za szkodę wyrządzoną pracodawcy nieumyślnie", "expected": ["kp/art-119"], "type": "fact", "act": "kp", "split": "dev"}
+{"id": "l029", "question": "zakaz wypowiedzenia umowy o pracę pracownikowi w wieku przedemerytalnym", "expected": ["kp/art-39"], "type": "rule", "act": "kp", "split": "dev"}
+{"id": "l030", "question": "dopuszczalność wypowiedzenia umowy o pracę w czasie zwolnienia lekarskiego", "expected": ["kp/art-41"], "type": "rule", "act": "kp", "split": "test"}
+{"id": "l031", "question": "rozwiązanie umowy o pracę bez wypowiedzenia przez pracownika z winy pracodawcy", "expected": ["kp/art-55/par-1^1"], "type": "rule", "act": "kp", "split": "dev"}
+{"id": "l032", "question": "wymiar okazjonalnej pracy zdalnej w roku kalendarzowym", "expected": ["kp/art-67^33/par-1"], "type": "fact", "act": "kp", "split": "dev"}
+{"id": "l033", "question": "zakaz konkurencji w czasie trwania stosunku pracy", "expected": ["kp/art-101^1/par-1"], "type": "rule", "act": "kp", "split": "test"}
+{"id": "l034", "question": "wymiar urlopu ojcowskiego", "expected": ["kp/art-182^3/par-1"], "type": "fact", "act": "kp", "split": "dev"}
+{"id": "l035", "question": "termin wykorzystania urlopu rodzicielskiego", "expected": ["kp/art-182^1c"], "type": "fact", "act": "kp", "split": "dev"}
+{"id": "l036", "question": "definicja dyskryminacji bezpośredniej w zatrudnieniu", "expected": ["kp/art-18^3a/par-3"], "type": "definition", "act": "kp", "split": "test"}
+{"id": "l037", "question": "obowiązek przeprowadzenia wstępnych badań lekarskich przed dopuszczeniem do pracy", "expected": ["kp/art-229/par-1"], "type": "rule", "act": "kp", "split": "dev"}
+{"id": "l038", "question": "definicja pracownika w Kodeksie pracy", "expected": ["kp/art-2"], "type": "definition", "act": "kp", "split": "dev"}
+{"id": "l039", "question": "wymagana forma umowy o pracę", "expected": ["kp/art-29/par-2"], "type": "rule", "act": "kp", "split": "test"}
+{"id": "l040", "question": "obowiązek wprowadzenia regulaminu pracy a liczba zatrudnionych pracowników", "expected": ["kp/art-104/par-1^1"], "type": "rule", "act": "kp", "split": "dev"}
+{"id": "l041", "question": "definicja pory nocnej w Kodeksie pracy", "expected": ["kp/art-151^7/par-1"], "type": "fact", "act": "kp", "split": "dev"}
+{"id": "l042", "question": "wysokość dodatku za pracę w porze nocnej", "expected": ["kp/art-151^8/par-1"], "type": "fact", "act": "kp", "split": "test"}
+{"id": "l043", "question": "odwołanie pracownika z urlopu wypoczynkowego przez pracodawcę", "expected": ["kp/art-167/par-1"], "type": "rule", "act": "kp", "split": "dev"}
+{"id": "l044", "question": "zasady udzielania urlopu bezpłatnego na wniosek pracownika", "expected": ["kp/art-174/par-1"], "type": "rule", "act": "kp", "split": "dev"}
+{"id": "l045", "question": "zaliczenie dyżuru do czasu pracy, gdy pracownik nie wykonywał pracy", "expected": ["kp/art-151^5/par-2"], "type": "rule", "act": "kp", "split": "test"}
+{"id": "l046", "question": "uprawnienie pracodawcy do kontroli trzeźwości pracowników", "expected": ["kp/art-22^1c/par-1"], "type": "rule", "act": "kp", "split": "dev"}
+{"id": "l047", "question": "zwolnienie od pracy z powodu działania siły wyższej, wymiar", "expected": ["kp/art-148^1/par-1"], "type": "fact", "act": "kp", "split": "dev"}
+{"id": "l048", "question": "obowiązek wskazania przyczyny wypowiedzenia umowy o pracę na czas nieokreślony", "expected": ["kp/art-30/par-4"], "type": "rule", "act": "kp", "split": "test"}
+{"id": "l049", "question": "wysokość odszkodowania za niezgodne z prawem wypowiedzenie umowy o pracę", "expected": ["kp/art-47^1"], "type": "fact", "act": "kp", "split": "dev"}
+{"id": "l050", "question": "zwolnienie na poszukiwanie pracy w okresie wypowiedzenia", "expected": ["kp/art-37/par-1", "kp/art-37/par-2"], "type": "rule", "act": "kp", "split": "dev"}
+{"id": "l051", "question": "wiek uzyskania pełnoletności", "expected": ["kc/art-10/par-1"], "type": "fact", "act": "kc", "split": "dev"}
+{"id": "l052", "question": "ważność umowy zawartej przez małoletniego powyżej 13 lat bez zgody przedstawiciela ustawowego", "expected": ["kc/art-15", "kc/art-17", "kc/art-20"], "type": "rule", "act": "kc", "split": "dev"}
+{"id": "l053", "question": "ogólne terminy przedawnienia roszczeń majątkowych", "expected": ["kc/art-118"], "type": "fact", "act": "kc", "split": "test"}
+{"id": "l054", "question": "nabycie własności nieruchomości przez zasiedzenie, wymagany okres posiadania", "expected": ["kc/art-172/par-1"], "type": "fact", "act": "kc", "split": "dev"}
+{"id": "l055", "question": "odpowiedzialność za szkodę wyrządzoną z winy sprawcy", "expected": ["kc/art-415"], "type": "rule", "act": "kc", "split": "dev"}
+{"id": "l056", "question": "odpowiedzialność za szkodę wyrządzoną przez zwierzę", "expected": ["kc/art-431/par-1"], "type": "rule", "act": "kc", "split": "test"}
+{"id": "l057", "question": "zadośćuczynienie pieniężne za krzywdę w razie uszkodzenia ciała", "expected": ["kc/art-445/par-1"], "type": "rule", "act": "kc", "split": "dev"}
+{"id": "l058", "question": "zakres odszkodowania obejmujący utracone korzyści", "expected": ["kc/art-361/par-2"], "type": "rule", "act": "kc", "split": "dev"}
+{"id": "l059", "question": "odsetki za opóźnienie w spełnieniu świadczenia pieniężnego", "expected": ["kc/art-481/par-1"], "type": "rule", "act": "kc", "split": "test"}
+{"id": "l060", "question": "zmniejszenie rażąco wygórowanej kary umownej", "expected": ["kc/art-484/par-2"], "type": "rule", "act": "kc", "split": "dev"}
+{"id": "l061", "question": "definicja umowy sprzedaży", "expected": ["kc/art-535"], "type": "definition", "act": "kc", "split": "dev"}
+{"id": "l062", "question": "skutki niedozwolonych postanowień umownych wobec konsumenta", "expected": ["kc/art-385^1/par-1"], "type": "rule", "act": "kc", "split": "test"}
+{"id": "l063", "question": "terminy wypowiedzenia najmu lokalu mieszkalnego", "expected": ["kc/art-673/par-2"], "type": "fact", "act": "kc", "split": "dev"}
+{"id": "l064", "question": "obowiązek ponoszenia drobnych nakładów w najmie lokalu", "expected": ["kc/art-662/par-2"], "type": "rule", "act": "kc", "split": "dev"}
+{"id": "l065", "question": "wymagana forma umowy pożyczki", "expected": ["kc/art-720/par-2"], "type": "rule", "act": "kc", "split": "test"}
+{"id": "l066", "question": "odwołanie darowizny, przesłanki", "expected": ["kc/art-898/par-1"], "type": "rule", "act": "kc", "split": "dev"}
+{"id": "l067", "question": "kolejność dziedziczenia ustawowego", "expected": ["kc/art-931/par-1"], "type": "rule", "act": "kc", "split": "dev"}
+{"id": "l068", "question": "osoby uprawnione do zachowku", "expected": ["kc/art-991/par-1"], "type": "rule", "act": "kc", "split": "test"}
+{"id": "l069", "question": "wymogi ważności testamentu własnoręcznego", "expected": ["kc/art-949/par-1"], "type": "rule", "act": "kc", "split": "dev"}
+{"id": "l070", "question": "termin na złożenie oświadczenia o odrzuceniu spadku", "expected": ["kc/art-1015/par-1"], "type": "fact", "act": "kc", "split": "dev"}
+{"id": "l071", "question": "skutek niezłożenia oświadczenia o przyjęciu lub odrzuceniu spadku w terminie", "expected": ["kc/art-1015/par-2"], "type": "rule", "act": "kc", "split": "test"}
+{"id": "l072", "question": "definicja umowy o dzieło", "expected": ["kc/art-627"], "type": "definition", "act": "kc", "split": "dev"}
+{"id": "l073", "question": "definicja umowy zlecenia", "expected": ["kc/art-734/par-1"], "type": "definition", "act": "kc", "split": "dev"}
+{"id": "l074", "question": "bezwzględna nieważność czynności prawnej", "expected": ["kc/art-58/par-1"], "type": "rule", "act": "kc", "split": "test"}
+{"id": "l075", "question": "uchylenie się od skutków oświadczenia woli złożonego pod wpływem błędu", "expected": ["kc/art-84/par-1", "kc/art-84/par-2"], "type": "rule", "act": "kc", "split": "dev"}
+{"id": "l076", "question": "oświadczenie woli złożone pod wpływem groźby, skutki prawne", "expected": ["kc/art-87"], "type": "rule", "act": "kc", "split": "dev"}
+{"id": "l077", "question": "forma aktu notarialnego przy przeniesieniu własności nieruchomości", "expected": ["kc/art-158"], "type": "rule", "act": "kc", "split": "test"}
+{"id": "l078", "question": "skutki niewykonania umowy przez stronę, która dała zadatek", "expected": ["kc/art-394/par-1"], "type": "rule", "act": "kc", "split": "dev"}
+{"id": "l079", "question": "immisje sąsiedzkie, zakłócanie korzystania z nieruchomości sąsiednich", "expected": ["kc/art-144"], "type": "rule", "act": "kc", "split": "dev"}
+{"id": "l080", "question": "własność owoców opadłych na grunt sąsiedni", "expected": ["kc/art-148"], "type": "rule", "act": "kc", "split": "test"}
+{"id": "l081", "question": "definicja konsumenta", "expected": ["kc/art-22^1"], "type": "definition", "act": "kc", "split": "dev"}
+{"id": "l082", "question": "podwyższenie wynagrodzenia ryczałtowego w umowie o dzieło", "expected": ["kc/art-632/par-1"], "type": "rule", "act": "kc", "split": "dev"}
+{"id": "l083", "question": "odpowiedzialność posiadacza pojazdu mechanicznego za szkodę wyrządzoną ruchem pojazdu", "expected": ["kc/art-436/par-1"], "type": "rule", "act": "kc", "split": "test"}
+{"id": "l084", "question": "bezpodstawne wzbogacenie, obowiązek zwrotu korzyści", "expected": ["kc/art-405"], "type": "rule", "act": "kc", "split": "dev"}
+{"id": "l085", "question": "chwila nabycia zdolności prawnej przez człowieka", "expected": ["kc/art-8/par-1"], "type": "fact", "act": "kc", "split": "dev"}
+{"id": "l086", "question": "zwolnienie sprzedawcy z odpowiedzialności, gdy kupujący wiedział o wadzie", "expected": ["kc/art-557/par-1"], "type": "rule", "act": "kc", "split": "test"}
+{"id": "l087", "question": "termin odstąpienia od umowy zawartej na odległość", "expected": ["upk/art-27/ust-1"], "type": "fact", "act": "upk", "split": "dev"}
+{"id": "l088", "question": "początek biegu terminu do odstąpienia od umowy zawartej na odległość", "expected": ["upk/art-28"], "type": "rule", "act": "upk", "split": "dev"}
+{"id": "l089", "question": "skutki niepoinformowania konsumenta o prawie odstąpienia od umowy", "expected": ["upk/art-29/ust-1"], "type": "rule", "act": "upk", "split": "test"}
+{"id": "l090", "question": "termin zwrotu płatności przez przedsiębiorcę po odstąpieniu od umowy", "expected": ["upk/art-32/ust-1"], "type": "fact", "act": "upk", "split": "dev"}
+{"id": "l091", "question": "koszty zwrotu towaru ponoszone przez konsumenta po odstąpieniu od umowy", "expected": ["upk/art-34/ust-2"], "type": "rule", "act": "upk", "split": "dev"}
+{"id": "l092", "question": "termin zwrotu rzeczy przedsiębiorcy po odstąpieniu od umowy", "expected": ["upk/art-34/ust-1"], "type": "fact", "act": "upk", "split": "test"}
+{"id": "l093", "question": "wyłączenie prawa odstąpienia dla rzeczy wykonanej według specyfikacji konsumenta", "expected": ["upk/art-38/ust-1"], "type": "rule", "act": "upk", "split": "dev"}
+{"id": "l094", "question": "forma oświadczenia o odstąpieniu od umowy zawartej na odległość", "expected": ["upk/art-30/ust-1"], "type": "rule", "act": "upk", "split": "dev"}
+{"id": "l095", "question": "termin odpowiedzi przedsiębiorcy na reklamację konsumenta", "expected": ["upk/art-7a/ust-1"], "type": "fact", "act": "upk", "split": "test"}
+{"id": "l096", "question": "skutek braku odpowiedzi przedsiębiorcy na reklamację w terminie", "expected": ["upk/art-7a/ust-2"], "type": "rule", "act": "upk", "split": "dev"}
+{"id": "l097", "question": "okres odpowiedzialności przedsiębiorcy za brak zgodności towaru z umową", "expected": ["upk/art-43c/ust-1"], "type": "fact", "act": "upk", "split": "dev"}
+{"id": "l098", "question": "uprawnienia konsumenta w razie niezgodności towaru z umową", "expected": ["upk/art-43d/ust-1"], "type": "rule", "act": "upk", "split": "test"}
+{"id": "l099", "question": "przesłanki odstąpienia od umowy lub obniżenia ceny przy niezgodności towaru z umową", "expected": ["upk/art-43e/ust-1", "upk/art-43e/ust-4"], "type": "rule", "act": "upk", "split": "dev"}
+{"id": "l100", "question": "dodatkowa płatność bez wyraźnej zgody konsumenta, domyślnie zaznaczone opcje", "expected": ["upk/art-10/ust-1", "upk/art-10/ust-2"], "type": "rule", "act": "upk", "split": "dev"}
+{"id": "l101", "question": "odpowiedzialność konsumenta za zmniejszenie wartości rzeczy po odstąpieniu od umowy", "expected": ["upk/art-34/ust-4"], "type": "rule", "act": "upk", "split": "test"}
+{"id": "l102", "question": "definicja umowy zawartej na odległość", "expected": ["upk/art-2/pkt-1"], "type": "definition", "act": "upk", "split": "dev"}
+{"id": "l103", "question": "odpowiedzialność karna za prowadzenie pojazdu w stanie nietrzeźwości", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
+{"id": "l104", "question": "procedura zawiązania spółki z ograniczoną odpowiedzialnością", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
+{"id": "l105", "question": "stawki podatku od spadków i darowizn", "expected": [], "type": "out_of_scope", "act": "none", "split": "test"}
+{"id": "l106", "question": "przesłanki orzeczenia rozwodu", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
+{"id": "l107", "question": "wysokość zasiłku dla bezrobotnych", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
+{"id": "l108", "question": "zawiadomienie o popełnieniu przestępstwa kradzieży", "expected": [], "type": "out_of_scope", "act": "none", "split": "test"}
+{"id": "l109", "question": "wysokość minimalnego wynagrodzenia za pracę", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
+{"id": "l110", "question": "minimalna stawka godzinowa przy umowie zlecenia", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
+{"id": "l111", "question": "powszechny wiek emerytalny", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
+{"id": "l112", "question": "rezygnacja z uczestnictwa w pracowniczych planach kapitałowych", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
+{"id": "l113", "question": "wysokość diety z tytułu podróży służbowej", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
+{"id": "l114", "question": "wysokość składek na ubezpieczenia społeczne przedsiębiorcy", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
+{"id": "l115", "question": "ustalenie wysokości alimentów na dziecko", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
+{"id": "l116", "question": "pozbawienie władzy rodzicielskiej", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
+{"id": "l117", "question": "prawa podróżnego w razie odwołania imprezy turystycznej", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
+{"id": "l118", "question": "odszkodowanie za opóźniony lot", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
+{"id": "l119", "question": "ogłoszenie upadłości konsumenckiej", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
+{"id": "l120", "question": "zwołanie zebrania właścicieli lokali we wspólnocie mieszkaniowej", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
+{"id": "l121", "question": "liczba punktów karnych za przekroczenie dopuszczalnej prędkości", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
+{"id": "l122", "question": "odpowiedzialność karna za posiadanie środków odurzających", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
+{"id": "l123", "question": "warunki przyznania świadczenia wychowawczego 800 plus", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
+{"id": "l124", "question": "obowiązek uzyskania pozwolenia na budowę garażu", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
+{"id": "l125", "question": "zastrzeżenie numeru PESEL", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
+{"id": "l126", "question": "opłata sądowa od pozwu", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
+{"id": "l127", "question": "prognoza pogody dla Wrocławia", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
+{"id": "l128", "question": "podatek dochodowy od sprzedaży nieruchomości przed upływem 5 lat", "expected": [], "type": "out_of_scope", "act": "none", "split": "dev"}
+{"id": "l129", "question": "odprawa pieniężna przy zwolnieniach grupowych", "expected": [], "type": "out_of_scope", "act": "none", "split": "test"}
+{"id": "l130", "question": "wysokość zasiłku pogrzebowego", "expected": [], "type": "out_of_scope", "act": "none", "split": "test"}
+{"id": "l131", "question": "warunki przyznania renty z tytułu niezdolności do pracy", "expected": [], "type": "out_of_scope", "act": "none", "split": "test"}
+{"id": "l132", "question": "ustalenie ojcostwa", "expected": [], "type": "out_of_scope", "act": "none", "split": "test"}
+{"id": "l133", "question": "odwołanie od mandatu karnego z fotoradaru", "expected": [], "type": "out_of_scope", "act": "none", "split": "test"}
+{"id": "l134", "question": "przedłużenie zezwolenia na pobyt cudzoziemca", "expected": [], "type": "out_of_scope", "act": "none", "split": "test"}
+{"id": "l135", "question": "dokumenty wymagane do wydania paszportu małoletniemu", "expected": [], "type": "out_of_scope", "act": "none", "split": "test"}
+{"id": "l136", "question": "ulga podatkowa na internet", "expected": [], "type": "out_of_scope", "act": "none", "split": "test"}
+{"id": "l137", "question": "termin rejestracji pojazdu po nabyciu", "expected": [], "type": "out_of_scope", "act": "none", "split": "test"}
+{"id": "l138", "question": "przepis kulinarny na sernik", "expected": [], "type": "out_of_scope", "act": "none", "split": "test"}
+{"id": "l139", "question": "roszczenia pracownika w razie niezgodnego z prawem rozwiązania umowy o pracę bez wypowiedzenia", "expected": ["kp/art-56/par-1"], "type": "rule", "act": "kp", "split": "dev"}

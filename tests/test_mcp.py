@@ -10,14 +10,14 @@ from mcp import Client
 from lex_agent.acts import ACTS
 from lex_agent.agent.tools import Article, Reference
 from lex_agent.mcp import ActSlug, build_server, scope_of
-from lex_agent.rag.search import Hit
+from lex_agent.rag.search import Hit, Mixed
 
-HIT = Hit("kp/art-36", "kp", "kp/art-36", (), "art. 36", "art. 36 KP", "h", "Art. 36. X", 0.91234)
+HIT = Hit("kp/art-36", "kp", "kp/art-36", (), "art. 36", "art. 36 KP", "h", "Art. 36. X", 0.9)
 
 
 class FakeTools:
-    def search_law(self, query, k):
-        return [HIT][:k] if query != "nic nie ma" else []
+    def search_mixed(self, query, k):
+        return Mixed([HIT][:k], 0.85, 0.6) if query != "nic nie ma" else Mixed([], 0.0, 0.0)
 
     def get_article(self, act, number):
         if number != "36":
@@ -58,12 +58,10 @@ def test_tools_are_listed_as_read_only():
 def test_search_returns_citations_and_scope():
     result = call("search_law", {"query": "ile trwa wypowiedzenie"}).structured_content
     assert result["scope"] == "likely_covered"
-    assert result["provisions"] == [
-        {"citation": "art. 36 KP", "text": "Art. 36. X", "score": 0.912}
-    ]
+    assert result["provisions"] == [{"citation": "art. 36 KP", "text": "Art. 36. X"}]
     empty = call("search_law", {"query": "nic nie ma"}).structured_content
     assert empty == {"scope": "likely_not_covered", "provisions": []}
-    assert scope_of(0.75) == "uncertain"
+    assert scope_of(0.75, 0.5) == scope_of(0.6, 0.7) == "uncertain"
 
 
 def test_article_and_its_references():

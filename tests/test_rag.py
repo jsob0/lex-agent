@@ -5,7 +5,7 @@ import json
 from lex_agent.llm.ollama import ChatResult
 from lex_agent.rag.answer import NO_ANSWER, answer, build_messages, render
 from lex_agent.rag.citations import check_citations, cited, figures, unsourced_articles
-from lex_agent.rag.search import Hit
+from lex_agent.rag.search import Hit, alternate
 
 
 def hit(n: int) -> Hit:
@@ -111,3 +111,8 @@ def test_named_articles_must_be_in_the_sources():
     assert unsourced_articles("Zgodnie z art. 154 § 1 i art. 151².", sources) == ["154", "151²"]
     result = answer("?", [hit(1)], FakeLLM(reply(("Tak, art. 99 k.p.", [1]))), "m")
     assert result.problems == ["art. 99 is not in the sources"]
+
+
+def test_rankings_alternate_without_repeats():
+    hits = alternate([hit(1), hit(2), hit(3)], [hit(2), hit(4), hit(1)])
+    assert [h.id for h in hits] == [hit(n).id for n in (1, 2, 4, 3)]

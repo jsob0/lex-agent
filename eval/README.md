@@ -21,6 +21,10 @@ Counts: 103 in scope (kp 51, kc 36, upk 16 — roughly by how often people ask) 
 
 `multi.jsonl` — 19 questions (13 dev, 6 test; kp 11, kc 6, upk 2) in the same format, whose answer needs **every** expected provision ("how much compensation, and by when do I sue?"). They are kept apart from `dataset.jsonl`, where any expected provision is a hit, so its results stay comparable over time. Drafted with an LLM from the text of the provisions; the wording was reviewed by hand and kept.
 
+## Legal-term queries
+
+`legal.jsonl` — the same 139 questions (`l001` = `q001`, same expected provisions and splits) rewritten in legal terms ("bezpodstawne wzbogacenie, obowiązek zwrotu korzyści"), the way LLM clients of the MCP server tend to search. It tests retrieval only. Written by an LLM that knows the statutes, so it flatters search by statute text and is close to a worst case for search by generated questions. A polite rewrite without legal terms behaved like the everyday set and is not kept.
+
 ## How it was made
 
 1. Questions and expected provisions were drafted with an LLM while reading the statutes, then every expected id was checked against the parsed text.
@@ -43,6 +47,6 @@ Known limits: one annotator; most questions have a single expected provision eve
 - `make eval-guard` — the scope guard on `dev`: false refusals and out-of-scope refusals. About a minute (the model is called only for uncertain scores).
 - `make eval-multi` — plain RAG (top 5, top 10) against the agent on the `dev` part of `multi.jsonl`. Minutes.
 - `make eval-answers` — the answer model on `dev` (top 5 chunks as context): citation correctness, validity, refusals. Minutes (one local LLM call per question).
-- `uv run lex-agent eval [--search text|questions|rrf] [--name <name>] [--test]` — the same for another search mode or report name (default: `questions`).
+- `uv run lex-agent eval [--set everyday|legal] [--search text|questions|mixed|rrf] [--name <name>] [--test]` — the same for the legal-term set, another search mode or report name (default: `questions`).
 
 Reports go to `results/<kind>-<name>.md` (committed, the history of measurements); per-question JSON next to them is not committed.
