@@ -9,6 +9,7 @@ from pathlib import Path
 import psycopg
 import pytest
 
+from lex_agent.agent.tools import Tools
 from lex_agent.db import connect, migrate
 from lex_agent.db.provisions import load_provisions
 from lex_agent.parse import read_jsonl
@@ -101,3 +102,16 @@ def test_index_search_and_staleness(conn):
     assert index_problems(conn, ["upk"], spec) == [
         f"upk: 0 chunks, index built with {len(chunks)} (provisions reloaded?)"
     ]
+
+
+def test_article_with_status_and_references(conn):
+    migrate(conn)
+    for slug in ("kc", "kp"):
+        load_provisions(conn, slug, read_jsonl(PARSED / f"{slug}.jsonl"))
+    tools = Tools(conn, None)
+    assert tools.get_article("kp", "20").status == "repealed"
+    assert tools.get_article("kp", "9999") is None
+    article = tools.get_article("kp", "art. 58")
+    assert article.citation == "art. 58 Kodeksu pracy"
+    assert all((r.act, r.article) != ("kp", "58") for r in article.references)
+    assert len(set(article.references)) == len(article.references)

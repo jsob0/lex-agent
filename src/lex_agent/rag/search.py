@@ -43,7 +43,7 @@ class Hit:
         return f"{self.header}\n{self.body}"
 
 
-COLUMNS = "c.id, c.act, c.article_id, c.provision_ids, c.label, c.citation, c.header, c.body"
+_COLUMNS = "c.id, c.act, c.article_id, c.provision_ids, c.label, c.citation, c.header, c.body"
 
 # `<=>` is pgvector's cosine distance (1 − cosine). Ties are broken by id so runs repeat.
 _TEXT = "1 - (c.embedding <=> %(q)s)"
@@ -54,17 +54,17 @@ _BEST_QUESTION = (
 _QUESTION = f"coalesce(best.s, {_TEXT})"
 
 _SQL: dict[Mode, str] = {
-    "text": f"SELECT {COLUMNS}, {_TEXT} AS score FROM chunks c"
+    "text": f"SELECT {_COLUMNS}, {_TEXT} AS score FROM chunks c"
     " ORDER BY c.embedding <=> %(q)s, c.id LIMIT %(k)s",
     "questions": f"WITH {_BEST_QUESTION}"
-    f" SELECT {COLUMNS}, {_QUESTION} AS score"
+    f" SELECT {_COLUMNS}, {_QUESTION} AS score"
     " FROM chunks c LEFT JOIN best ON best.chunk_id = c.id"
     " ORDER BY score DESC, c.id LIMIT %(k)s",
     "rrf": f"WITH {_BEST_QUESTION}, ranked AS (SELECT c.id,"
     f" row_number() OVER (ORDER BY {_TEXT} DESC, c.id) AS r_text,"
     f" row_number() OVER (ORDER BY {_QUESTION} DESC, c.id) AS r_q"
     " FROM chunks c LEFT JOIN best ON best.chunk_id = c.id)"
-    f" SELECT {COLUMNS}, 1.0 / (%(rrf_k)s + r_text) + 1.0 / (%(rrf_k)s + r_q) AS score"
+    f" SELECT {_COLUMNS}, 1.0 / (%(rrf_k)s + r_text) + 1.0 / (%(rrf_k)s + r_q) AS score"
     " FROM chunks c JOIN ranked USING (id) ORDER BY score DESC, c.id LIMIT %(k)s",
 }
 

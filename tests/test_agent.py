@@ -4,7 +4,7 @@ import json
 
 from lex_agent.agent import run_agent
 from lex_agent.agent.plan import plan
-from lex_agent.agent.tools import Tools
+from lex_agent.agent.tools import article_id_of
 from lex_agent.eval.dataset import Question
 from lex_agent.eval.multi import MultiRow, covered, multi_metrics
 from lex_agent.eval.report import multi_report
@@ -49,13 +49,10 @@ def test_unusable_plan_falls_back_to_the_question():
 
 
 def test_article_numbers_as_models_write_them():
-    seen = []
-    tools = Tools(None, None)
-    tools._chunks = lambda where, value: seen.append(value) or []
-    for number in ("36", "art. 47¹", "47^1", "22¹ᶜ", "art. 5ga § 1"):
-        tools.get_article("kp", number)
-    assert seen == [f"kp/art-{n}" for n in ("36", "47^1", "47^1", "22^1c", "5ga")]
-    assert tools.get_article("kp", "brak") == [] and tools.get_article("kk", "148") == []
+    numbers = ("36", "art. 47¹", "47^1", "22¹ᶜ", "art. 5ga § 1")
+    ids = [article_id_of("kp", n) for n in numbers]
+    assert ids == [f"kp/art-{n}" for n in ("36", "47^1", "47^1", "22^1c", "5ga")]
+    assert article_id_of("kp", "brak") is None and article_id_of("kk", "148") is None
     assert to_ascii_number(Number.from_ascii("182^1a").display) == "182^1a"
 
 

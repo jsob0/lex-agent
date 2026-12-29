@@ -42,6 +42,7 @@ def main() -> None:
     em.add_argument("--systems", nargs="+", choices=SYSTEMS, default=list(SYSTEMS))
     agent = sub.add_parser("agent", help="answer with the agent (gathers several provisions)")
     agent.add_argument("question")
+    sub.add_parser("mcp", help="serve search and article texts to MCP clients over stdio")
     for p in (search, ask, ev, ea):
         p.add_argument(
             "--search",
@@ -65,6 +66,11 @@ def main() -> None:
         from lex_agent.eval.cli import eval_multi
 
         eval_multi(PARSED_DIR, args.name, args.test, args.systems)
+
+    if args.command == "mcp":
+        from lex_agent.mcp import serve
+
+        serve()
 
     if args.command == "agent":
         from lex_agent.rag.cli import ask_agent

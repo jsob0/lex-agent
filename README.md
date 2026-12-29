@@ -36,6 +36,14 @@ make eval     # retrieval metrics; reports in eval/results/
 
 Without a native Ollama: `docker compose --profile ollama up -d`.
 
+## MCP server
+
+`lex-agent mcp` serves two read-only tools over stdio: `search_law` (provisions for a question, with exact citations and a hint when the acts do not cover it) and `get_article` (full text, status, references). The client's own model writes the answer. It needs the database, the index and Ollama with bge-m3. For Claude Code:
+
+```bash
+claude mcp add lex-agent -- uv run --directory /absolute/path/to/lex-agent lex-agent mcp
+```
+
 ## Roadmap
 
 - [x] Fetch the 3 acts and extract clean text; smoke-test local models – [notes](docs/notes/01-data-source-and-models.md)
@@ -46,6 +54,6 @@ Without a native Ollama: `docker compose --profile ollama up -d`.
 - [ ] LLM-as-judge for answers
 - [ ] Hybrid search: BM25 with Polish lemmatization + vectors + reranker
 - [x] Agent for questions that need several provisions; agent vs RAG evaluation – [notes](docs/notes/04-agent-and-citations.md)
-- [ ] MCP server
+- [x] MCP server: search and article texts for any MCP client
 - [x] Out-of-scope refusal and disclaimer
 - [ ] Observability, prompt injection tests

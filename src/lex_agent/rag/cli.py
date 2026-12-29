@@ -20,12 +20,12 @@ from lex_agent.rag.search import Hit, Mode, search_vector
 STRATEGY = "split"
 
 
-def _spec() -> IndexSpec:
+def index_spec() -> IndexSpec:
     return IndexSpec(get_settings().embed_model, STRATEGY, DEFAULT_MAX_CHARS, DEFAULT_SET)
 
 
 def index(parsed_dir: Path) -> None:
-    spec, ollama = _spec(), Ollama()
+    spec, ollama = index_spec(), Ollama()
 
     def embed(texts: list[str]) -> list[list[float]]:
         return ollama.embed(spec.embed_model, texts)
@@ -55,7 +55,7 @@ def index(parsed_dir: Path) -> None:
 
 def require_index(conn) -> IndexSpec:
     """Exit with the reasons when the stored index does not match the settings."""
-    spec = _spec()
+    spec = index_spec()
     problems = index_problems(conn, [a.slug for a in ACTS], spec)
     if problems:
         sys.exit("Index does not match the settings, run `make index`:\n  " + "\n  ".join(problems))
