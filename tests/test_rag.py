@@ -4,7 +4,7 @@ import json
 
 from lex_agent.llm.ollama import ChatResult
 from lex_agent.rag.answer import NO_ANSWER, answer, build_messages, render
-from lex_agent.rag.citations import check_citations, cited
+from lex_agent.rag.citations import check_citations, cited, figures
 from lex_agent.rag.search import Hit
 
 
@@ -96,3 +96,10 @@ def test_refusal_flag_or_no_sentences_is_a_refusal():
 def test_cut_reply_is_reported():
     result = answer("pytanie", [hit(1)], FakeLLM('{"odmowa": false, "zda', truncated=True), "m")
     assert result.problems[:2] == ["cut at 512 tokens", "reply is not valid JSON"]
+
+
+def test_figures_must_come_from_the_cited_source():
+    bodies = ["nic", "w ciągu sześciu miesięcy", "80 % wynagrodzenia"]
+    assert figures("Masz 6 miesięcy. [2] Dostaniesz 80%. [3]", bodies) == (2, [])
+    assert figures("Masz 6 miesięcy. [1]", bodies) == (1, ["6: cited [1], found in [2]"])
+    assert figures("Masz 9 dni. [1] Zgodnie z art. 80 nic. [1]", bodies) == (0, [])

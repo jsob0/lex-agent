@@ -1,4 +1,4 @@
-.PHONY: up down fetch extract parse load chunk index eval eval-guard eval-answers smoke test lint models
+.PHONY: up down fetch extract parse load chunk index eval eval-guard eval-multi eval-answers smoke test lint models
 
 up:
 	docker compose up -d --wait db
@@ -34,6 +34,9 @@ eval:
 
 eval-guard:
 	uv run lex-agent eval-guard
+
+eval-multi:
+	uv run lex-agent eval-multi
 
 eval-answers:
 	uv run lex-agent eval-answers

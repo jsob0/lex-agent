@@ -4,12 +4,20 @@ import sys
 from pathlib import Path
 
 from lex_agent.acts import ACTS
+from lex_agent.agent.tools import Tools
 from lex_agent.chunk import chunk_act
 from lex_agent.config import get_settings
 from lex_agent.db import connect
 from lex_agent.eval.dataset import Question, load_dataset, validate
 from lex_agent.eval.metrics import CONTEXT_K
-from lex_agent.eval.report import answers_report, guard_report, retrieval_report, rows_json
+from lex_agent.eval.multi import run_multi
+from lex_agent.eval.report import (
+    answers_report,
+    guard_report,
+    multi_report,
+    retrieval_report,
+    rows_json,
+)
 from lex_agent.eval.run import run_answers, run_guard, run_retrieval
 from lex_agent.llm.ollama import Ollama
 from lex_agent.parse import read_jsonl
@@ -19,13 +27,14 @@ from lex_agent.rag.guard import ACCEPT_FROM, REJECT_BELOW
 from lex_agent.rag.search import Mode
 
 DATASET = Path("eval/dataset.jsonl")
+MULTI_DATASET = Path("eval/multi.jsonl")
 RESULTS = Path("eval/results")
 
 
 def _questions(
-    parsed_dir: Path, max_chars: int, with_test: bool
+    parsed_dir: Path, max_chars: int, with_test: bool, dataset: Path = DATASET
 ) -> tuple[list[Question], list[str]]:
-    questions = load_dataset(DATASET)
+    questions = load_dataset(dataset)
     indexed = {
         pid
         for act in ACTS
@@ -89,6 +98,28 @@ def eval_guard(parsed_dir: Path, name: str, with_test: bool) -> None:
     report = guard_report(name, rows, settings, splits)
     print(report)
     _write(f"guard-{name}", report, rows)
+
+
+def eval_multi(parsed_dir: Path, name: str, with_test: bool, systems: list[str]) -> None:
+    ollama, model = Ollama(timeout=180), get_settings().chat_model
+    rows = []
+    with connect() as conn:
+        spec = require_index(conn)
+        questions, splits = _questions(parsed_dir, spec.max_chars, with_test, MULTI_DATASET)
+        tools = Tools(conn, lambda t: ollama.embed(spec.embed_model, [t])[0])
+        for system in systems:
+            print(system)
+            rows += run_multi(questions, system, tools, ollama, model, _progress)
+            print()
+    settings = {
+        "embedding": spec.embed_model,
+        "search": _search_label("questions", spec.question_set),
+        "model": model,
+        "prompt": PROMPT_VERSION,
+    }
+    report = multi_report(name, rows, settings, splits)
+    print(report)
+    _write(f"multi-{name}", report, rows)
 
 
 def _search_label(mode: Mode, question_set: str) -> str:

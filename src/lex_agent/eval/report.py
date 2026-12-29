@@ -14,10 +14,11 @@ from lex_agent.eval.metrics import (
     retrieval_metrics,
     score_separation,
 )
+from lex_agent.eval.multi import MultiRow, multi_metrics
 
 
 def _fmt(value: float, key: str) -> str:
-    if key in ("n", "n_out_of_scope", "model_calls"):
+    if key in ("n", "n_out_of_scope", "model_calls", "figures", "wrong_figures"):
         return str(int(value))
     if key in ("context_chars",):
         return f"{value:.0f}"
@@ -152,6 +153,40 @@ def guard_report(
             f"| {r.question.id} | {r.question.split} | {kind} | {r.score:.3f} | {r.stage} |"
             f" {r.question.question} |"
         )
+    return "\n".join(lines) + "\n"
+
+
+def multi_report(
+    name: str, rows: list[MultiRow], settings: dict[str, str], splits: list[str]
+) -> str:
+    keys = ["n", "context_share", "context_complete", "cited_share", "cited_complete"]
+    keys += ["figures", "wrong_figures", "refused", "context_chars", "avg_seconds"]
+    lines = _header(f"Multi-provision eval: {name}", settings, splits)
+    lines += [
+        "- context_share / context_complete: expected provisions among the sources (average"
+        " share / questions with all of them)",
+        "- cited_share / cited_complete: the same for the sources cited in the answer",
+        "- figures / wrong_figures: numbers in the answers found in some source / those whose"
+        " cited source does not contain them",
+    ]
+    for split in splits:
+        groups: dict[str, list[MultiRow]] = {}
+        for r in rows:
+            if r.question.split == split:
+                groups.setdefault(r.system, []).append(r)
+        lines += ["", f"## {split.capitalize()}", ""]
+        lines += _table({s: multi_metrics(g) for s, g in groups.items()}, keys, "system")
+    lines += ["", "## Dev by question (cited / in context / expected)", ""]
+    systems = list(dict.fromkeys(r.system for r in rows))
+    lines += [f"| id | {' | '.join(systems)} | question |", "|---" * (len(systems) + 2) + "|"]
+    dev = [r for r in rows if r.question.split == "dev"]
+    for q in dict.fromkeys(r.question for r in dev):
+        cells = [
+            f"{len(r.cited)} / {len(r.in_context)} / {len(q.expected)}"
+            for r in dev
+            if r.question == q
+        ]
+        lines.append(f"| {q.id} | {' | '.join(cells)} | {q.question} |")
     return "\n".join(lines) + "\n"
 
 

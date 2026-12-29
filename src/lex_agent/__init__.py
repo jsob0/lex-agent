@@ -6,6 +6,7 @@ PARSED_DIR = Path("data/parsed")
 
 
 def main() -> None:
+    from lex_agent.eval.multi import SYSTEMS
     from lex_agent.rag.search import DEFAULT_MODE, MODES
 
     parser = argparse.ArgumentParser(prog="lex-agent")
@@ -35,6 +36,12 @@ def main() -> None:
     eg = sub.add_parser("eval-guard", help="scope guard eval: refusals in and out of scope")
     eg.add_argument("--name", default="score-check", help="report name in eval/results/")
     eg.add_argument("--test", action="store_true")
+    em = sub.add_parser("eval-multi", help="multi-provision questions: plain RAG vs the agent")
+    em.add_argument("--name", default="agent", help="report name in eval/results/")
+    em.add_argument("--test", action="store_true")
+    em.add_argument("--systems", nargs="+", choices=SYSTEMS, default=list(SYSTEMS))
+    agent = sub.add_parser("agent", help="answer with the agent (gathers several provisions)")
+    agent.add_argument("question")
     for p in (search, ask, ev, ea):
         p.add_argument(
             "--search",
@@ -53,6 +60,16 @@ def main() -> None:
         from lex_agent.eval.cli import eval_guard
 
         eval_guard(PARSED_DIR, args.name, args.test)
+
+    if args.command == "eval-multi":
+        from lex_agent.eval.cli import eval_multi
+
+        eval_multi(PARSED_DIR, args.name, args.test, args.systems)
+
+    if args.command == "agent":
+        from lex_agent.rag.cli import ask_agent
+
+        ask_agent(args.question)
 
     if args.command == "eval-answers":
         from lex_agent.eval.cli import eval_answers

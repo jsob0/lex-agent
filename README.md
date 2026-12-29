@@ -11,7 +11,7 @@ Polish, with its rich inflection, and the hierarchical structure of legal acts (
 | Layer | Choice |
 | --- | --- |
 | Data | Sejm ELI API (api.sejm.gov.pl) – ISAP unified texts as PDF |
-| Core | Python: ingestion, structure-aware chunking, retrieval, hand-written agent loop, evals |
+| Core | Python: ingestion, structure-aware chunking, retrieval, hand-written agent, evals |
 | Models | Ollama, local: multilingual embeddings (bge-m3), local LLMs (Qwen, Bielik) |
 | Database | PostgreSQL + pgvector + full-text search, one database for hybrid search |
 | Integration | MCP server exposing `search_law` and `get_article` |
@@ -30,6 +30,7 @@ make index    # embed chunks and their generated questions (~50 min on an iGPU)
 make smoke    # smoke test of embeddings and LLMs
 make test
 uv run lex-agent ask "ile trwa wypowiedzenie po 4 latach pracy?"
+uv run lex-agent agent "zwolnili mnie bezprawnie, ile dostanę odszkodowania i do kiedy iść do sądu?"
 make eval     # retrieval metrics; reports in eval/results/
 ```
 
@@ -44,7 +45,7 @@ Without a native Ollama: `docker compose --profile ollama up -d`.
 - [x] Generated layperson questions per chunk (doc2query) as the search index
 - [ ] LLM-as-judge for answers
 - [ ] Hybrid search: BM25 with Polish lemmatization + vectors + reranker
-- [ ] Agent with `search_law`, `get_article`, `follow_reference` tools; agent vs RAG evaluation
+- [x] Agent for questions that need several provisions; agent vs RAG evaluation – [notes](docs/notes/04-agent-and-citations.md)
 - [ ] MCP server
 - [x] Out-of-scope refusal and disclaimer
 - [ ] Observability, prompt injection tests

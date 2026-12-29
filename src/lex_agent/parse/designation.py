@@ -103,3 +103,14 @@ def expand_letter_range(start: str, end: str) -> list[str] | None:
 def to_display(text: str) -> str:
     """Replace source superscript notation in running text: "art. 22[1] § 1" -> "art. 22¹ § 1"."""
     return _INLINE_SUPERSCRIPT.sub(lambda m: m.group(1).translate(_SUPERSCRIPT), text)
+
+
+_TO_ASCII = {chr(display): chr(code) for code, display in _SUPERSCRIPT.items()}
+SUPERSCRIPTS = "".join(_TO_ASCII)
+
+
+def to_ascii_number(display: str) -> str:
+    """ASCII form used in ids from a display number: "22¹ᶜ" -> "22^1c" (ASCII input is kept)."""
+    base = display.rstrip(SUPERSCRIPTS)
+    sup = "".join(_TO_ASCII[c] for c in display[len(base) :])
+    return f"{base}^{sup}" if sup else base

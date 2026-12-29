@@ -44,6 +44,9 @@ def test_dataset_is_valid_against_the_corpus():
     }
     assert validate(questions, indexed) == []
     assert len(questions) == 138
+    multi = load_dataset(ROOT / "eval" / "multi.jsonl")
+    assert validate(multi, indexed) == []
+    assert all(len(q.expected) > 1 for q in multi)
 
 
 def test_validate_reports_problems():
