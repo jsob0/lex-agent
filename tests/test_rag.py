@@ -4,7 +4,7 @@ import json
 
 from lex_agent.llm.ollama import ChatResult
 from lex_agent.rag.answer import NO_ANSWER, answer, build_messages, render
-from lex_agent.rag.citations import check_citations, cited, figures
+from lex_agent.rag.citations import check_citations, cited, figures, unsourced_articles
 from lex_agent.rag.search import Hit
 
 
@@ -103,3 +103,11 @@ def test_figures_must_come_from_the_cited_source():
     assert figures("Masz 6 miesięcy. [2] Dostaniesz 80%. [3]", bodies) == (2, [])
     assert figures("Masz 6 miesięcy. [1]", bodies) == (1, ["6: cited [1], found in [2]"])
     assert figures("Masz 9 dni. [1] Zgodnie z art. 80 nic. [1]", bodies) == (0, [])
+
+
+def test_named_articles_must_be_in_the_sources():
+    sources = ["art. 154¹ Kodeksu pracy\nArt. 154¹. Zob. art. 45, 47 i 50 oraz art. 22[1]."]
+    assert unsourced_articles("Art. 154¹ i art. 47 oraz art. 154^1.", sources) == []
+    assert unsourced_articles("Zgodnie z art. 154 § 1 i art. 151².", sources) == ["154", "151²"]
+    result = answer("?", [hit(1)], FakeLLM(reply(("Tak, art. 99 k.p.", [1]))), "m")
+    assert result.problems == ["art. 99 is not in the sources"]

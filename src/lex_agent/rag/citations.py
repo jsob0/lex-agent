@@ -7,6 +7,8 @@ provision is measured by the eval, not checked here.
 
 import re
 
+from lex_agent.parse.designation import SUPERSCRIPTS, to_ascii_number
+
 _MARKER = re.compile(r"\[(\d+(?:\s*[,;]\s*\d+)*)\]")
 
 
@@ -44,6 +46,21 @@ def check_citations(text: str, n_sources: int) -> list[str]:
         if paragraph and numbers and not _MARKER.search(paragraph):
             problems.append(f"paragraph without citation: {paragraph[:60]!r}")
     return problems
+
+
+_ARTICLE = re.compile(rf"\bart\.\s*(\d+[a-z]*(?:\^[0-9a-z]+|[{SUPERSCRIPTS}]+)?)", re.IGNORECASE)
+_NUMBER = re.compile(rf"\d+[a-z]*(?:\^[0-9a-z]+|[{SUPERSCRIPTS}]+)?")
+
+
+def unsourced_articles(text: str, sources: list[str]) -> list[str]:
+    """Articles an answer names ("art. 154") that none of the source texts mentions.
+
+    Any equal number in a source counts as a mention, because lists ("art. 45, 47 i 50") name
+    articles without "art."; so it can miss an invented article but should not accuse a real one.
+    """
+    known = {to_ascii_number(n) for s in sources for n in _NUMBER.findall(s)}
+    named = dict.fromkeys(_ARTICLE.findall(text))
+    return [n for n in named if to_ascii_number(n) not in known]
 
 
 # The Civil Code spells numbers out ("sześciu miesięcy"), answers use digits.

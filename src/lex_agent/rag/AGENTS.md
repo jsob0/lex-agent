@@ -6,7 +6,7 @@ One-shot retrieval-augmented answering: the baseline that later retrieval change
 - `search.py` — `Hit`, `search_vector(conn, vector, k, mode)`: exact top-k over `chunks`; `mode` ranks by chunk text, by the best doc2query question (default) or by rank fusion of both.
 - `answer.py` — prompt (`SYSTEM_PROMPT`, few-shot examples, `PROMPT_VERSION`), reply schema (`answer_schema()`) and `render()` of the JSON reply into text with `[n]` markers, `answer(question, hits, llm, model)` → `Answer`.
 - `guard.py` — scope guard: `check_scope(question, hits, llm, model)` → `Verdict` (similarity bounds, one short model call in between), `guarded_answer()` = guard + `answer()`.
-- `citations.py` — `cited()` and `check_citations()`: source markers `[n]` in answers; `figures()`: numbers attributed to a source that does not contain them (used by evals).
+- `citations.py` — `cited()` and `check_citations()`: source markers `[n]` in answers; `unsourced_articles()`: articles named in the text but absent from the sources; `figures()`: numbers attributed to a source that does not contain them (used by evals).
 - `cli.py` — `index`, `search`, `ask`, `agent` commands (`--search text|questions|rrf`): wiring of settings, database and Ollama, printing.
 
 ## Contracts

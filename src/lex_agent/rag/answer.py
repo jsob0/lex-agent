@@ -5,7 +5,7 @@ from dataclasses import dataclass, field
 from typing import Protocol
 
 from lex_agent.llm.ollama import ChatResult
-from lex_agent.rag.citations import check_citations, cited
+from lex_agent.rag.citations import check_citations, cited, unsourced_articles
 from lex_agent.rag.search import Hit
 
 # Polish, like the questions and the law. The disclaimer is added by code (DISCLAIMER),
@@ -194,6 +194,10 @@ def answer(
         problems.append("reply is not valid JSON")
     if not refused:
         problems += check_citations(text, len(hits))
+        problems += [
+            f"art. {n} is not in the sources"
+            for n in unsourced_articles(text, [h.text for h in hits])
+        ]
     return Answer(
         question=question,
         text=text,
