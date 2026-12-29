@@ -33,7 +33,7 @@ class FakeLLM:
         self.content, self.truncated = content, truncated
         self.schema: dict | None = None
 
-    def chat(self, model, messages, temperature=0.0, max_tokens=None, schema=None):
+    def chat(self, model, messages, temperature=0.0, max_tokens=None, schema=None, num_ctx=None):
         self.schema = schema
         return ChatResult(self.content, 10, 5, 0.1, truncated=self.truncated)
 

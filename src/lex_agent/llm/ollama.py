@@ -36,16 +36,21 @@ class Ollama:
         temperature: float = 0.0,
         max_tokens: int | None = None,
         schema: dict | None = None,
+        num_ctx: int | None = None,
     ) -> ChatResult:
         """One non-streaming chat call.
 
         `max_tokens` caps the output (Ollama `num_predict`): without it a model stuck in a
         repetition loop generates until the HTTP timeout. `schema` (JSON schema) constrains
         decoding: the reply is guaranteed to match it, unless cut by `max_tokens`.
+        `num_ctx` sets the context window: Ollama silently drops the start of a prompt that
+        does not fit (4096 tokens by default).
         """
         options: dict = {"temperature": temperature}
         if max_tokens is not None:
             options["num_predict"] = max_tokens
+        if num_ctx is not None:
+            options["num_ctx"] = num_ctx
         body = {
             "model": model,
             "messages": messages,

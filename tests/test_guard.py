@@ -20,7 +20,7 @@ class FakeLLM:
     def __init__(self, *replies: str) -> None:
         self.replies, self.calls = list(replies), 0
 
-    def chat(self, model, messages, temperature=0.0, max_tokens=None, schema=None):
+    def chat(self, model, messages, temperature=0.0, max_tokens=None, schema=None, num_ctx=None):
         self.calls += 1
         return ChatResult(self.replies.pop(0), 10, 5, 1.0)
 

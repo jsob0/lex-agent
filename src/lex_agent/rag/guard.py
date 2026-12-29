@@ -80,14 +80,19 @@ def check_scope(question: str, hits: list[Hit], llm: ChatModel, model: str) -> V
 
 
 def guarded_answer(
-    question: str, hits: list[Hit], llm: ChatModel, model: str, mode: Mode
+    question: str,
+    hits: list[Hit],
+    llm: ChatModel,
+    model: str,
+    mode: Mode,
+    num_ctx: int | None = None,
 ) -> Answer:
     """`answer()` behind the scope guard; modes other than `questions` are not guarded."""
     if mode != "questions":
-        return answer(question, hits, llm, model)
+        return answer(question, hits, llm, model, num_ctx)
     verdict = check_scope(question, hits, llm, model)
     if not verdict.accepted:
         return Answer(question, NO_ANSWER, hits, [], True, model=model, seconds=verdict.seconds)
-    result = answer(question, hits, llm, model)
+    result = answer(question, hits, llm, model, num_ctx)
     result.seconds += verdict.seconds
     return result

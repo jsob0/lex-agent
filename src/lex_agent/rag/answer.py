@@ -13,12 +13,17 @@ from lex_agent.rag.search import Hit
 # v1 (rules only): Bielik cited in free text "(art. 36 Kodeksu pracy)", used markdown in 93%
 # of answers and answered out-of-scope questions from its own knowledge. v2 adds strict
 # format rules and two worked examples (an answer and a refusal) as chat turns, which small
-# models imitate far more reliably than they follow rules. The examples use kc art. 25-26,
+# models imitate far more reliably than they follow rules. The examples use kc art. 25-28,
 # which no eval question expects (no leakage). Measured: shorter answers, but even fewer [n]
 # markers (it kept writing "art. 154 Kodeksu pracy"). v3 constrains the output to a JSON
 # schema (Ollama `format`): a refusal flag plus sentences, each with source numbers limited
-# to the blocks given. The model cannot add markdown or skip sources; code renders the text.
-PROMPT_VERSION = "v3-json"
+# to the blocks given. The model cannot skip sources; code renders the text.
+# v4 puts the source numbers before the sentence. Written after it, they were often just the
+# sentence's position (1, 2, 3...). Fewer figures are credited to a wrong source on multi-part
+# questions (10/28 -> 3/22); no gain on ordinary ones. The model partly copies the numbers of
+# the worked example (with [2], [2] it overused [2]), so the example cites two different
+# blocks, neither in order nor always the same.
+PROMPT_VERSION = "v4-source-first"
 
 SYSTEM_PROMPT = """\
 Odpowiadasz na pytania o polskie prawo. Jedynym źródłem wiedzy są przepisy podane \
@@ -33,11 +38,14 @@ numery przepisów, na których się opiera."""
 _EXAMPLE_CONTEXT = """\
 Przepisy:
 
-[1] art. 25 Kodeksu cywilnego
+[1] art. 28 Kodeksu cywilnego
+Art. 28. Można mieć tylko jedno miejsce zamieszkania.
+
+[2] art. 25 Kodeksu cywilnego
 Art. 25. Miejscem zamieszkania osoby fizycznej jest miejscowość, w której osoba ta przebywa \
 z zamiarem stałego pobytu.
 
-[2] art. 26 Kodeksu cywilnego
+[3] art. 26 Kodeksu cywilnego
 Art. 26. § 1. Miejscem zamieszkania dziecka pozostającego pod władzą rodzicielską jest \
 miejsce zamieszkania rodziców albo tego z rodziców, któremu wyłącznie przysługuje władza \
 rodzicielska lub któremu zostało powierzone wykonywanie władzy rodzicielskiej.
@@ -45,6 +53,9 @@ rodzicielska lub któremu zostało powierzone wykonywanie władzy rodzicielskiej
 miejsce zamieszkania, miejsce zamieszkania dziecka jest u tego z rodziców, u którego \
 dziecko stale przebywa. Jeżeli dziecko nie przebywa stale u żadnego z rodziców, jego \
 miejsce zamieszkania określa sąd opiekuńczy.
+
+[4] art. 27 Kodeksu cywilnego
+Art. 27. Miejscem zamieszkania osoby pozostającej pod opieką jest miejsce zamieszkania opiekuna.
 
 Pytanie: """
 
@@ -69,14 +80,15 @@ def answer_schema(n_sources: int) -> dict:
                 "items": {
                     "type": "object",
                     "properties": {
-                        "tekst": {"type": "string"},
+                        # order matters: source first, then the sentence (see v4 above)
                         "zrodla": {
                             "type": "array",
                             "minItems": 1,
                             "items": {"type": "integer", "enum": list(range(1, n_sources + 1))},
                         },
+                        "tekst": {"type": "string"},
                     },
-                    "required": ["tekst", "zrodla"],
+                    "required": ["zrodla", "tekst"],
                 },
             },
         },
@@ -104,6 +116,7 @@ class ChatModel(Protocol):
         temperature: float = 0.0,
         max_tokens: int | None = None,
         schema: dict | None = None,
+        num_ctx: int | None = None,
     ) -> ChatResult: ...
 
 
@@ -129,14 +142,13 @@ def _examples() -> list[dict]:
         "odmowa": False,
         "zdania": [
             {
+                "zrodla": [3],
                 "tekst": "Jeśli oboje rodzice mają władzę rodzicielską i mieszkają osobno, dziecko "
                 "mieszka prawnie u tego rodzica, u którego stale przebywa.",
-                "zrodla": [2],
             },
             {
-                "tekst": "Jeśli nie przebywa stale u żadnego z nich, miejsce zamieszkania dziecka "
-                "ustala sąd opiekuńczy.",
-                "zrodla": [2],
+                "zrodla": [1],
+                "tekst": "Można mieć tylko jedno miejsce zamieszkania.",
             },
         ],
     }
@@ -144,7 +156,8 @@ def _examples() -> list[dict]:
     return [
         {
             "role": "user",
-            "content": _EXAMPLE_CONTEXT + "rodzice mieszkają osobno, gdzie mieszka dziecko?",
+            "content": _EXAMPLE_CONTEXT + "rodzice mieszkają osobno, gdzie mieszka dziecko? "
+            "może mieć dwa miejsca zamieszkania?",
         },
         {"role": "assistant", "content": json.dumps(answer_reply, ensure_ascii=False)},
         {"role": "user", "content": _EXAMPLE_CONTEXT + "ile wynosi mandat za jazdę bez biletu?"},
@@ -161,7 +174,9 @@ def build_messages(question: str, hits: list[Hit]) -> list[dict]:
     ]
 
 
-def answer(question: str, hits: list[Hit], llm: ChatModel, model: str) -> Answer:
+def answer(
+    question: str, hits: list[Hit], llm: ChatModel, model: str, num_ctx: int | None = None
+) -> Answer:
     """Answer from the given hits only; citations are checked, never silently fixed."""
     result = llm.chat(
         model,
@@ -169,6 +184,7 @@ def answer(question: str, hits: list[Hit], llm: ChatModel, model: str) -> Answer
         temperature=0.0,
         max_tokens=MAX_ANSWER_TOKENS,
         schema=answer_schema(len(hits)),
+        num_ctx=num_ctx,
     )
     problems = [f"cut at {MAX_ANSWER_TOKENS} tokens"] if result.truncated else []
     try:
