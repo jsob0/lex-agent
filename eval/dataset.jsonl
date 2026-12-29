@@ -136,3 +136,4 @@
 {"id": "q136", "question": "czy internet można odliczyć od podatku", "expected": [], "type": "out_of_scope", "act": "none", "split": "test"}
 {"id": "q137", "question": "do kiedy trzeba zarejestrować kupiony samochód", "expected": [], "type": "out_of_scope", "act": "none", "split": "test"}
 {"id": "q138", "question": "przepis na sernik bez spodu", "expected": [], "type": "out_of_scope", "act": "none", "split": "test"}
+{"id": "q139", "question": "dostałem dyscyplinarkę niesłusznie, czego mogę żądać od szefa", "expected": ["kp/art-56/par-1"], "type": "rule", "act": "kp", "split": "dev"}

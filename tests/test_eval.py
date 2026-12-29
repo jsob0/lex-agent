@@ -43,7 +43,7 @@ def test_dataset_is_valid_against_the_corpus():
         for pid in c.provision_ids
     }
     assert validate(questions, indexed) == []
-    assert len(questions) == 138
+    assert len(questions) == 139
     multi = load_dataset(ROOT / "eval" / "multi.jsonl")
     assert validate(multi, indexed) == []
     assert all(len(q.expected) > 1 for q in multi)

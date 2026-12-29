@@ -1,6 +1,6 @@
 # Eval set
 
-`dataset.jsonl` — 138 questions about Polish law with the provisions that answer them. It measures retrieval (is the right provision found?) and the answer step (is it cited?).
+`dataset.jsonl` — 139 questions about Polish law with the provisions that answer them. It measures retrieval (is the right provision found?) and the answer step (is it cited?).
 
 ## Format
 
@@ -15,7 +15,7 @@ One JSON object per line:
 | `act` | act of the expected provisions (`kp`, `kc`, `upk`), `none` when out of scope |
 | `split` | `dev` or `test` |
 
-Counts: 102 in scope (kp 50, kc 36, upk 16 — roughly by how often people ask) and 36 out of scope (24 dev, 12 test): tax, social security, family, criminal and administrative law, two non-legal questions, and near misses that share vocabulary with the acts (amount of the minimum wage, collective redundancies, a cancelled package holiday); 38 fact, 56 rule, 8 definition.
+Counts: 103 in scope (kp 51, kc 36, upk 16 — roughly by how often people ask) and 36 out of scope (24 dev, 12 test): tax, social security, family, criminal and administrative law, two non-legal questions, and near misses that share vocabulary with the acts (amount of the minimum wage, collective redundancies, a cancelled package holiday); 38 fact, 57 rule, 8 definition.
 
 ## Multi-provision questions
 
@@ -25,8 +25,9 @@ Counts: 102 in scope (kp 50, kc 36, upk 16 — roughly by how often people ask) 
 
 1. Questions and expected provisions were drafted with an LLM while reading the statutes, then every expected id was checked against the parsed text.
 2. Questions q001–q108 were rewritten by hand into colloquial Polish ("dyscyplinarka", "L4", "zakupy z neta", typos and all). The formal first draft scored noticeably higher (dev MRR ~0.05 better), so the colloquial set is the main one: real users do not write like statutes.
-3. Split: within each act every third question is `test`, the rest `dev` (69 / 33 in scope).
+3. Split: within each act every third question is `test`, the rest `dev` (69 / 33 in scope, before q139).
 4. Out-of-scope questions q109–q138 were added later, drafted with an LLM in the same colloquial style; the wording was reviewed by hand and kept; that no act answers them was judged by the LLM, with a keyword search for the near misses.
+5. q139 was added on `dev` from a miss seen while using the MCP server. It was picked because search fails on it, so it lowers the scores a little; reports dated up to 2026-12-29 do not include it.
 
 Known limits: one annotator; most questions have a single expected provision even where the law spreads the answer over several (e.g. limitation periods in kc art. 117–125), which understates some results; the set is small — on `test` one question is 3 percentage points.
 
